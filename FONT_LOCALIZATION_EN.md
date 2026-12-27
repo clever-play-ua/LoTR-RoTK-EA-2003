@@ -1,5 +1,8 @@
 # LOTR: The Return of the King (2003, EA) — Ukrainian Font/Text Localization
 
+> **Older notes.** Fonts are now drawn from TrueType files by `rotk/font.py`; editing glyphs by hand is no longer
+> needed. The description of the FNTS format is still useful.
+
 Working reference for continuing the Cyrillic/Ukrainian font patching effort for the PC
 version of *The Lord of the Rings: The Return of the King* (EA Redwood Shores, 2003).
 

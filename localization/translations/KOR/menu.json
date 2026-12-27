@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "독일어"
+ },
+ {
+  "id": "ENG",
+  "text": "한국어"
+ },
+ {
+  "id": "FRA",
+  "text": "프랑스어"
+ },
+ {
+  "id": "ITA",
+  "text": "이탈리아어"
+ },
+ {
+  "id": "NLD",
+  "text": "네덜란드어"
+ },
+ {
+  "id": "POL",
+  "text": "폴란드어"
+ },
+ {
+  "id": "POR",
+  "text": "포르투갈어"
+ },
+ {
+  "id": "SPA",
+  "text": "스페인어"
+ },
+ {
+  "id": "SWE",
+  "text": "스웨덴어"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "새로운 능력 사용 가능"
+ },
+ {
+  "id": "aragorn",
+  "text": "아라곤"
+ },
+ {
+  "id": "areyousure",
+  "text": "확실합니까?"
+ },
+ {
+  "id": "back",
+  "text": "뒤로"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "뒤로"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "뒤로"
+ },
+ {
+  "id": "badgames",
+  "text": "저장 파일이 손상되었습니다."
+ },
+ {
+  "id": "badmedia",
+  "text": "파일 사용 불가"
+ },
+ {
+  "id": "bla01",
+  "text": "검은 문"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "'펠렌노르 평원'과 '미나스 티리스 - 안뜰'을 완료하세요"
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "'펠렌노르 평원'과 '미나스 티리스 - 안뜰'을 완료하세요"
+ },
+ {
+  "id": "cancel",
+  "text": "취소"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "플레이어 1, 영웅 선택"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "플레이어 2, 영웅 선택"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "완료"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "이 영웅은 이미 이 미션을 완료했습니다. 다시 플레이하려면 '운명의 산'을 완료하세요."
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "이 숨겨진 영웅을 해제하려면 '운명의 산'을 완료하세요."
+ },
+ {
+  "id": "charselLocked",
+  "text": "잠김"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "지금은 이 영웅을 사용할 수 없습니다."
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "이 영웅은 호빗의 길을 갑니다. 이 미션에서 사용하려면 마법사의 길, 왕의 길, 호빗의 길을 모두 완료하세요."
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "이 영웅은 왕의 길을 갑니다. 이 미션에서 사용하려면 마법사의 길, 왕의 길, 호빗의 길을 모두 완료하세요."
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "호빗의 길에서 이 영웅을 사용하려면 '검은 문'을 완료하세요."
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "이 영웅은 마법사의 길을 갑니다. 이 미션에서 사용하려면 마법사의 길, 왕의 길, 호빗의 길을 모두 완료하세요."
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "이 특별한 영웅을 해제하려면 '운명의 산'을 완료하세요."
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "이미 선택된 영웅입니다."
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "이 미션에서는 이 영웅으로 플레이할 수 없습니다."
+ },
+ {
+  "id": "checkingmedia",
+  "text": "저장된 게임을 찾는 중..."
+ },
+ {
+  "id": "checkpoint",
+  "text": "체크포인트"
+ },
+ {
+  "id": "chooseLang",
+  "text": "언어를 선택하세요."
+ },
+ {
+  "id": "cir00",
+  "text": "키리스 웅골"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "'쉴로브의 굴'을 완료하세요"
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "'쉴로브의 굴'을 완료하세요"
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "'쉴로브의 굴'을 완료하세요"
+ },
+ {
+  "id": "climb",
+  "text": "오르기"
+ },
+ {
+  "id": "code1",
+  "text": "체력 회복"
+ },
+ {
+  "id": "code2",
+  "text": "완벽 모드"
+ },
+ {
+  "id": "code3",
+  "text": "항상 파멸 공격"
+ },
+ {
+  "id": "code4",
+  "text": "모든 업그레이드"
+ },
+ {
+  "id": "code5",
+  "text": "무한 화살"
+ },
+ {
+  "id": "code6",
+  "text": "충격 화살"
+ },
+ {
+  "id": "code7",
+  "text": "무적"
+ },
+ {
+  "id": "code8",
+  "text": "표적 표시"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) 미션을 시작합니다"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) ESC를 눌러 게임을 멈춥니다"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) LCtrl, LShift, LAlt를 누르고 있습니다"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) 숫자 키패드로 코드를 입력합니다"
+ },
+ {
+  "id": "codeTitle",
+  "text": "비밀 코드"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "완료"
+ },
+ {
+  "id": "continue",
+  "text": "계속"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "계속"
+ },
+ {
+  "id": "continueAny",
+  "text": "계속하려면 아무 키나 누르세요"
+ },
+ {
+  "id": "continuenosave",
+  "text": "저장하지 않고 계속"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "컨트롤러 설정"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "컨트롤러를 연결하세요"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "미션 경험치"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "미션 평가"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "협동 모드에서는 저장된 어느 게임에서든 자신의 영웅을 불러올 수 있습니다. 새로 시작하려면 '예'를 선택하세요."
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "협동 모드 통계"
+ },
+ {
+  "id": "cra01",
+  "text": "운명의 산"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "'검은 문'과 '키리스 웅골'을 완료하세요"
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "'검은 문'과 '키리스 웅골'을 완료하세요"
+ },
+ {
+  "id": "creditsLabel",
+  "text": "제작진"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "제작진"
+ },
+ {
+  "id": "deletegames",
+  "text": "손상된 저장 파일을 삭제할까요?"
+ },
+ {
+  "id": "deletinggames",
+  "text": "손상된 저장 파일을 삭제하는 중입니다."
+ },
+ {
+  "id": "dunno",
+  "text": "행동"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "행동"
+ },
+ {
+  "id": "loadingat",
+  "text": "행동"
+ },
+ {
+  "id": "emptygame",
+  "text": "비어 있음"
+ },
+ {
+  "id": "enterCode",
+  "text": "코드 입력 방법:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "메뉴로 나가기"
+ },
+ {
+  "id": "faramir",
+  "text": "파라미르"
+ },
+ {
+  "id": "fierce",
+  "text": "강공격"
+ },
+ {
+  "id": "fireRanged",
+  "text": "발사"
+ },
+ {
+  "id": "frodo",
+  "text": "프로도"
+ },
+ {
+  "id": "gameSetup",
+  "text": "게임 설정"
+ },
+ {
+  "id": "gandalf",
+  "text": "간달프"
+ },
+ {
+  "id": "gimli",
+  "text": "김리"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "훌륭함"
+ },
+ {
+  "id": "gradeFair",
+  "text": "보통"
+ },
+ {
+  "id": "gradeGood",
+  "text": "좋음"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "완벽"
+ },
+ {
+  "id": "hel01",
+  "text": "헬름 협곡"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "협동 모드에서는 플레이할 수 없습니다"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "호출되지 않는 문구"
+ },
+ {
+  "id": "help",
+  "text": "도움말"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "도움말"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "선택 또는 값 변경"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "선택 변경"
+ },
+ {
+  "id": "helpLabel",
+  "text": "도움말"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "미션 정보"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "선택"
+ },
+ {
+  "id": "helpOptions",
+  "text": "옵션"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "옵션"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "옵션"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "도움말"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "호빗의 길"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "연결 상태가 좋지 않습니다"
+ },
+ {
+  "id": "inGameExit",
+  "text": "메뉴로 나가기"
+ },
+ {
+  "id": "inGameNo",
+  "text": "아니요"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "팁"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "옵션"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "스타트를 누르세요"
+ },
+ {
+  "id": "inGameRestart",
+  "text": "다시 시도"
+ },
+ {
+  "id": "retry",
+  "text": "다시 시도"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "패배했습니다"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "선택"
+ },
+ {
+  "id": "inGameSure",
+  "text": "확실합니까?"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "확실합니까?"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "콤보"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "예"
+ },
+ {
+  "id": "ise01",
+  "text": "아이센가드로 가는 길"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "'펠렌노르 평원'을 완료하세요"
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "'헬름 협곡'을 완료하세요"
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "32비트 색상"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "행동"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "아날로그 스틱"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "스테레오"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "스테레오"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "오디오"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "음질"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "뒤로"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "조작"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "컨트롤러 종류:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "쉬움"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "쉬움"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "어려움"
+ },
+ {
+  "id": "optionsHard",
+  "text": "어려움"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "보통"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "보통"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "훌륭함"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "보통"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "앞으로"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "음악"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "음성"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "게임"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "좋음"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "높음"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "게임패드"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "키보드/마우스"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "왼쪽/오른쪽"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "낮음"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "지정할 키를 누르세요"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "또는"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc로 취소"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "중간"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "미션 평가:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "마우스 감도"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "아니요"
+ },
+ {
+  "id": "no",
+  "text": "아니요"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "끔"
+ },
+ {
+  "id": "optionsOff",
+  "text": "끔"
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "켬"
+ },
+ {
+  "id": "optionsOn",
+  "text": "켬"
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "옵션"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "완벽"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "플레이어 1"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "플레이어 2"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "영웅 행동"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "영웅 이동"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "초기화"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "버튼 %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "자막"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "자막"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "캐릭터 품질"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "위/아래"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "비디오"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "현재 컴퓨터에서는 이 기능을 지원하지 않습니다."
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "이 설정은 메인 메뉴에서만 바꿀 수 있습니다."
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "예"
+ },
+ {
+  "id": "yes",
+  "text": "예"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "카메라 전환"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "난이도"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "난이도"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "원거리 공격"
+ },
+ {
+  "id": "ranged",
+  "text": "원거리 공격"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "원거리 공격"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "원거리 공격"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "강공격"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "감마"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "뒤로 뛰기"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "마무리 공격"
+ },
+ {
+  "id": "killingmove",
+  "text": "마무리 공격"
+ },
+ {
+  "id": "loadingkm",
+  "text": "마무리 공격"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "영웅 이동"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "영웅 이동 (180도 회전)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "뒤로 이동"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "앞으로 이동"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "왼쪽으로 이동"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "오른쪽으로 이동"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "막기"
+ },
+ {
+  "id": "parry",
+  "text": "막기"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "일시정지"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "일시정지"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "육탄 공격"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "해상도"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "효과 품질"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "그림자 품질"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "특수 능력"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "빠른 공격"
+ },
+ {
+  "id": "speed",
+  "text": "빠른 공격"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "버튼"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "버튼"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "조이스틱"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "좌클릭"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "휠클릭"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "마우스"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "우클릭"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "종료"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "불러오는 중..."
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "아무 키나 누르세요"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "계속"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "다시"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "도전하시겠습니까?"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "Down Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "Left Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Left WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "Right Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Right WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "Space"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "Up Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "발차기"
+ },
+ {
+  "id": "kills",
+  "text": "처치"
+ },
+ {
+  "id": "kingPath",
+  "text": "왕의 길"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. 모든 권리 보유. The Lord of the Rings™, The Return of the King™ 및 등장인물, 사물, 사건, 장소의 이름은 The Saul Zaentz Company d/b/a Tolkien Enterprises의 상표이며 New Line Productions, Inc.의 라이선스에 따라 사용됩니다. 게임 코드 및 일부 시청각 요소 © 2003 Electronic Arts Inc. 모든 권리 보유."
+ },
+ {
+  "id": "legal2",
+  "text": "번역 초안"
+ },
+ {
+  "id": "legolas",
+  "text": "레골라스"
+ },
+ {
+  "id": "level",
+  "text": "레벨"
+ },
+ {
+  "id": "levelUp",
+  "text": "레벨 업!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "다른 게임의 영웅을 불러올까요?"
+ },
+ {
+  "id": "loadGame1",
+  "text": "게임 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "게임 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "게임 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "게임 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "게임 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "게임 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "게임 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "게임 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "게임 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "게임 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "불러올 게임을 선택하세요"
+ },
+ {
+  "id": "loadgame",
+  "text": "불러올 게임을 선택하세요"
+ },
+ {
+  "id": "loaderror",
+  "text": "데이터를 불러오는 중에 오류가 발생했습니다."
+ },
+ {
+  "id": "loading",
+  "text": "불러오는 중"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "특정 장소에서 행동 버튼을 누르면 사물을 사용할 수 있습니다."
+ },
+ {
+  "id": "loadingex",
+  "text": "경험치 게이지"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "경험치를 모아 영웅의 레벨을 올리고 업그레이드를 구입하세요. 고급 콤보로 숙련도 게이지를 채우면 경험치를 가장 많이 얻을 수 있습니다."
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "이 버튼으로 쓰러진 적의 숨통을 끊을 수 있습니다."
+ },
+ {
+  "id": "loadingsk",
+  "text": "숙련도 게이지"
+ },
+ {
+  "id": "loadingsp",
+  "text": "특수 능력"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "이 버튼 조합으로 영웅의 특수 능력을 발동합니다."
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "협동 모드"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "종료"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "온라인"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "예고편"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "스타트를 누르세요"
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "아무 키나 누르세요"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "1인 모드"
+ },
+ {
+  "id": "merry",
+  "text": "메리"
+ },
+ {
+  "id": "min00",
+  "text": "미나스 티리스 - 성벽 위"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "'아이센가드로 가는 길'을 완료하세요"
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "'아이센가드로 가는 길'을 완료하세요"
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "'아이센가드로 가는 길'을 완료하세요"
+ },
+ {
+  "id": "min02",
+  "text": "남문"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "'망자의 왕'을 완료하세요"
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "'망자의 왕'을 완료하세요"
+ },
+ {
+  "id": "min04",
+  "text": "미나스 티리스 - 안뜰"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "'미나스 티리스 - 성벽 위'를 완료하세요"
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "'미나스 티리스 - 성벽 위'를 완료하세요"
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "'미나스 티리스 - 성벽 위'를 완료하세요"
+ },
+ {
+  "id": "newgame",
+  "text": "새 게임"
+ },
+ {
+  "id": "newloadNew",
+  "text": "새 게임"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "게임 불러오기"
+ },
+ {
+  "id": "newmediafull",
+  "text": "디스크가 가득 찼습니다. 게임을 저장할 공간이 부족합니다."
+ },
+ {
+  "id": "newplay",
+  "text": "저장하지 않고 계속"
+ },
+ {
+  "id": "newstarting",
+  "text": "게임을 시작하는 중..."
+ },
+ {
+  "id": "nogames",
+  "text": "'반지의 제왕: 왕의 귀환' 저장 파일을 찾을 수 없습니다."
+ },
+ {
+  "id": "objective0",
+  "text": "사물을 사용하려면 행동 버튼을 누르세요."
+ },
+ {
+  "id": "objective1",
+  "text": "강공격으로 적의 방패를 부수세요."
+ },
+ {
+  "id": "objective10",
+  "text": "횃불로 거미줄과 고치를 태우세요."
+ },
+ {
+  "id": "objective11",
+  "text": "망토로 몸을 숨긴 호빗은 마무리 공격 버튼으로 적을 뒤에서 찌를 수 있습니다."
+ },
+ {
+  "id": "objective12",
+  "text": "강공격이나 육탄 공격으로 골룸을 절벽 끝에서 밀어내세요."
+ },
+ {
+  "id": "objective14",
+  "text": "고르바그를 기절시켜야 피해를 줄 수 있습니다."
+ },
+ {
+  "id": "objective15",
+  "text": "망자의 전사들을 쓰러뜨려야 망자의 왕에게 피해를 줄 수 있습니다."
+ },
+ {
+  "id": "objective16",
+  "text": "20차례 몰려오는 적을 물리치면 팔란티르에서 벗어나고 경험치도 더 얻습니다."
+ },
+ {
+  "id": "objective17",
+  "text": "20차례 몰려오는 적을 물리치면 팔란티르에서 벗어나고 경험치도 더 얻습니다."
+ },
+ {
+  "id": "objective2",
+  "text": "콤보를 쓰면 적을 더 빨리 쓰러뜨릴 수 있습니다."
+ },
+ {
+  "id": "objective3",
+  "text": "성벽 위로 올라가 성문을 여세요."
+ },
+ {
+  "id": "objective4",
+  "text": "노포와 전투용 창은 무마킬의 갑옷을 한 번에 부숩니다."
+ },
+ {
+  "id": "objective5",
+  "text": "반지 원정대의 동료 곁에 머물며 그들을 지키세요."
+ },
+ {
+  "id": "objective6",
+  "text": "막기로 적의 공격을 막고 화살을 쳐내세요."
+ },
+ {
+  "id": "objective7",
+  "text": "육탄 공격으로 사다리를 밀어내 적의 침입을 막으세요."
+ },
+ {
+  "id": "objective8",
+  "text": "위급할 때는 특수 능력을 사용하세요."
+ },
+ {
+  "id": "objective9",
+  "text": "위급할 때는 특수 능력을 사용하세요."
+ },
+ {
+  "id": "ok",
+  "text": "확인"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "게임 음량"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "옵션"
+ },
+ {
+  "id": "optionsMono",
+  "text": "모노"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "음악 음량"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "오디오"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "서라운드"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "음성 음량"
+ },
+ {
+  "id": "osg01",
+  "text": "오스길리아스 탈출"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "'검은 문'을 완료하세요"
+ },
+ {
+  "id": "overwrite",
+  "text": "저장된 '반지의 제왕: 왕의 귀환' 게임을 덮어쓸까요?"
+ },
+ {
+  "id": "pat01",
+  "text": "망자의 길"
+ },
+ {
+  "id": "pat02",
+  "text": "망자의 왕"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "'망자의 길'을 완료하세요"
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "'망자의 길'을 완료하세요"
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "'망자의 길'을 완료하세요"
+ },
+ {
+  "id": "pel01",
+  "text": "펠렌노르 평원"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "'남문'을 완료하세요"
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "'남문'을 완료하세요"
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "'남문'을 완료하세요"
+ },
+ {
+  "id": "perfectMode",
+  "text": "완벽 모드!"
+ },
+ {
+  "id": "pippin",
+  "text": "피핀"
+ },
+ {
+  "id": "playanyway",
+  "text": "게임 시작"
+ },
+ {
+  "id": "player",
+  "text": "플레이어"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "구입함"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "구입함"
+ },
+ {
+  "id": "purgegames",
+  "text": "저장된 게임 삭제"
+ },
+ {
+  "id": "reading",
+  "text": "저장된 게임을 불러오는 중..."
+ },
+ {
+  "id": "removecorrupt",
+  "text": "손상된 파일을 삭제하는 중입니다."
+ },
+ {
+  "id": "replay",
+  "text": "다시 플레이"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "확실합니까? 이 미션의 이전 기록이 사라집니다."
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "부활까지"
+ },
+ {
+  "id": "sam",
+  "text": "샘"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "게임을 저장할까요?"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "플레이어 2의 진행 상황을 저장할까요?"
+ },
+ {
+  "id": "saveLabel",
+  "text": "저장할 위치를 선택하세요"
+ },
+ {
+  "id": "saved",
+  "text": "저장했습니다."
+ },
+ {
+  "id": "saveerror",
+  "text": "데이터를 저장하는 중에 오류가 발생했습니다."
+ },
+ {
+  "id": "savegame",
+  "text": "저장할 위치를 선택하세요"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s - 1인: %d%%, 협동: %d%% - %02d/%02d, %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "디스크가 가득 찼습니다. 게임을 저장할 공간이 부족합니다."
+ },
+ {
+  "id": "saving",
+  "text": "데이터를 저장하는 중..."
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "확실합니까? 이 게임에서 저장하지 않은 진행 상황은 모두 사라집니다."
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "선택 가능"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "'헬름 협곡'은 이미 완료했습니다. 다시 플레이하려면 '운명의 산'을 완료하세요."
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "미션을 선택하세요"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "잠김"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "미완료"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "미션 경험치:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "미션 평가:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "'보통' 평가는 가장 받기 쉽지만 경험치도 가장 적습니다."
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "'좋음'과 '훌륭함' 평가는 경험치를 더 많이 주지만, 피해를 입지 않고 연속으로 공격을 성공시켜야 합니다."
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "경험치를 모아 영웅의 레벨을 올리고 더 강력한 기술과 업그레이드를 익히세요."
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "숙련도 게이지는 적을 처치할 때마다 평가를 결정합니다. 연속으로 공격을 성공시킬수록 평가가 높아집니다."
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "숙련도 게이지를 '완벽'까지 채우면 더 큰 피해를 주고 경험치를 가장 많이 얻습니다."
+ },
+ {
+  "id": "secretCharacter",
+  "text": "비밀 영웅"
+ },
+ {
+  "id": "secretLevel",
+  "text": "비밀 미션과 자료"
+ },
+ {
+  "id": "she01",
+  "text": "쉴로브의 굴"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "'오스길리아스 탈출'을 완료하세요"
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "'오스길리아스 탈출'을 완료하세요"
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "'오스길리아스 탈출'을 완료하세요"
+ },
+ {
+  "id": "skill",
+  "text": "숙련도"
+ },
+ {
+  "id": "specialFeature",
+  "text": "특별 자료"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "영화 콘셉트 아트"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "영화 콘셉트 아트: 제러미 베넷, 존 하우, 폴 러세인, 앨런 리"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "호빗의 게임 이야기"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "호빗들이 비디오 게임 '반지의 제왕'에 대해 이야기합니다"
+ },
+ {
+  "id": "specialhelm3",
+  "text": "비디오 게임 제작 과정"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "비디오 게임 '반지의 제왕' 제작 뒷이야기"
+ },
+ {
+  "id": "specialise01",
+  "text": "크리스토퍼 리 인터뷰"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "크리스토퍼 리가 비디오 게임 '반지의 제왕'의 사루만 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialmin00",
+  "text": "이안 맥켈런 인터뷰"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "이안 맥켈런이 비디오 게임 '반지의 제왕'의 간달프 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialmin02",
+  "text": "영화 촬영 현장 사진"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "영화 '반지의 제왕' 촬영 현장 사진"
+ },
+ {
+  "id": "specialosg01",
+  "text": "숀 애스틴 인터뷰"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "숀 애스틴이 비디오 게임 '반지의 제왕'의 샘 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialpat01",
+  "text": "게임 콘셉트 아트"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "비디오 게임 '반지의 제왕' 콘셉트 아트"
+ },
+ {
+  "id": "specialshe01",
+  "text": "일라이저 우드 인터뷰"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "일라이저 우드가 비디오 게임 '반지의 제왕'의 프로도 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialtree1",
+  "text": "사루만의 팔란티르"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "'운명의 산'을 완료하세요"
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "'운명의 산'을 완료하세요"
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "'운명의 산'을 완료하세요"
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "'운명의 산'을 완료하세요"
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "'운명의 산'을 완료하세요"
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "'운명의 산'을 완료하세요"
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "팔란티르의 비밀 미션"
+ },
+ {
+  "id": "specialtree2",
+  "text": "빌리 보이드 인터뷰"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "빌리 보이드가 비디오 게임 '반지의 제왕'의 피핀 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialtree3",
+  "text": "도미닉 모나한 인터뷰"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "도미닉 모나한이 비디오 게임 '반지의 제왕'의 메리 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialtree4",
+  "text": "앤디 서키스 인터뷰"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "앤디 서키스가 비디오 게임 '반지의 제왕'의 골룸 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialtree5",
+  "text": "데이비드 웬햄 인터뷰"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "데이비드 웬햄이 비디오 게임 '반지의 제왕'의 파라미르 역에 대해 이야기합니다"
+ },
+ {
+  "id": "specialtree6",
+  "text": "비밀 코드"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "비디오 게임 '반지의 제왕'의 숨겨진 기능을 여는 비밀 코드"
+ },
+ {
+  "id": "specialtree7",
+  "text": "사우론의 팔란티르"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "'운명의 산'을 완료하고 세 영웅으로 레벨 10을 달성하세요: 간달프, 샘, 그리고 아라곤, 레골라스, 김리 중 한 명"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "팔란티르의 비밀 미션"
+ },
+ {
+  "id": "test",
+  "text": "테스트입니다."
+ },
+ {
+  "id": "total",
+  "text": "합계"
+ },
+ {
+  "id": "totalExperience",
+  "text": "총 경험치"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "총 경험치:"
+ },
+ {
+  "id": "up",
+  "text": "점"
+ },
+ {
+  "id": "upgradeAll",
+  "text": "모두"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "곤도르의 검술 대가"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "특수 능력의 피해가 커지고 완벽 모드에 더 빨리 들어갑니다."
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "왕을 세우는 자"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "피해가 커지고 완벽 모드에 훨씬 더 빨리 들어갑니다. ('곤도르의 검술 대가' 필요)"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "왕의 검술"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "빠른 공격의 피해가 커집니다."
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "파멸 공격"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "순찰자의 분노"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "번개로 적을 치는 파멸 공격입니다."
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "번개로 적을 치는 파멸 공격입니다."
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "번개로 적을 치는 파멸 공격입니다."
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "황야의 광분"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "적에게 불을 붙이는 더 강력한 파멸 공격입니다. ('순찰자의 분노' 필요)"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "누메노르의 진노"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "화염구를 원형으로 쏘는 가장 강력한 파멸 공격입니다. ('황야의 광분' 필요)"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "돌의 힘"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "돌의 힘"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "돌의 힘"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "돌의 힘"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "돌의 힘"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "체력이 영구히 늘어납니다."
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "체력이 영구히 늘어납니다."
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "체력이 영구히 늘어납니다."
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "체력이 영구히 늘어납니다."
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "철의 힘"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "철의 힘"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "철의 힘"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "철의 힘"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "철의 힘"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "체력이 영구히 늘어납니다. ('돌의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "체력이 영구히 늘어납니다. ('돌의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "체력이 영구히 늘어납니다. ('돌의 힘' 필요)"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "체력이 영구히 늘어납니다. ('돌의 힘' 필요)"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "체력이 영구히 늘어납니다. ('돌의 힘' 필요)"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "원정대의 힘"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "원정대의 힘"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "원정대의 힘"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "원정대의 힘"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "원정대의 힘"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "체력이 영구히 늘어납니다. ('철의 힘' 필요)"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "이븐스타의 힘"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "체력이 영구히 늘어납니다. ('원정대의 힘' 필요)"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "물푸레나무 화살"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "물푸레나무 화살"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "물푸레나무 화살"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "물푸레나무 화살"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "두네다인 화살"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "축복받은 요정 화살이 추가 피해를 줍니다."
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "리븐델 화살"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "적에게 맞으면 번개를 일으키는 화살입니다. ('두네다인 화살' 필요)"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "미스릴 화살"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "미스릴 화살"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "적에게 불을 붙이는 마법 화살입니다. ('리븐델 화살' 필요)"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "영웅"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "오크 베기"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "콤보: 방패가 없는 적을 처치하기에 좋습니다."
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "최후의 심판"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "콤보: 강한 적에게 상처를 입혀 쓰러뜨린 뒤 숨통을 끊습니다."
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "발록의 계책"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "콤보: 적에게 상처를 입히고 쓰러뜨린 뒤 내리칩니다."
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "어둠의 해방"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "콤보: 방패를 든 적을 빠르게 물리칩니다."
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "방패 분쇄"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "콤보: 강한 적의 방패를 부수고 쓰러뜨린 뒤 내리칩니다."
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "번개 일격"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "콤보: 빠르고 강한 연속 공격으로 방패가 없는 적을 하나 또는 여럿 쓰러뜨립니다."
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "헬름의 망치"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "콤보: 적의 방패를 부순 뒤 한 번 더 내리치는 치명적인 연속 공격입니다."
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "신속한 심판"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "콤보: 방패가 없는 적에게 치명적인 빠른 연속 공격입니다."
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "원정대의 위력"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "반지 원정대의 동료가 특정 공격으로 주는 피해가 커집니다."
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "업그레이드 구입을 마칠까요?"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "획득"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "경험치로 이 영웅이나 반지 원정대 전체의 업그레이드를 구입할 수 있습니다."
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "원정대 업그레이드는 필요한 레벨에 도달한 영웅만 사용할 수 있습니다."
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "축하합니다! 영웅의 레벨을 올릴 만큼 경험치를 모았습니다."
+ },
+ {
+  "id": "upgradeFF",
+  "text": "이중 타격"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "적의 방패를 부수는 파괴적인 콤보입니다."
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "원정대"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "마법사의 힘"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "마법 방패의 피해가 커지고 더 오래 지속됩니다."
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "팔란티르의 힘"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "마법 방패가 적을 더 멀리 밀쳐 내고 더 오래 지속됩니다. ('마법사의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "회색 항구의 마법"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "마법 방패가 적을 쓰러뜨리고 더 오래 지속됩니다. ('팔란티르의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "이스타리의 힘"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "원거리 공격과 파멸 공격의 피해가 커집니다."
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "전쟁의 안개"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "적을 쓰러뜨리는 안개구름을 일으키는 파멸 공격입니다."
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "아노르의 진노"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "번개 고리를 만드는 더 강력한 파멸 공격입니다. ('전쟁의 안개' 필요)"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "우둔의 불꽃"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "불의 고리로 적에게 불을 붙이는 가장 강력한 파멸 공격입니다. ('아노르의 진노' 필요)"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "체력이 영구히 늘어납니다. ('철의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "체력이 영구히 늘어납니다. ('철의 힘' 필요)"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "체력이 영구히 늘어납니다. ('철의 힘' 필요)"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "체력이 영구히 늘어납니다. ('철의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "순례자의 빛"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "번개가 더 큰 피해를 줍니다."
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "대장간의 빛"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "마법의 빛이 적에게 불을 붙입니다. ('순례자의 빛' 필요)"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "발라의 빛"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "순수한 빛이 여러 적을 꿰뚫고 불을 붙입니다. ('대장간의 빛' 필요)"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "외로운 산의 지혜"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "특수 능력의 피해가 커지고 완벽 모드에 더 빨리 들어갑니다."
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "왕의 도끼술"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "피해가 커지고 완벽 모드에 훨씬 더 빨리 들어갑니다. ('외로운 산의 지혜' 필요)"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "난쟁이의 도끼술"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "강공격의 피해가 커집니다."
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "난쟁이의 분노"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "산맥의 광분"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "적에게 불을 붙이는 더 강력한 파멸 공격입니다. ('난쟁이의 분노' 필요)"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "모리아의 진노"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "화염구를 원형으로 쏘는 가장 강력한 파멸 공격입니다. ('산맥의 광분' 필요)"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "체력이 영구히 늘어납니다."
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "글로인의 힘"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "체력이 영구히 늘어납니다. ('원정대의 힘' 필요)"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "체력이 영구히 늘어납니다. ('원정대의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "크하잣둠의 힘"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "체력이 영구히 늘어납니다. ('글로인의 힘' 필요)"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "투척 도끼"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "투척 도끼"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "에레보르 도끼"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "마법이 깃든 투척 도끼가 추가 피해를 줍니다."
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "모리아 도끼"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "적에게 맞으면 번개를 일으키는 마법 도끼입니다. ('에레보르 도끼' 필요)"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "할디르의 망토"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "호빗이 요정 망토 아래에 더 오래 숨어 있을 수 있습니다."
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "켈레보른의 망토"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "호빗이 요정 망토 아래에 더 오래 숨어 있을 수 있습니다. ('할디르의 망토' 필요)"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "갈라드리엘의 망토"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "호빗이 요정 망토 아래에 더 오래 숨어 있을 수 있습니다. ('켈레보른의 망토' 필요)"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "갬지 영감의 힘"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "적을 뒤에서 공격할 때 모든 검 공격의 피해가 커집니다."
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "독 묻은 칼날"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "지속 피해를 주는 파멸 공격입니다."
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "그림자 구름"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "지속 피해를 주는 독구름을 만듭니다. ('독 묻은 칼날' 필요)"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "분노의 구름"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "지속 피해를 주는 가장 강력한 독구름입니다. ('그림자 구름' 필요)"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "반인족의 힘"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "배긴스의 힘"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "체력이 영구히 늘어납니다. ('반인족의 힘' 필요)"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "투척 단검"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "투척 단검"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "호빗의 감각"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "호빗이 적을 겨눌 수 있는 거리가 늘어납니다."
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "독 단검"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "적에게 맞은 단검이 지속 피해를 줍니다."
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "모르굴 단검"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "호빗의 가장 강력한 원거리 공격입니다. ('독 단검' 필요)"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "죽음의 일격"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "죽음의 일격"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "업그레이드"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "로스로리엔의 빛"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "특수 능력의 피해가 커지고 완벽 모드에 더 빨리 들어갑니다."
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "갈라드리엘의 선물"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "피해가 커지고 완벽 모드에 훨씬 더 빨리 들어갑니다. ('로스로리엔의 빛' 필요)"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "요정의 궁술"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "화살 두 발을 한 번에 쏘아 두 표적을 맞힙니다."
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "요정의 분노"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "엘론드의 광분"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "적에게 불을 붙이는 더 강력한 파멸 공격입니다. ('요정의 분노' 필요)"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "머크우드 화살"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "축복받은 요정 화살이 추가 피해를 줍니다."
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "로스로리엔 화살"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "적에게 맞으면 번개를 일으키는 화살입니다. ('머크우드 화살' 필요)"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "발라의 화살"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "적에게 불을 붙이는 마법 화살입니다. ('로스로리엔 화살' 필요)"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "지나가는 길의 모든 적을 꿰뚫고 불을 붙이는 화살입니다. ('발라의 화살' 필요)"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "오크의 파멸"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "연계기: 공격을 막은 뒤 덤벼드는 오크를 즉시 처치합니다."
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "전사의 파멸"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "연계기: 공격을 막은 뒤 사람 크기의 적을 즉시 처치합니다."
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "사우론의 파멸"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "연계기: 공격을 막은 뒤 덤벼드는 우르크하이를 즉시 처치합니다."
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "아직 잠겨 있습니다."
+ },
+ {
+  "id": "upgradeNA",
+  "text": "없음"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "이 업그레이드를 구입할 경험치가 부족합니다."
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "살육 지대"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "전투 중 완벽 모드가 더 오래 지속됩니다."
+ },
+ {
+  "id": "upgradePoints",
+  "text": "경험치"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "경험치:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "일어선 자의 복수"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "몸을 일으키면서 공격해 적의 허를 찌릅니다."
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "삼중 타격"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "방패가 없는 작은 적에게 효과적인 빠른 콤보입니다."
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "이 업그레이드를 구입할까요?"
+ },
+ {
+  "id": "useAbilities",
+  "text": "원정대 업그레이드를 사용하세요"
+ },
+ {
+  "id": "wantToSave",
+  "text": "게임을 저장할까요?"
+ },
+ {
+  "id": "wizardPath",
+  "text": "마법사의 길"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]

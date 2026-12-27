@@ -1,0 +1,4 @@
+[
+ {"elements": ["playerhuda/aragorn", "playerhuda/gandalf", "playerhuda/legolas", "playerhuda/gimli", "playerhuda/frodo", "playerhuda/sam", "playerhuda/merry", "playerhuda/pippin", "playerhuda/faramir", "playerhudb/aragorn", "playerhudb/gandalf", "playerhudb/legolas", "playerhudb/gimli", "playerhudb/frodo", "playerhudb/sam", "playerhudb/merry", "playerhudb/pippin", "playerhudb/faramir"], "set": {"x": 0.127, "y": 0.8527}},
+ {"elements": ["followera/aragorn", "followera/gandalf", "followera/legolas", "followera/gimli", "followera/sam", "followerb/aragorn", "followerb/gandalf", "followerb/legolas", "followerb/gimli", "followerb/sam", "followerc/aragorn", "followerc/gandalf", "followerc/legolas", "followerc/gimli", "followerc/sam"], "set": {"x": 0.861, "y": 0.0688, "width": 0.116, "height": 0.1329}}
+]

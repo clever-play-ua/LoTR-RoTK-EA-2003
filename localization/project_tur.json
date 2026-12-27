@@ -1,0 +1,27 @@
+{
+ "images": {"fro03/txfg-f/layer1": "title/title_tur.jpg", "fro03/txfg-f/mainback": "title/menu_tur.jpg"},
+ "languages": [
+  {
+   "tag": "TUR",
+   "menu": "translations/TUR/menu.json",
+   "levels": "translations/TUR/levels.json"
+  }
+ ],
+ "pictures": "menu",
+ "fonts": [
+  "../../BFME-Localizations/001_BFME_1/004_BFME1_UKRAINIAN/v4_2.22/patcher/assets/albertusmt.otf",
+  "../../BFME-Localizations/000_TOOLKIT/fonts/albertusmt_ar.ttf",
+  {
+   "file": "../../BFME-Localizations/001_BFME_1/003_BFME1_KOREAN/v1/YonseiB.TTF",
+   "sample": "한",
+   "scale": 1.05
+  },
+  {
+   "file": "fonts/NotoSansThaiLooped-Medium.ttf",
+   "sample": "ก",
+   "scale": 0.8
+  },
+  "NotoSerif-Bold.ttf"
+ ],
+ "subtitle_color": "#F0DC9C"
+}

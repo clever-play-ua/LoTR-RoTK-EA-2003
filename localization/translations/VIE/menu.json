@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "Tiếng Đức"
+ },
+ {
+  "id": "ENG",
+  "text": "Tiếng Việt"
+ },
+ {
+  "id": "FRA",
+  "text": "Tiếng Pháp"
+ },
+ {
+  "id": "ITA",
+  "text": "Tiếng Ý"
+ },
+ {
+  "id": "NLD",
+  "text": "Tiếng Hà Lan"
+ },
+ {
+  "id": "POL",
+  "text": "Tiếng Ba Lan"
+ },
+ {
+  "id": "POR",
+  "text": "Tiếng Bồ Đào Nha"
+ },
+ {
+  "id": "SPA",
+  "text": "Tiếng Tây Ban Nha"
+ },
+ {
+  "id": "SWE",
+  "text": "Tiếng Thụy Điển"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "Có kỹ năng mới"
+ },
+ {
+  "id": "aragorn",
+  "text": "Aragorn"
+ },
+ {
+  "id": "areyousure",
+  "text": "Bạn chắc chứ?"
+ },
+ {
+  "id": "back",
+  "text": "Quay lại"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "Quay lại"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "Quay lại"
+ },
+ {
+  "id": "badgames",
+  "text": "Bản lưu bị hỏng."
+ },
+ {
+  "id": "badmedia",
+  "text": "Không mở được tệp"
+ },
+ {
+  "id": "bla01",
+  "text": "Cổng Đen"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "Hoàn thành “Cánh đồng Pelennor” và “Minas Tirith – Sân trong”"
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "Hoàn thành “Cánh đồng Pelennor” và “Minas Tirith – Sân trong”"
+ },
+ {
+  "id": "cancel",
+  "text": "Hủy"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "Người chơi 1, chọn nhân vật"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "Người chơi 2, chọn nhân vật"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "Đã xong"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "Nhân vật này đã hoàn thành màn này. Hãy hoàn thành “Núi Diệt Vong” để chơi lại."
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "Hoàn thành “Núi Diệt Vong” để mở khóa nhân vật ẩn này."
+ },
+ {
+  "id": "charselLocked",
+  "text": "Đã khóa"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "Hiện không thể chọn nhân vật này."
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "Nhân vật này đi Con đường Hobbit. Để mở khóa ở màn này, hãy hoàn thành Con đường Pháp Sư, Con đường Nhà Vua và Con đường Hobbit."
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "Nhân vật này đi Con đường Nhà Vua. Để mở khóa ở màn này, hãy hoàn thành Con đường Pháp Sư, Con đường Nhà Vua và Con đường Hobbit."
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "Hoàn thành “Cổng Đen” để mở khóa nhân vật này cho Con đường Hobbit."
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "Nhân vật này đi Con đường Pháp Sư. Để mở khóa ở màn này, hãy hoàn thành Con đường Pháp Sư, Con đường Nhà Vua và Con đường Hobbit."
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "Hoàn thành “Núi Diệt Vong” để mở khóa nhân vật đặc biệt này."
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "Nhân vật này đã được chọn."
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "Không thể chơi nhân vật này ở màn này."
+ },
+ {
+  "id": "checkingmedia",
+  "text": "Đang tìm các bản lưu…"
+ },
+ {
+  "id": "checkpoint",
+  "text": "Điểm lưu"
+ },
+ {
+  "id": "chooseLang",
+  "text": "Hãy chọn ngôn ngữ."
+ },
+ {
+  "id": "cir00",
+  "text": "Cirith Ungol"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "Hoàn thành “Hang ổ Shelob”"
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "Hoàn thành “Hang ổ Shelob”"
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "Hoàn thành “Hang ổ Shelob”"
+ },
+ {
+  "id": "climb",
+  "text": "Leo"
+ },
+ {
+  "id": "code1",
+  "text": "Hồi phục sinh lực"
+ },
+ {
+  "id": "code2",
+  "text": "Chế độ Hoàn hảo"
+ },
+ {
+  "id": "code3",
+  "text": "Luôn ra đòn hủy diệt"
+ },
+ {
+  "id": "code4",
+  "text": "Mọi nâng cấp"
+ },
+ {
+  "id": "code5",
+  "text": "Tên đạn vô hạn"
+ },
+ {
+  "id": "code6",
+  "text": "Tên đạn chấn động"
+ },
+ {
+  "id": "code7",
+  "text": "Bất tử"
+ },
+ {
+  "id": "code8",
+  "text": "Đánh dấu mục tiêu"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) Bắt đầu màn chơi"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) Nhấn ESC để tạm dừng"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) Nhấn giữ LCtrl, LShift và LAlt"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) Nhập mã trên bàn phím số"
+ },
+ {
+  "id": "codeTitle",
+  "text": "Mã bí mật"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "Đã xong"
+ },
+ {
+  "id": "continue",
+  "text": "Tiếp tục"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "Tiếp tục"
+ },
+ {
+  "id": "continueAny",
+  "text": "Nhấn phím bất kỳ để tiếp tục"
+ },
+ {
+  "id": "continuenosave",
+  "text": "Tiếp tục không lưu"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "Cấu hình tay cầm"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "Hãy kết nối tay cầm"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "Kinh nghiệm màn"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "Xếp hạng màn"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "Khi chơi đôi, bạn có thể dùng nhân vật của mình từ bất kỳ bản lưu nào. Chọn “Có” nếu muốn bắt đầu lại từ đầu."
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "Thống kê chơi đôi"
+ },
+ {
+  "id": "cra01",
+  "text": "Núi Diệt Vong"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "Hoàn thành “Cổng Đen” và “Cirith Ungol”"
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "Hoàn thành “Cổng Đen” và “Cirith Ungol”"
+ },
+ {
+  "id": "creditsLabel",
+  "text": "Nhóm thực hiện"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "Nhóm thực hiện"
+ },
+ {
+  "id": "deletegames",
+  "text": "Xóa các bản lưu bị hỏng?"
+ },
+ {
+  "id": "deletinggames",
+  "text": "Đang xóa các bản lưu bị hỏng."
+ },
+ {
+  "id": "dunno",
+  "text": "Hành động"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "Hành động"
+ },
+ {
+  "id": "loadingat",
+  "text": "Hành động"
+ },
+ {
+  "id": "emptygame",
+  "text": "Trống"
+ },
+ {
+  "id": "enterCode",
+  "text": "Để nhập mã:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "Về menu"
+ },
+ {
+  "id": "faramir",
+  "text": "Faramir"
+ },
+ {
+  "id": "fierce",
+  "text": "Đòn mạnh"
+ },
+ {
+  "id": "fireRanged",
+  "text": "Bắn"
+ },
+ {
+  "id": "frodo",
+  "text": "Frodo"
+ },
+ {
+  "id": "gameSetup",
+  "text": "Thiết lập trò chơi"
+ },
+ {
+  "id": "gandalf",
+  "text": "Gandalf"
+ },
+ {
+  "id": "gimli",
+  "text": "Gimli"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "Xuất sắc"
+ },
+ {
+  "id": "gradeFair",
+  "text": "Tạm được"
+ },
+ {
+  "id": "gradeGood",
+  "text": "Tốt"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "Hoàn hảo"
+ },
+ {
+  "id": "hel01",
+  "text": "Hẻm Helm"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "Không thể chơi đôi"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "Không bao giờ được gọi"
+ },
+ {
+  "id": "help",
+  "text": "Trợ giúp"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "Trợ giúp"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "Đổi lựa chọn hoặc giá trị"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "Đổi lựa chọn"
+ },
+ {
+  "id": "helpLabel",
+  "text": "Gợi ý"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "Về màn chơi"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "Chọn"
+ },
+ {
+  "id": "helpOptions",
+  "text": "Tùy chọn"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "Tùy chọn"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "Tùy chọn"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "Trợ giúp"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "Con đường Hobbit"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "Kết nối gặp sự cố"
+ },
+ {
+  "id": "inGameExit",
+  "text": "Về menu"
+ },
+ {
+  "id": "inGameNo",
+  "text": "Không"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "Mẹo"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "Tùy chọn"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "Nhấn Start"
+ },
+ {
+  "id": "inGameRestart",
+  "text": "Thử lại"
+ },
+ {
+  "id": "retry",
+  "text": "Thử lại"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "Bạn đã thất bại"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "Chọn"
+ },
+ {
+  "id": "inGameSure",
+  "text": "Bạn chắc chứ?"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "Bạn chắc chứ?"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "Combo"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "Có"
+ },
+ {
+  "id": "ise01",
+  "text": "Đường đến Isengard"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "Hoàn thành “Cánh đồng Pelennor”"
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "Hoàn thành “Hẻm Helm”"
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "Màu 32 bit"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "Hành động"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "Cần analog"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "Stereo"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "Stereo"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "Âm thanh"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "Chất lượng"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "Quay lại"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "Điều khiển"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "Loại tay cầm:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "Dễ"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "Dễ"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "Khó"
+ },
+ {
+  "id": "optionsHard",
+  "text": "Khó"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "Vừa"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "Vừa"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "Xuất sắc"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "Tạm được"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "Tiến"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "Nhạc"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "Thoại"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "Trò chơi"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "Tốt"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "Cao"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "Tay cầm"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "Phím/Chuột"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "Trái/phải"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "Thấp"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "Nhấn phím muốn gán,"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "hoặc"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc để hủy"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "Vừa"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "Xếp hạng màn:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "Độ nhạy chuột"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "Không"
+ },
+ {
+  "id": "no",
+  "text": "Không"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "Tắt"
+ },
+ {
+  "id": "optionsOff",
+  "text": "Tắt"
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "Bật"
+ },
+ {
+  "id": "optionsOn",
+  "text": "Bật"
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "Tùy chọn"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "Hoàn hảo"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "Người chơi 1"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "Người chơi 2"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "Hành động nhân vật"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "Di chuyển nhân vật"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "Đặt lại"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "Nút %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "Phụ đề"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "Phụ đề"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "Chi tiết nhân vật"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "Lên/xuống"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "Hình ảnh"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "Máy tính của bạn không hỗ trợ tính năng này."
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "Chỉ có thể đổi thiết lập này trong menu chính."
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "Có"
+ },
+ {
+  "id": "yes",
+  "text": "Có"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "Đổi góc nhìn"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "Độ khó"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "Độ khó"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "Đánh xa"
+ },
+ {
+  "id": "ranged",
+  "text": "Đánh xa"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "Đánh xa"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "Đánh xa"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "Đòn mạnh"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "Gamma"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "Nhảy lùi"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "Kết liễu"
+ },
+ {
+  "id": "killingmove",
+  "text": "Kết liễu"
+ },
+ {
+  "id": "loadingkm",
+  "text": "Kết liễu"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "Di chuyển nhân vật"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "Di chuyển nhân vật (quay 180°)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "Lùi"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "Tiến"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "Sang trái"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "Sang phải"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "Đỡ đòn"
+ },
+ {
+  "id": "parry",
+  "text": "Đỡ đòn"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "Tạm dừng"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "Tạm dừng"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "Đòn vật lý"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "Độ phân giải"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "Chất lượng hiệu ứng"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "Chất lượng bóng đổ"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "Kỹ năng đặc biệt"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "Đòn nhanh"
+ },
+ {
+  "id": "speed",
+  "text": "Đòn nhanh"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "Nút"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "Các nút"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "Joystick"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "C.Trái"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "C.Giữa"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "Chuột"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "C.Phải"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "Thoát"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "Đang tải…"
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "NHẤN PHÍM BẤT KỲ"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "Tiếp tục"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "Bạn có muốn"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "thử lại không?"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "Down Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "Left Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Left WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "Right Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Right WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "Space"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "Up Arrow"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "Cú đá"
+ },
+ {
+  "id": "kills",
+  "text": "Hạ gục"
+ },
+ {
+  "id": "kingPath",
+  "text": "Con đường Nhà Vua"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. Bảo lưu mọi quyền. The Lord of the Rings™, The Return of the King™ cùng tên các nhân vật, vật phẩm, sự kiện và địa danh trong đó là nhãn hiệu của The Saul Zaentz Company d/b/a Tolkien Enterprises, được sử dụng theo giấy phép của New Line Productions, Inc. Mã trò chơi và một số yếu tố nghe nhìn © 2003 Electronic Arts Inc. Bảo lưu mọi quyền."
+ },
+ {
+  "id": "legal2",
+  "text": "Bản dịch nháp"
+ },
+ {
+  "id": "legolas",
+  "text": "Legolas"
+ },
+ {
+  "id": "level",
+  "text": "Cấp"
+ },
+ {
+  "id": "levelUp",
+  "text": "Lên cấp!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "Tải nhân vật từ bản lưu khác?"
+ },
+ {
+  "id": "loadGame1",
+  "text": "Bản lưu 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "Bản lưu 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "Bản lưu 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "Bản lưu 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "Bản lưu 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "Bản lưu 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "Bản lưu 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "Bản lưu 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "Bản lưu 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "Bản lưu 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "Chọn bản lưu để tải"
+ },
+ {
+  "id": "loadgame",
+  "text": "Chọn bản lưu để tải"
+ },
+ {
+  "id": "loaderror",
+  "text": "Đã xảy ra lỗi khi tải dữ liệu."
+ },
+ {
+  "id": "loading",
+  "text": "Đang tải"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "Nhấn nút hành động để dùng đồ vật ở những chỗ đặc biệt."
+ },
+ {
+  "id": "loadingex",
+  "text": "Thanh kinh nghiệm"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "Giành điểm kinh nghiệm để tăng cấp nhân vật và mua nâng cấp. Dùng combo phức tạp để làm đầy thanh kỹ thuật và nhận nhiều kinh nghiệm nhất."
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "Dùng nút này để kết liễu kẻ địch đã ngã."
+ },
+ {
+  "id": "loadingsk",
+  "text": "Thanh kỹ thuật"
+ },
+ {
+  "id": "loadingsp",
+  "text": "Kỹ năng đặc biệt"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "Tổ hợp nút này kích hoạt kỹ năng đặc biệt của nhân vật."
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "Chơi đôi"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "Thoát"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "Chơi mạng"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "Trailer"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "Nhấn Start"
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "Nhấn phím bất kỳ"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "Chơi đơn"
+ },
+ {
+  "id": "merry",
+  "text": "Merry"
+ },
+ {
+  "id": "min00",
+  "text": "Minas Tirith – Trên tường thành"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "Hoàn thành “Đường đến Isengard”"
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "Hoàn thành “Đường đến Isengard”"
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "Hoàn thành “Đường đến Isengard”"
+ },
+ {
+  "id": "min02",
+  "text": "Cổng Nam"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "Hoàn thành “Vua Người Chết”"
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "Hoàn thành “Vua Người Chết”"
+ },
+ {
+  "id": "min04",
+  "text": "Minas Tirith – Sân trong"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "Hoàn thành “Minas Tirith – Trên tường thành”"
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "Hoàn thành “Minas Tirith – Trên tường thành”"
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "Hoàn thành “Minas Tirith – Trên tường thành”"
+ },
+ {
+  "id": "newgame",
+  "text": "Trò chơi mới"
+ },
+ {
+  "id": "newloadNew",
+  "text": "Trò chơi mới"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "Tải trò chơi"
+ },
+ {
+  "id": "newmediafull",
+  "text": "Ổ đĩa đã đầy. Không đủ chỗ trống để lưu trò chơi."
+ },
+ {
+  "id": "newplay",
+  "text": "Tiếp tục không lưu"
+ },
+ {
+  "id": "newstarting",
+  "text": "Đang bắt đầu…"
+ },
+ {
+  "id": "nogames",
+  "text": "Không tìm thấy bản lưu “Chúa tể của những chiếc nhẫn: Sự trở lại của nhà vua”."
+ },
+ {
+  "id": "objective0",
+  "text": "Nhấn nút hành động để dùng đồ vật."
+ },
+ {
+  "id": "objective1",
+  "text": "Dùng đòn mạnh để phá khiên của kẻ địch."
+ },
+ {
+  "id": "objective10",
+  "text": "Dùng đuốc đốt mạng nhện và kén."
+ },
+ {
+  "id": "objective11",
+  "text": "Khi ẩn mình dưới áo choàng, hobbit có thể dùng nút kết liễu để đâm lén kẻ địch từ phía sau."
+ },
+ {
+  "id": "objective12",
+  "text": "Dùng đòn mạnh hoặc đòn vật lý đẩy Gollum xuống vực."
+ },
+ {
+  "id": "objective14",
+  "text": "Làm Gorbag choáng để gây sát thương cho hắn."
+ },
+ {
+  "id": "objective15",
+  "text": "Hạ các chiến binh Người Chết để vua của chúng lộ sơ hở."
+ },
+ {
+  "id": "objective16",
+  "text": "Vượt qua 20 đợt tấn công để thoát khỏi Palantir và nhận thêm kinh nghiệm."
+ },
+ {
+  "id": "objective17",
+  "text": "Vượt qua 20 đợt tấn công để thoát khỏi Palantir và nhận thêm kinh nghiệm."
+ },
+ {
+  "id": "objective2",
+  "text": "Combo giúp hạ kẻ địch nhanh hơn."
+ },
+ {
+  "id": "objective3",
+  "text": "Lên đỉnh tường thành để mở cổng."
+ },
+ {
+  "id": "objective4",
+  "text": "Nỏ lớn và giáo trận phá giáp Mumakil chỉ bằng một đòn."
+ },
+ {
+  "id": "objective5",
+  "text": "Ở gần các thành viên Đoàn Hộ Nhẫn để bảo vệ họ."
+ },
+ {
+  "id": "objective6",
+  "text": "Đỡ đòn để chặn đòn của kẻ địch và gạt mũi tên."
+ },
+ {
+  "id": "objective7",
+  "text": "Dùng đòn vật lý xô đổ thang để ngăn quân địch tràn lên."
+ },
+ {
+  "id": "objective8",
+  "text": "Lúc nguy cấp, hãy dùng kỹ năng đặc biệt."
+ },
+ {
+  "id": "objective9",
+  "text": "Lúc nguy cấp, hãy dùng kỹ năng đặc biệt."
+ },
+ {
+  "id": "ok",
+  "text": "OK"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "Âm lượng trò chơi"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "Tùy chọn"
+ },
+ {
+  "id": "optionsMono",
+  "text": "Mono"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "Âm lượng nhạc"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "Âm thanh"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "Surround"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "Âm lượng thoại"
+ },
+ {
+  "id": "osg01",
+  "text": "Thoát khỏi Osgiliath"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "Hoàn thành “Cổng Đen”"
+ },
+ {
+  "id": "overwrite",
+  "text": "Ghi đè bản lưu “Chúa tể của những chiếc nhẫn: Sự trở lại của nhà vua”?"
+ },
+ {
+  "id": "pat01",
+  "text": "Lối Người Chết"
+ },
+ {
+  "id": "pat02",
+  "text": "Vua Người Chết"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "Hoàn thành “Lối Người Chết”"
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "Hoàn thành “Lối Người Chết”"
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "Hoàn thành “Lối Người Chết”"
+ },
+ {
+  "id": "pel01",
+  "text": "Cánh đồng Pelennor"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "Hoàn thành “Cổng Nam”"
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "Hoàn thành “Cổng Nam”"
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "Hoàn thành “Cổng Nam”"
+ },
+ {
+  "id": "perfectMode",
+  "text": "Hoàn hảo!"
+ },
+ {
+  "id": "pippin",
+  "text": "Pippin"
+ },
+ {
+  "id": "playanyway",
+  "text": "Bắt đầu chơi"
+ },
+ {
+  "id": "player",
+  "text": "Người chơi"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "Đã mua"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "Đã mua"
+ },
+ {
+  "id": "purgegames",
+  "text": "Xóa bản lưu"
+ },
+ {
+  "id": "reading",
+  "text": "Đang tải bản lưu…"
+ },
+ {
+  "id": "removecorrupt",
+  "text": "Đang xóa tệp bị hỏng."
+ },
+ {
+  "id": "replay",
+  "text": "Chơi lại"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "Bạn chắc chứ? Kết quả lần chơi trước của màn này sẽ mất."
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "Hồi sinh sau"
+ },
+ {
+  "id": "sam",
+  "text": "Sam"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "Lưu trò chơi?"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "Lưu tiến trình của người chơi 2?"
+ },
+ {
+  "id": "saveLabel",
+  "text": "Chọn ô lưu"
+ },
+ {
+  "id": "saved",
+  "text": "Đã lưu."
+ },
+ {
+  "id": "saveerror",
+  "text": "Đã xảy ra lỗi khi lưu dữ liệu."
+ },
+ {
+  "id": "savegame",
+  "text": "Chọn ô lưu"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s – đơn: %d%%, đôi: %d%% – %02d/%02d, %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "Ổ đĩa đã đầy. Không đủ chỗ trống để lưu trò chơi."
+ },
+ {
+  "id": "saving",
+  "text": "Đang lưu dữ liệu…"
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "Bạn chắc chứ? Mọi tiến trình chưa lưu của trò chơi này sẽ mất."
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "Có thể chơi"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "Đã hoàn thành “Hẻm Helm”. Hãy hoàn thành “Núi Diệt Vong” để chơi lại."
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "Chọn màn chơi"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "Đã khóa"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "Chưa chơi"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "Kinh nghiệm màn:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "Xếp hạng màn:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "Hạng “Tạm được” dễ đạt nhất nhưng cho ít kinh nghiệm nhất."
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "Hạng “Tốt” và “Xuất sắc” đáng giá hơn, nhưng bạn phải đánh trúng nhiều đòn liên tiếp mà không bị thương."
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "Giành điểm kinh nghiệm để tăng cấp nhân vật và học những kỹ năng, nâng cấp mạnh hơn."
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "Thanh kỹ thuật quyết định hạng của mỗi lần hạ địch. Càng nhiều đòn trúng liên tiếp, hạng càng cao."
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "Làm đầy thanh kỹ thuật tới hạng “Hoàn hảo” để gây thêm sát thương và nhận nhiều kinh nghiệm nhất."
+ },
+ {
+  "id": "secretCharacter",
+  "text": "Nhân vật bí mật"
+ },
+ {
+  "id": "secretLevel",
+  "text": "Màn chơi và tư liệu bí mật"
+ },
+ {
+  "id": "she01",
+  "text": "Hang ổ Shelob"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "Hoàn thành “Thoát khỏi Osgiliath”"
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "Hoàn thành “Thoát khỏi Osgiliath”"
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "Hoàn thành “Thoát khỏi Osgiliath”"
+ },
+ {
+  "id": "skill",
+  "text": "Kỹ thuật"
+ },
+ {
+  "id": "specialFeature",
+  "text": "Tư liệu bổ sung"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "Tranh ý tưởng phim"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "Tranh ý tưởng của phim: Jeremy Bennett, John Howe, Paul Lasaine và Alan Lee"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "Hobbit nói về game"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "Các hobbit kể về trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialhelm3",
+  "text": "Làm nên trò chơi"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "Hậu trường: quá trình làm nên trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialise01",
+  "text": "Phỏng vấn Christopher Lee"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "Christopher Lee nói về vai Saruman trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialmin00",
+  "text": "Phỏng vấn Ian McKellen"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "Ian McKellen nói về vai Gandalf trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialmin02",
+  "text": "Ảnh hậu trường phim"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "Ảnh trường quay loạt phim “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialosg01",
+  "text": "Phỏng vấn Sean Astin"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "Sean Astin nói về vai Sam trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialpat01",
+  "text": "Tranh ý tưởng game"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "Tranh ý tưởng của trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialshe01",
+  "text": "Phỏng vấn Elijah Wood"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "Elijah Wood nói về vai Frodo trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialtree1",
+  "text": "Palantir của Saruman"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong”"
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong”"
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong”"
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong”"
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong”"
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong”"
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "Màn chơi bí mật của Palantir"
+ },
+ {
+  "id": "specialtree2",
+  "text": "Phỏng vấn Billy Boyd"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "Billy Boyd nói về vai Pippin trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialtree3",
+  "text": "Phỏng vấn Dominic Monaghan"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "Dominic Monaghan nói về vai Merry trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialtree4",
+  "text": "Phỏng vấn Andy Serkis"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "Andy Serkis nói về vai Gollum trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialtree5",
+  "text": "Phỏng vấn David Wenham"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "David Wenham nói về vai Faramir trong trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialtree6",
+  "text": "Mã bí mật"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "Các mã bí mật mở ra những tính năng ẩn của trò chơi “Chúa tể của những chiếc nhẫn”"
+ },
+ {
+  "id": "specialtree7",
+  "text": "Palantir của Sauron"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "Hoàn thành “Núi Diệt Vong” và đạt cấp 10 với ba nhân vật: Gandalf, Sam, và Aragorn, Legolas hoặc Gimli"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "Màn chơi bí mật của Palantir"
+ },
+ {
+  "id": "test",
+  "text": "Thử nghiệm."
+ },
+ {
+  "id": "total",
+  "text": "Tổng"
+ },
+ {
+  "id": "totalExperience",
+  "text": "Tổng kinh nghiệm"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "Tổng kinh nghiệm:"
+ },
+ {
+  "id": "up",
+  "text": "XP"
+ },
+ {
+  "id": "upgradeAll",
+  "text": "Tất cả"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "Bậc thầy kiếm Gondor"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "Kỹ năng đặc biệt gây thêm sát thương và giúp vào chế độ Hoàn hảo nhanh hơn."
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "Người lập vua"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "Gây thêm sát thương và giúp vào chế độ Hoàn hảo còn nhanh hơn nữa. (Cần “Bậc thầy kiếm Gondor”)"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "Kiếm thuật hoàng gia"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "Tăng sát thương của đòn nhanh."
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "Đòn hủy diệt"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "Thịnh nộ Tuần Du"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "Đòn hủy diệt đánh địch bằng sấm sét."
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "Đòn hủy diệt đánh địch bằng sấm sét."
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "Đòn hủy diệt đánh địch bằng sấm sét."
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "Cuồng nộ hoang dã"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "Đòn hủy diệt mạnh hơn, thiêu cháy kẻ địch. (Cần “Thịnh nộ Tuần Du”)"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "Cơn giận Numenor"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "Đòn hủy diệt mạnh nhất, tung ra một vòng cầu lửa. (Cần “Cuồng nộ hoang dã”)"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "Sức mạnh Đá"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "Sức mạnh Đá"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "Sức mạnh Đá"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "Sức mạnh Đá"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "Sức mạnh Đá"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn."
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn."
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn."
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn."
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "Sức mạnh Sắt"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "Sức mạnh Sắt"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "Sức mạnh Sắt"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "Sức mạnh Sắt"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "Sức mạnh Sắt"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Đá”)"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Đá”)"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Đá”)"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Đá”)"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Đá”)"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "Sức mạnh Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "Sức mạnh Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "Sức mạnh Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "Sức mạnh Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "Sức mạnh Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Sắt”)"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "Sức mạnh Sao Hôm"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Hộ Nhẫn”)"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "Mũi tên tần bì"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "Mũi tên tần bì"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "Mũi tên tần bì"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "Mũi tên tần bì"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "Mũi tên Dunedain"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "Những mũi tên Tiên được ban phước này gây thêm sát thương."
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "Mũi tên Rivendell"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "Những mũi tên này phóng ra tia sét khi trúng đích. (Cần “Mũi tên Dunedain”)"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "Mũi tên mithril"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "Mũi tên mithril"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "Những mũi tên phép này thiêu cháy kẻ địch. (Cần “Mũi tên Rivendell”)"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "Nhân vật"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "Kẻ chém Orc"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "COMBO: hiệu quả để hạ kẻ địch không có khiên."
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "Phán quyết cuối"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "COMBO: gây thương tích, quật ngã rồi kết liễu kẻ địch mạnh."
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "Nước cờ Balrog"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "COMBO: gây thương tích, quật ngã rồi đánh kẻ địch."
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "Giải thoát tăm tối"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "COMBO: nhanh chóng hạ kẻ địch có khiên."
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "Phá khiên"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "COMBO: phá khiên của kẻ địch mạnh, quật ngã rồi giáng đòn."
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "Đòn sấm sét"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "COMBO: chuỗi đòn nhanh và mạnh, hạ một hoặc nhiều kẻ địch không có khiên."
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "Búa của Helm"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "COMBO: chuỗi đòn chết người, phá khiên kẻ địch rồi đánh thêm một đòn."
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "Phán quyết nhanh"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "COMBO: chuỗi đòn nhanh, chí mạng với kẻ địch không có khiên."
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "Uy lực Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "Tăng sát thương mà thành viên Đoàn Hộ Nhẫn gây ra bằng một loại đòn."
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "Kết thúc mua nâng cấp?"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "Nhận được"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "Dùng điểm kinh nghiệm để mua nâng cấp cho nhân vật này hoặc cho cả Đoàn Hộ Nhẫn."
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "Chỉ những nhân vật đã đạt cấp cần thiết mới dùng được nâng cấp của Đoàn Hộ Nhẫn."
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "Chúc mừng! Bạn đã có đủ kinh nghiệm để tăng cấp cho nhân vật."
+ },
+ {
+  "id": "upgradeFF",
+  "text": "Đòn đôi"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "Combo hủy diệt, phá vỡ khiên của kẻ địch."
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "Đoàn Hộ Nhẫn"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "Uy lực Pháp Sư"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "Lá chắn phép gây thêm sát thương và kéo dài lâu hơn."
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "Uy lực Palantir"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "Lá chắn phép hất kẻ địch ra xa hơn và kéo dài lâu hơn. (Cần “Uy lực Pháp Sư”)"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "Phép màu Cảng Xám"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "Lá chắn phép quật ngã kẻ địch và kéo dài lâu hơn. (Cần “Uy lực Palantir”)"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "Uy lực Istari"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "Tăng sát thương của đòn đánh xa và đòn hủy diệt."
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "Sương chiến tranh"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "Đòn này tạo ra một đám sương mù quật ngã kẻ địch."
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "Cơn giận Anor"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "Đòn hủy diệt mạnh hơn, tạo ra một vòng sấm sét. (Cần “Sương chiến tranh”)"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "Ngọn lửa Udun"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "Đòn hủy diệt mạnh nhất, tạo ra một vòng lửa thiêu cháy kẻ địch. (Cần “Cơn giận Anor”)"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Sắt”)"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Sắt”)"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Sắt”)"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Sắt”)"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "Ánh sáng Lữ Khách"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "Tia sét này gây thêm sát thương."
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "Ánh sáng Lò Rèn"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "Tia phép này thiêu cháy kẻ địch. (Cần “Ánh sáng Lữ Khách”)"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "Ánh sáng Valar"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "Tia sáng thuần khiết xuyên qua nhiều kẻ địch và thiêu cháy chúng. (Cần “Ánh sáng Lò Rèn”)"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "Trí tuệ Núi Cô Đơn"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "Kỹ năng đặc biệt gây thêm sát thương và giúp vào chế độ Hoàn hảo nhanh hơn."
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "Rìu thuật hoàng gia"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "Gây thêm sát thương và giúp vào chế độ Hoàn hảo còn nhanh hơn nữa. (Cần “Trí tuệ Núi Cô Đơn”)"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "Rìu thuật người Lùn"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "Tăng sát thương của đòn mạnh."
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "Thịnh nộ người Lùn"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "Cuồng nộ núi non"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "Đòn hủy diệt mạnh hơn, thiêu cháy kẻ địch. (Cần “Thịnh nộ người Lùn”)"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "Cơn giận Moria"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "Đòn hủy diệt mạnh nhất, tung ra một vòng cầu lửa. (Cần “Cuồng nộ núi non”)"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn."
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "Sức mạnh Gloin"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Hộ Nhẫn”)"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Hộ Nhẫn”)"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "Sức mạnh Khazad-dum"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Gloin”)"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "Rìu ném"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "Rìu ném"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "Rìu Erebor"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "Những chiếc rìu ném phù phép này gây thêm sát thương."
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "Rìu Moria"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "Những chiếc rìu phù phép này phóng ra tia sét khi trúng đích. (Cần “Rìu Erebor”)"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "Áo choàng Haldir"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "Hobbit ẩn mình lâu hơn dưới áo choàng Tiên."
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "Áo choàng Celeborn"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "Hobbit ẩn mình lâu hơn dưới áo choàng Tiên. (Cần “Áo choàng Haldir”)"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "Áo choàng Galadriel"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "Hobbit ẩn mình lâu hơn dưới áo choàng Tiên. (Cần “Áo choàng Celeborn”)"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "Sức mạnh lão Gamgee"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "Tăng sát thương của mọi đòn kiếm khi bạn tấn công kẻ địch từ phía sau."
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "Lưỡi kiếm tẩm độc"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "Đòn hủy diệt gây sát thương kéo dài."
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "Mây bóng tối"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "Tạo ra đám mây độc gây sát thương kéo dài. (Cần “Lưỡi kiếm tẩm độc”)"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "Mây thịnh nộ"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "Đám mây độc mạnh nhất, gây sát thương kéo dài. (Cần “Mây bóng tối”)"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "Sức mạnh Người Tí Hon"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "Sức mạnh nhà Baggins"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "Tăng vĩnh viễn sinh lực của bạn. (Cần “Sức mạnh Người Tí Hon”)"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "Dao ném"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "Dao ném"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "Giác quan hobbit"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "Tăng khoảng cách mà hobbit có thể nhắm vào kẻ địch."
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "Dao găm tẩm độc"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "Mỗi con dao găm trúng đích gây sát thương kéo dài."
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "Dao găm Morgul"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "Đòn đánh xa mạnh nhất của hobbit. (Cần “Dao găm tẩm độc”)"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "Đòn chí tử"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "Đòn chí tử"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "Nâng cấp"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "Ánh sáng Lothlorien"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "Kỹ năng đặc biệt gây thêm sát thương và giúp vào chế độ Hoàn hảo nhanh hơn."
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "Quà của Galadriel"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "Gây thêm sát thương và giúp vào chế độ Hoàn hảo còn nhanh hơn nữa. (Cần “Ánh sáng Lothlorien”)"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "Cung thuật Tiên tộc"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "Mỗi lần bắn phóng hai mũi tên vào hai mục tiêu."
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "Thịnh nộ Tiên tộc"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "Cuồng nộ Elrond"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "Đòn hủy diệt mạnh hơn, thiêu cháy kẻ địch. (Cần “Thịnh nộ Tiên tộc”)"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "Mũi tên Mirkwood"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "Những mũi tên Tiên được ban phước này gây thêm sát thương."
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "Mũi tên Lothlorien"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "Những mũi tên này phóng ra tia sét khi trúng đích. (Cần “Mũi tên Mirkwood”)"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "Mũi tên Valar"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "Những mũi tên phép này thiêu cháy kẻ địch. (Cần “Mũi tên Lothlorien”)"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "Những mũi tên này xuyên qua và thiêu cháy mọi kẻ địch trên đường bay. (Cần “Mũi tên Valar”)"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "Khắc tinh Orc"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "LIÊN HOÀN: đỡ đòn rồi lập tức hạ gục tên Orc đang tấn công."
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "Khắc tinh chiến binh"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "LIÊN HOÀN: đỡ đòn rồi lập tức hạ gục kẻ địch cỡ người."
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "Khắc tinh Sauron"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "LIÊN HOÀN: đỡ đòn rồi lập tức hạ gục tên Uruk đang tấn công."
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "Chưa mở khóa."
+ },
+ {
+  "id": "upgradeNA",
+  "text": "N/A"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "Bạn không đủ điểm kinh nghiệm để mua nâng cấp này."
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "Tử địa"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "Kéo dài chế độ Hoàn hảo khi chiến đấu."
+ },
+ {
+  "id": "upgradePoints",
+  "text": "Điểm kinh nghiệm"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "Điểm kinh nghiệm:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "Vùng dậy báo thù"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "Tấn công ngay khi đứng dậy để đánh úp kẻ địch."
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "Đòn ba"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "Combo nhanh, hiệu quả với kẻ địch nhỏ không có khiên."
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "Mua nâng cấp này?"
+ },
+ {
+  "id": "useAbilities",
+  "text": "Dùng nâng cấp của Đoàn Hộ Nhẫn"
+ },
+ {
+  "id": "wantToSave",
+  "text": "Lưu trò chơi?"
+ },
+ {
+  "id": "wizardPath",
+  "text": "Con đường Pháp Sư"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]

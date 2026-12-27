@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "เยอรมัน"
+ },
+ {
+  "id": "ENG",
+  "text": "ไทย"
+ },
+ {
+  "id": "FRA",
+  "text": "ฝรั่งเศส"
+ },
+ {
+  "id": "ITA",
+  "text": "อิตาลี"
+ },
+ {
+  "id": "NLD",
+  "text": "ดัตช์"
+ },
+ {
+  "id": "POL",
+  "text": "โปแลนด์"
+ },
+ {
+  "id": "POR",
+  "text": "โปรตุเกส"
+ },
+ {
+  "id": "SPA",
+  "text": "สเปน"
+ },
+ {
+  "id": "SWE",
+  "text": "สวีเดน"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "มีความสามารถใหม่"
+ },
+ {
+  "id": "aragorn",
+  "text": "อารากอร์น"
+ },
+ {
+  "id": "areyousure",
+  "text": "แน่ใจหรือไม่?"
+ },
+ {
+  "id": "back",
+  "text": "กลับ"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "กลับ"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "กลับ"
+ },
+ {
+  "id": "badgames",
+  "text": "ไฟล์บันทึกเสียหาย"
+ },
+ {
+  "id": "badmedia",
+  "text": "ไม่พบไฟล์"
+ },
+ {
+  "id": "bla01",
+  "text": "ประตูดำ"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "ผ่าน \"ทุ่งเพเลนนอร์\" และ \"มินัสทิริธ - ลานชั้นใน\""
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "ผ่าน \"ทุ่งเพเลนนอร์\" และ \"มินัสทิริธ - ลานชั้นใน\""
+ },
+ {
+  "id": "cancel",
+  "text": "ยกเลิก"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "ผู้เล่น 1 เลือกผู้กล้า"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "ผู้เล่น 2 เลือกผู้กล้า"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "ผ่านแล้ว"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "ผู้กล้าผู้นี้ผ่านด่านนี้แล้ว หากต้องการเล่นซ้ำ ให้ผ่าน \"เมาท์ดูม\" ก่อน"
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "ผ่าน \"เมาท์ดูม\" เพื่อปลดล็อกผู้กล้าลับผู้นี้"
+ },
+ {
+  "id": "charselLocked",
+  "text": "ล็อก"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "ผู้กล้าผู้นี้ยังเลือกไม่ได้ในขณะนี้"
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "ผู้กล้าผู้นี้อยู่ในเส้นทางฮอบบิท ต้องผ่านเส้นทางพ่อมด เส้นทางราชา และเส้นทางฮอบบิท จึงจะปลดล็อกในด่านนี้ได้"
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "ผู้กล้าผู้นี้อยู่ในเส้นทางราชา ต้องผ่านเส้นทางพ่อมด เส้นทางราชา และเส้นทางฮอบบิท จึงจะปลดล็อกในด่านนี้ได้"
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "ผ่าน \"ประตูดำ\" เพื่อปลดล็อกผู้กล้าผู้นี้ในเส้นทางฮอบบิท"
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "ผู้กล้าผู้นี้อยู่ในเส้นทางพ่อมด ต้องผ่านเส้นทางพ่อมด เส้นทางราชา และเส้นทางฮอบบิท จึงจะปลดล็อกในด่านนี้ได้"
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "ผ่าน \"เมาท์ดูม\" เพื่อปลดล็อกผู้กล้าพิเศษผู้นี้"
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "ผู้กล้าผู้นี้ถูกเลือกไปแล้ว"
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "ด่านนี้ใช้ผู้กล้าผู้นี้ไม่ได้"
+ },
+ {
+  "id": "checkingmedia",
+  "text": "กำลังค้นหาเกมที่บันทึกไว้..."
+ },
+ {
+  "id": "checkpoint",
+  "text": "เช็กพอยต์"
+ },
+ {
+  "id": "chooseLang",
+  "text": "เลือกภาษา"
+ },
+ {
+  "id": "cir00",
+  "text": "คิริธอุงโกล"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "ผ่าน \"รังของชีล็อบ\""
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "ผ่าน \"รังของชีล็อบ\""
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "ผ่าน \"รังของชีล็อบ\""
+ },
+ {
+  "id": "climb",
+  "text": "ปีน"
+ },
+ {
+  "id": "code1",
+  "text": "ฟื้นพลังชีวิต"
+ },
+ {
+  "id": "code2",
+  "text": "โหมดสมบูรณ์แบบ"
+ },
+ {
+  "id": "code3",
+  "text": "ท่าพิฆาตตลอดเวลา"
+ },
+ {
+  "id": "code4",
+  "text": "อัพเกรดทั้งหมด"
+ },
+ {
+  "id": "code5",
+  "text": "อาวุธยิงไม่จำกัด"
+ },
+ {
+  "id": "code6",
+  "text": "อาวุธยิงพลังกระแทก"
+ },
+ {
+  "id": "code7",
+  "text": "อมตะ"
+ },
+ {
+  "id": "code8",
+  "text": "แสดงเป้าหมาย"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) เริ่มด่าน"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) กด ESC เพื่อหยุดเกม"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) กด LCtrl, LShift และ LAlt ค้างไว้"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) ป้อนรหัสบนแป้นตัวเลข"
+ },
+ {
+  "id": "codeTitle",
+  "text": "รหัสลับ"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "ผ่านแล้ว"
+ },
+ {
+  "id": "continue",
+  "text": "ต่อไป"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "ต่อไป"
+ },
+ {
+  "id": "continueAny",
+  "text": "กดปุ่มใดก็ได้เพื่อไปต่อ"
+ },
+ {
+  "id": "continuenosave",
+  "text": "ไปต่อโดยไม่บันทึก"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "ตั้งค่าคอนโทรลเลอร์"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "โปรดต่อคอนโทรลเลอร์"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "ประสบการณ์จากด่าน"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "ผลงานในด่าน"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "ในการเล่นสองคน ท่านใช้ผู้กล้าจากเกมใดก็ได้ที่บันทึกไว้ เลือก \"ใช่\" หากต้องการเริ่มใหม่ทั้งหมด"
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "สถิติการเล่นสองคน"
+ },
+ {
+  "id": "cra01",
+  "text": "เมาท์ดูม"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "ผ่าน \"ประตูดำ\" และ \"คิริธอุงโกล\""
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "ผ่าน \"ประตูดำ\" และ \"คิริธอุงโกล\""
+ },
+ {
+  "id": "creditsLabel",
+  "text": "ทีมงาน"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "ทีมงาน"
+ },
+ {
+  "id": "deletegames",
+  "text": "ลบไฟล์บันทึกที่เสียหายหรือไม่?"
+ },
+ {
+  "id": "deletinggames",
+  "text": "กำลังลบไฟล์บันทึกที่เสียหาย"
+ },
+ {
+  "id": "dunno",
+  "text": "ใช้งาน"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "ใช้งาน"
+ },
+ {
+  "id": "loadingat",
+  "text": "ใช้งาน"
+ },
+ {
+  "id": "emptygame",
+  "text": "ช่องว่าง"
+ },
+ {
+  "id": "enterCode",
+  "text": "วิธีป้อนรหัส:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "ออกสู่เมนู"
+ },
+ {
+  "id": "faramir",
+  "text": "ฟาราเมียร์"
+ },
+ {
+  "id": "fierce",
+  "text": "โจมตีหนัก"
+ },
+ {
+  "id": "fireRanged",
+  "text": "ยิง"
+ },
+ {
+  "id": "frodo",
+  "text": "โฟรโด"
+ },
+ {
+  "id": "gameSetup",
+  "text": "ตั้งค่าเกม"
+ },
+ {
+  "id": "gandalf",
+  "text": "แกนดัล์ฟ"
+ },
+ {
+  "id": "gimli",
+  "text": "กิมลี"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "ยอดเยี่ยม"
+ },
+ {
+  "id": "gradeFair",
+  "text": "พอใช้"
+ },
+ {
+  "id": "gradeGood",
+  "text": "ดี"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "สมบูรณ์แบบ"
+ },
+ {
+  "id": "hel01",
+  "text": "เฮล์มสดีพ"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "ด่านนี้เล่นสองคนไม่ได้"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "จะไม่ถูกเรียกใช้"
+ },
+ {
+  "id": "help",
+  "text": "ช่วยเหลือ"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "ช่วยเหลือ"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "เปลี่ยนรายการหรือค่า"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "เปลี่ยนรายการ"
+ },
+ {
+  "id": "helpLabel",
+  "text": "คำใบ้"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "ข้อมูลด่าน"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "เลือก"
+ },
+ {
+  "id": "helpOptions",
+  "text": "ตัวเลือก"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "ตัวเลือก"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "ตัวเลือก"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "ช่วยเหลือ"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "เส้นทางฮอบบิท"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "การเชื่อมต่อมีปัญหา"
+ },
+ {
+  "id": "inGameExit",
+  "text": "ออกสู่เมนู"
+ },
+ {
+  "id": "inGameNo",
+  "text": "ไม่"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "คำแนะนำ"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "ตัวเลือก"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "กดปุ่ม Start"
+ },
+ {
+  "id": "inGameRestart",
+  "text": "ลองอีกครั้ง"
+ },
+ {
+  "id": "retry",
+  "text": "ลองอีกครั้ง"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "ท่านพ่ายแพ้แล้ว"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "เลือก"
+ },
+ {
+  "id": "inGameSure",
+  "text": "แน่ใจหรือไม่?"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "แน่ใจหรือไม่?"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "คอมโบ"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "ใช่"
+ },
+ {
+  "id": "ise01",
+  "text": "เส้นทางสู่ไอเซนการ์ด"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "ผ่าน \"ทุ่งเพเลนนอร์\""
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "ผ่าน \"เฮล์มสดีพ\""
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "สี 32 บิต"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "ใช้งาน"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "คันบังคับอะนาล็อก"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "สเตอริโอ"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "สเตอริโอ"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "เสียง"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "คุณภาพ"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "กลับ"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "การควบคุม"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "ชนิดคอนโทรลเลอร์:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "ง่าย"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "ง่าย"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "ยาก"
+ },
+ {
+  "id": "optionsHard",
+  "text": "ยาก"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "ปานกลาง"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "ปานกลาง"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "ยอดเยี่ยม"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "พอใช้"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "ถัดไป"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "ดนตรี"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "เสียงพูด"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "เกม"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "ดี"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "สูง"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "เกมแพด"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "คีย์บอร์ด/เมาส์"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "ซ้าย/ขวา"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "ต่ำ"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "กดปุ่มที่ต้องการกำหนด"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "หรือ"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc เพื่อยกเลิก"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "ปานกลาง"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "ผลงานในด่าน:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "ความไวเมาส์"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "ไม่"
+ },
+ {
+  "id": "no",
+  "text": "ไม่"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "ปิด"
+ },
+ {
+  "id": "optionsOff",
+  "text": "ปิด"
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "เปิด"
+ },
+ {
+  "id": "optionsOn",
+  "text": "เปิด"
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "ตัวเลือก"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "สมบูรณ์แบบ"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "ผู้เล่น 1"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "ผู้เล่น 2"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "การต่อสู้ของผู้กล้า"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "การเคลื่อนที่ของผู้กล้า"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "คืนค่าเดิม"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "ปุ่ม %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "คำบรรยาย"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "คำบรรยาย"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "รายละเอียดตัวละคร"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "ขึ้น/ลง"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "ภาพ"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "คอมพิวเตอร์ของท่านไม่รองรับคุณสมบัตินี้"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "เปลี่ยนค่านี้ได้จากเมนูหลักเท่านั้น"
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "ใช่"
+ },
+ {
+  "id": "yes",
+  "text": "ใช่"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "เปลี่ยนมุมกล้อง"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "ความยาก"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "ความยาก"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "โจมตีระยะไกล"
+ },
+ {
+  "id": "ranged",
+  "text": "โจมตีระยะไกล"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "โจมตีระยะไกล"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "โจมตีระยะไกล"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "โจมตีหนัก"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "แกมมา"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "กระโดดถอย"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "ท่าปลิดชีพ"
+ },
+ {
+  "id": "killingmove",
+  "text": "ท่าปลิดชีพ"
+ },
+ {
+  "id": "loadingkm",
+  "text": "ท่าปลิดชีพ"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "เคลื่อนที่"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "เคลื่อนที่ (หมุน 180 องศา)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "ถอยหลัง"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "เดินหน้า"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "ไปทางซ้าย"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "ไปทางขวา"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "ปัดป้อง"
+ },
+ {
+  "id": "parry",
+  "text": "ปัดป้อง"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "หยุดเกม"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "หยุดเกม"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "โจมตีกายภาพ"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "ความละเอียดหน้าจอ"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "คุณภาพเอฟเฟกต์"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "คุณภาพเงา"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "ความสามารถพิเศษ"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "โจมตีเร็ว"
+ },
+ {
+  "id": "speed",
+  "text": "โจมตีเร็ว"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "ปุ่ม"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "ปุ่ม"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "จอยสติ๊ก"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "คลิกซ้าย"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "คลิกกลาง"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "เมาส์"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "คลิกขวา"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "ออก"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "กำลังโหลด..."
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "กดปุ่มใดก็ได้"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "เล่นต่อ"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "ท่านต้องการ"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "ลองอีกครั้งหรือไม่?"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "ลูกศรลง"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "ลูกศรซ้าย"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Left WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "ลูกศรขวา"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Right WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "Space"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "ลูกศรขึ้น"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "เตะ"
+ },
+ {
+  "id": "kills",
+  "text": "สังหาร"
+ },
+ {
+  "id": "kingPath",
+  "text": "เส้นทางราชา"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. สงวนลิขสิทธิ์ทั้งหมด The Lord of the Rings™, The Return of the King™ ตลอดจนชื่อตัวละคร สิ่งของ เหตุการณ์ และสถานที่ในเรื่อง เป็นเครื่องหมายการค้าของ The Saul Zaentz Company d/b/a Tolkien Enterprises ซึ่งใช้ภายใต้ใบอนุญาตโดย New Line Productions, Inc. รหัสเกมและองค์ประกอบภาพและเสียงบางส่วน © 2003 Electronic Arts Inc. สงวนลิขสิทธิ์ทั้งหมด"
+ },
+ {
+  "id": "legal2",
+  "text": "ฉบับแปลร่าง"
+ },
+ {
+  "id": "legolas",
+  "text": "เลโกลัส"
+ },
+ {
+  "id": "level",
+  "text": "ระดับ"
+ },
+ {
+  "id": "levelUp",
+  "text": "เลื่อนระดับ!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "โหลดผู้กล้าจากเกมอื่นหรือไม่?"
+ },
+ {
+  "id": "loadGame1",
+  "text": "เกม 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "เกม 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "เกม 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "เกม 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "เกม 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "เกม 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "เกม 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "เกม 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "เกม 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "เกม 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "เลือกเกมที่จะโหลด"
+ },
+ {
+  "id": "loadgame",
+  "text": "เลือกเกมที่จะโหลด"
+ },
+ {
+  "id": "loaderror",
+  "text": "เกิดข้อผิดพลาดขณะโหลดข้อมูล"
+ },
+ {
+  "id": "loading",
+  "text": "กำลังโหลด"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "กดปุ่มใช้งาน เพื่อใช้สิ่งของในจุดพิเศษ"
+ },
+ {
+  "id": "loadingex",
+  "text": "แถบประสบการณ์"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "สะสมแต้มประสบการณ์เพื่อเลื่อนระดับผู้กล้าและซื้ออัพเกรด ใช้คอมโบขั้นสูงเติมแถบทักษะให้เต็ม เพื่อรับประสบการณ์ให้มากที่สุด"
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "ใช้ปุ่มนี้ปลิดชีพศัตรูที่ล้มลง"
+ },
+ {
+  "id": "loadingsk",
+  "text": "แถบทักษะ"
+ },
+ {
+  "id": "loadingsp",
+  "text": "ความสามารถพิเศษ"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "กดปุ่มชุดนี้ เพื่อเรียกใช้ความสามารถพิเศษของผู้กล้า"
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "เล่นสองคน"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "ออก"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "ออนไลน์"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "เทรลเลอร์"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "กดปุ่ม Start"
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "กดปุ่มใดก็ได้"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "เล่นคนเดียว"
+ },
+ {
+  "id": "merry",
+  "text": "เมอร์รี่"
+ },
+ {
+  "id": "min00",
+  "text": "มินัสทิริธ - บนกำแพง"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "ผ่าน \"เส้นทางสู่ไอเซนการ์ด\""
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "ผ่าน \"เส้นทางสู่ไอเซนการ์ด\""
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "ผ่าน \"เส้นทางสู่ไอเซนการ์ด\""
+ },
+ {
+  "id": "min02",
+  "text": "ประตูทิศใต้"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "ผ่าน \"ราชาแห่งคนตาย\""
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "ผ่าน \"ราชาแห่งคนตาย\""
+ },
+ {
+  "id": "min04",
+  "text": "มินัสทิริธ - ลานชั้นใน"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "ผ่าน \"มินัสทิริธ - บนกำแพง\""
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "ผ่าน \"มินัสทิริธ - บนกำแพง\""
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "ผ่าน \"มินัสทิริธ - บนกำแพง\""
+ },
+ {
+  "id": "newgame",
+  "text": "เกมใหม่"
+ },
+ {
+  "id": "newloadNew",
+  "text": "เกมใหม่"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "โหลดเกม"
+ },
+ {
+  "id": "newmediafull",
+  "text": "ดิสก์เต็ม พื้นที่ว่างไม่พอสำหรับบันทึกเกม"
+ },
+ {
+  "id": "newplay",
+  "text": "ไปต่อโดยไม่บันทึก"
+ },
+ {
+  "id": "newstarting",
+  "text": "กำลังเริ่มเกม..."
+ },
+ {
+  "id": "nogames",
+  "text": "ไม่พบเกมที่บันทึกไว้ของ \"เดอะลอร์ดออฟเดอะริงส์: มหาสงครามชิงพิภพ\""
+ },
+ {
+  "id": "objective0",
+  "text": "กดปุ่มใช้งาน เพื่อใช้สิ่งของ"
+ },
+ {
+  "id": "objective1",
+  "text": "ใช้การโจมตีหนักทำลายโล่ของศัตรู"
+ },
+ {
+  "id": "objective10",
+  "text": "ใช้คบไฟเผาใยแมงมุมและรังไหม"
+ },
+ {
+  "id": "objective11",
+  "text": "เมื่อซ่อนตัวใต้เสื้อคลุม ฮอบบิทใช้ปุ่มท่าปลิดชีพแทงศัตรูจากด้านหลังได้"
+ },
+ {
+  "id": "objective12",
+  "text": "ใช้การโจมตีหนักหรือโจมตีกายภาพ ผลักกอลลัมให้ตกจากขอบผา"
+ },
+ {
+  "id": "objective14",
+  "text": "ทำให้กอร์บักมึนงงก่อน จึงจะทำอันตรายมันได้"
+ },
+ {
+  "id": "objective15",
+  "text": "สังหารเหล่านักรบคนตาย แล้วราชาจะเผยจุดอ่อน"
+ },
+ {
+  "id": "objective16",
+  "text": "เอาชนะให้ครบ 20 ระลอก เพื่อออกจากพาลันเทียร์และรับประสบการณ์เพิ่ม"
+ },
+ {
+  "id": "objective17",
+  "text": "เอาชนะให้ครบ 20 ระลอก เพื่อออกจากพาลันเทียร์และรับประสบการณ์เพิ่ม"
+ },
+ {
+  "id": "objective2",
+  "text": "ใช้คอมโบเพื่อสังหารศัตรูให้เร็วขึ้น"
+ },
+ {
+  "id": "objective3",
+  "text": "ขึ้นไปบนยอดกำแพงเพื่อเปิดประตู"
+ },
+ {
+  "id": "objective4",
+  "text": "เครื่องยิงธนูและหอกศึก ทำลายเกราะของมูมากิลได้ในครั้งเดียว"
+ },
+ {
+  "id": "objective5",
+  "text": "อยู่ใกล้สมาชิกคณะแหวน เพื่อปกป้องพวกเขา"
+ },
+ {
+  "id": "objective6",
+  "text": "ใช้การปัดป้อง เพื่อกันการโจมตีของศัตรูและปัดลูกธนู"
+ },
+ {
+  "id": "objective7",
+  "text": "ใช้การโจมตีกายภาพผลักบันไดให้ล้ม เพื่อสกัดศัตรูที่บุกมา"
+ },
+ {
+  "id": "objective8",
+  "text": "ใช้ความสามารถพิเศษเมื่อตกอยู่ในที่คับขัน"
+ },
+ {
+  "id": "objective9",
+  "text": "ใช้ความสามารถพิเศษเมื่อตกอยู่ในที่คับขัน"
+ },
+ {
+  "id": "ok",
+  "text": "ตกลง"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "ระดับเสียงเกม"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "ตัวเลือก"
+ },
+ {
+  "id": "optionsMono",
+  "text": "โมโน"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "ระดับเสียงดนตรี"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "เสียง"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "เซอร์ราวด์"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "ระดับเสียงพูด"
+ },
+ {
+  "id": "osg01",
+  "text": "หนีจากออสกิลเลียธ"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "ผ่าน \"ประตูดำ\""
+ },
+ {
+  "id": "overwrite",
+  "text": "เขียนทับเกมที่บันทึกไว้ของ \"เดอะลอร์ดออฟเดอะริงส์: มหาสงครามชิงพิภพ\" หรือไม่?"
+ },
+ {
+  "id": "pat01",
+  "text": "เส้นทางมรณะ"
+ },
+ {
+  "id": "pat02",
+  "text": "ราชาแห่งคนตาย"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "ผ่าน \"เส้นทางมรณะ\""
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "ผ่าน \"เส้นทางมรณะ\""
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "ผ่าน \"เส้นทางมรณะ\""
+ },
+ {
+  "id": "pel01",
+  "text": "ทุ่งเพเลนนอร์"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "ผ่าน \"ประตูทิศใต้\""
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "ผ่าน \"ประตูทิศใต้\""
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "ผ่าน \"ประตูทิศใต้\""
+ },
+ {
+  "id": "perfectMode",
+  "text": "สมบูรณ์แบบ!"
+ },
+ {
+  "id": "pippin",
+  "text": "ปิ๊ปปิ้น"
+ },
+ {
+  "id": "playanyway",
+  "text": "เริ่มเกม"
+ },
+ {
+  "id": "player",
+  "text": "ผู้เล่น"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "ซื้อแล้ว"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "ซื้อแล้ว"
+ },
+ {
+  "id": "purgegames",
+  "text": "ลบเกมที่บันทึกไว้"
+ },
+ {
+  "id": "reading",
+  "text": "กำลังโหลดเกมที่บันทึกไว้..."
+ },
+ {
+  "id": "removecorrupt",
+  "text": "กำลังลบไฟล์ที่เสียหาย"
+ },
+ {
+  "id": "replay",
+  "text": "เล่นซ้ำ"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "แน่ใจหรือไม่? ผลการเล่นด่านนี้ครั้งก่อนจะหายไป"
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "กลับมาในอีก"
+ },
+ {
+  "id": "sam",
+  "text": "แซม"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "บันทึกเกมหรือไม่?"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "บันทึกความคืบหน้าของผู้เล่น 2 หรือไม่?"
+ },
+ {
+  "id": "saveLabel",
+  "text": "เลือกช่องบันทึก"
+ },
+ {
+  "id": "saved",
+  "text": "บันทึกแล้ว"
+ },
+ {
+  "id": "saveerror",
+  "text": "เกิดข้อผิดพลาดขณะบันทึกข้อมูล"
+ },
+ {
+  "id": "savegame",
+  "text": "เลือกช่องบันทึก"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s - เดี่ยว: %d%%, คู่: %d%% - %02d/%02d, %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "ดิสก์เต็ม พื้นที่ว่างไม่พอสำหรับบันทึกเกม"
+ },
+ {
+  "id": "saving",
+  "text": "กำลังบันทึกข้อมูล..."
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "แน่ใจหรือไม่? ความคืบหน้าที่ยังไม่ได้บันทึกในเกมนี้จะหายไปทั้งหมด"
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "เล่นได้"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "ผ่าน \"เฮล์มสดีพ\" แล้ว หากต้องการเล่นซ้ำ ให้ผ่าน \"เมาท์ดูม\" ก่อน"
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "เลือกด่าน"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "ล็อก"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "ยังไม่ผ่าน"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "ประสบการณ์จากด่าน:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "ผลงานในด่าน:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "ผลงาน \"พอใช้\" ได้มาง่ายที่สุด แต่ให้ประสบการณ์น้อยที่สุด"
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "ผลงาน \"ดี\" และ \"ยอดเยี่ยม\" มีค่ามากกว่า แต่ต้องโจมตีเข้าเป้าติดต่อกันหลายครั้งโดยไม่บาดเจ็บ"
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "สะสมแต้มประสบการณ์เพื่อเลื่อนระดับผู้กล้า และเรียนรู้ทักษะกับอัพเกรดที่ทรงพลังยิ่งขึ้น"
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "แถบทักษะเป็นตัวกำหนดผลงานของการสังหารแต่ละครั้ง ยิ่งโจมตีเข้าเป้าติดต่อกันมาก ผลงานยิ่งดี"
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "เติมแถบทักษะให้ถึงขั้น \"สมบูรณ์แบบ\" เพื่อสร้างความเสียหายได้มากขึ้น และรับประสบการณ์มากที่สุด"
+ },
+ {
+  "id": "secretCharacter",
+  "text": "ผู้กล้าลับ"
+ },
+ {
+  "id": "secretLevel",
+  "text": "ด่านลับและเนื้อหาลับ"
+ },
+ {
+  "id": "she01",
+  "text": "รังของชีล็อบ"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "ผ่าน \"หนีจากออสกิลเลียธ\""
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "ผ่าน \"หนีจากออสกิลเลียธ\""
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "ผ่าน \"หนีจากออสกิลเลียธ\""
+ },
+ {
+  "id": "skill",
+  "text": "ทักษะ"
+ },
+ {
+  "id": "specialFeature",
+  "text": "เนื้อหาพิเศษ"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "ภาพแนวคิดภาพยนตร์"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "ภาพแนวคิดของภาพยนตร์ โดยเจเรมี เบนเนตต์, จอห์น ฮาว, พอล ลาเซน และอลัน ลี"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "ฮอบบิทพูดถึงเกม"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "เหล่าฮอบบิทพูดถึงวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialhelm3",
+  "text": "เบื้องหลังวิดีโอเกม"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "เบื้องหลังการสร้างวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialise01",
+  "text": "สัมภาษณ์คริสโตเฟอร์ ลี"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "คริสโตเฟอร์ ลี พูดถึงบทซารูมานในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialmin00",
+  "text": "สัมภาษณ์เอียน แม็กเคลเลน"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "เอียน แม็กเคลเลน พูดถึงบทแกนดัล์ฟในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialmin02",
+  "text": "ภาพจากกองถ่าย"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "ภาพจากกองถ่ายภาพยนตร์ \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialosg01",
+  "text": "สัมภาษณ์ฌอน แอสติน"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "ฌอน แอสติน พูดถึงบทแซมในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialpat01",
+  "text": "ภาพแนวคิดเกม"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "ภาพแนวคิดของวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialshe01",
+  "text": "สัมภาษณ์เอไลจาห์ วูด"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "เอไลจาห์ วูด พูดถึงบทโฟรโดในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialtree1",
+  "text": "พาลันเทียร์ของซารูมาน"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\""
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\""
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\""
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\""
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\""
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\""
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "ด่านลับในพาลันเทียร์"
+ },
+ {
+  "id": "specialtree2",
+  "text": "สัมภาษณ์บิลลี่ บอยด์"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "บิลลี่ บอยด์ พูดถึงบทปิ๊ปปิ้นในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialtree3",
+  "text": "สัมภาษณ์โดมินิก โมนาแฮน"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "โดมินิก โมนาแฮน พูดถึงบทเมอร์รี่ในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialtree4",
+  "text": "สัมภาษณ์แอนดี้ เซอร์คิส"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "แอนดี้ เซอร์คิส พูดถึงบทกอลลัมในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialtree5",
+  "text": "สัมภาษณ์เดวิด เวนแฮม"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "เดวิด เวนแฮม พูดถึงบทฟาราเมียร์ในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialtree6",
+  "text": "รหัสลับ"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "รหัสลับสำหรับเปิดความสามารถที่ซ่อนอยู่ในวิดีโอเกม \"เดอะลอร์ดออฟเดอะริงส์\""
+ },
+ {
+  "id": "specialtree7",
+  "text": "พาลันเทียร์ของเซารอน"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "ผ่าน \"เมาท์ดูม\" และไปให้ถึงระดับ 10 ด้วยผู้กล้า 3 คน คือ แกนดัล์ฟ แซม และอารากอร์น เลโกลัส หรือกิมลี คนใดคนหนึ่ง"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "ด่านลับในพาลันเทียร์"
+ },
+ {
+  "id": "test",
+  "text": "นี่คือการทดสอบ"
+ },
+ {
+  "id": "total",
+  "text": "รวม"
+ },
+ {
+  "id": "totalExperience",
+  "text": "ประสบการณ์รวม"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "ประสบการณ์รวม:"
+ },
+ {
+  "id": "up",
+  "text": "แต้ม"
+ },
+ {
+  "id": "upgradeAll",
+  "text": "ทั้งหมด"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "เจ้าแห่งดาบกอนดอร์"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "ความสามารถพิเศษสร้างความเสียหายมากขึ้น และเข้าสู่โหมดสมบูรณ์แบบเร็วขึ้น"
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "ผู้สร้างราชา"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "สร้างความเสียหายมากขึ้น และเข้าสู่โหมดสมบูรณ์แบบเร็วยิ่งขึ้น (ต้องมี \"เจ้าแห่งดาบกอนดอร์\")"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "วิชาดาบแห่งราชา"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "เพิ่มความเสียหายของการโจมตีเร็ว"
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "ท่าพิฆาต"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "โทสะแห่งนายพราน"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "ท่าพิฆาตที่ฟาดศัตรูด้วยสายฟ้า"
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "ท่าพิฆาตที่ฟาดศัตรูด้วยสายฟ้า"
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "ท่าพิฆาตที่ฟาดศัตรูด้วยสายฟ้า"
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "ความคลั่งแห่งแดนเถื่อน"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "ท่าพิฆาตที่รุนแรงขึ้น เผาศัตรูให้ลุกไหม้ (ต้องมี \"โทสะแห่งนายพราน\")"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "พิโรธแห่งนูเมนอร์"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "ท่าพิฆาตที่รุนแรงที่สุด ปล่อยลูกไฟออกเป็นวงรอบตัว (ต้องมี \"ความคลั่งแห่งแดนเถื่อน\")"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "พลังแห่งศิลา"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "พลังแห่งศิลา"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "พลังแห่งศิลา"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "พลังแห่งศิลา"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "พลังแห่งศิลา"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร"
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร"
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร"
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร"
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "พลังแห่งเหล็กกล้า"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "พลังแห่งเหล็กกล้า"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "พลังแห่งเหล็กกล้า"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "พลังแห่งเหล็กกล้า"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "พลังแห่งเหล็กกล้า"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งศิลา\")"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งศิลา\")"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งศิลา\")"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งศิลา\")"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งศิลา\")"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "พลังแห่งคณะแหวน"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "พลังแห่งคณะแหวน"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "พลังแห่งคณะแหวน"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "พลังแห่งคณะแหวน"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "พลังแห่งคณะแหวน"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งเหล็กกล้า\")"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "พลังแห่งอีเวนสตาร์"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งคณะแหวน\")"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "ลูกธนูไม้แอช"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "ลูกธนูไม้แอช"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "ลูกธนูไม้แอช"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "ลูกธนูไม้แอช"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "ลูกธนูดูเนไดน์"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "ลูกธนูเอลฟ์ที่ได้รับพรเหล่านี้ สร้างความเสียหายเพิ่มขึ้น"
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "ลูกธนูริเวนเดลล์"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "ลูกธนูเหล่านี้ปล่อยสายฟ้าเมื่อถูกเป้าหมาย (ต้องมี \"ลูกธนูดูเนไดน์\")"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "ลูกธนูมิธริล"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "ลูกธนูมิธริล"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "ลูกธนูวิเศษเหล่านี้เผาศัตรูให้ลุกไหม้ (ต้องมี \"ลูกธนูริเวนเดลล์\")"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "ผู้กล้า"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "มือสังหารออร์ค"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "คอมโบ: ใช้สังหารศัตรูที่ไม่มีโล่ได้ดี"
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "คำพิพากษาสุดท้าย"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "คอมโบ: ทำให้บาดเจ็บ ทำให้ล้ม แล้วปลิดชีพศัตรูที่แข็งแกร่ง"
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "กลศึกบัลร็อก"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "คอมโบ: ทำให้บาดเจ็บ ทำให้ล้ม แล้วฟาดซ้ำศัตรู"
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "ปลดปล่อยจากความมืด"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "คอมโบ: เอาชนะศัตรูที่มีโล่ได้รวดเร็ว"
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "ผู้ทลายโล่"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "คอมโบ: ทลายโล่ของศัตรูที่แข็งแกร่ง ทำให้ล้ม แล้วฟาดซ้ำ"
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "สายฟ้าฟาด"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "คอมโบ: โจมตีเร็วและแรงต่อเนื่อง ล้มศัตรูที่ไม่มีโล่ได้หนึ่งหรือหลายตัว"
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "ค้อนแห่งเฮล์ม"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "คอมโบ: ชุดท่ามรณะที่ทลายโล่ของศัตรู แล้วฟาดซ้ำอีกครั้ง"
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "พิพากษาฉับพลัน"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "คอมโบ: ชุดท่ารวดเร็วที่ปลิดชีพศัตรูไม่มีโล่"
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "อำนาจแห่งคณะแหวน"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "เพิ่มความเสียหายของการโจมตีบางแบบ ให้สมาชิกคณะแหวน"
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "ซื้ออัพเกรดเสร็จแล้วใช่หรือไม่?"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "ได้รับ"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "ใช้แต้มประสบการณ์ซื้ออัพเกรดให้ผู้กล้าผู้นี้ หรือให้คณะแหวนทั้งคณะได้"
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "อัพเกรดของคณะแหวน ใช้ได้เฉพาะผู้กล้าที่ถึงระดับที่กำหนด"
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "ยินดีด้วย! ท่านมีประสบการณ์มากพอที่จะเลื่อนระดับผู้กล้าแล้ว"
+ },
+ {
+  "id": "upgradeFF",
+  "text": "ฟาดสองจังหวะ"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "คอมโบรุนแรงที่ทลายโล่ของศัตรู"
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "คณะแหวน"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "อำนาจแห่งพ่อมด"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "โล่เวทมนตร์สร้างความเสียหายมากขึ้นและอยู่ได้นานขึ้น"
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "อำนาจแห่งพาลันเทียร์"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "โล่เวทมนตร์ผลักศัตรูไปไกลขึ้นและอยู่ได้นานขึ้น (ต้องมี \"อำนาจแห่งพ่อมด\")"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "มนตราแห่งเกรย์ฮาเวนส์"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "โล่เวทมนตร์ทำให้ศัตรูล้มและอยู่ได้นานขึ้น (ต้องมี \"อำนาจแห่งพาลันเทียร์\")"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "อำนาจแห่งอิสตาริ"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "เพิ่มความเสียหายของการโจมตีระยะไกลและท่าพิฆาต"
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "หมอกสงคราม"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "การโจมตีนี้ก่อกลุ่มหมอกที่ทำให้ศัตรูล้มลง"
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "พิโรธแห่งอานอร์"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "ท่าพิฆาตที่รุนแรงขึ้น สร้างวงสายฟ้ารอบตัว (ต้องมี \"หมอกสงคราม\")"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "เปลวเพลิงแห่งอูดูน"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "ท่าพิฆาตที่รุนแรงที่สุด สร้างวงเพลิงเผาศัตรูให้ลุกไหม้ (ต้องมี \"พิโรธแห่งอานอร์\")"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งเหล็กกล้า\")"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งเหล็กกล้า\")"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งเหล็กกล้า\")"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งเหล็กกล้า\")"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "แสงแห่งผู้จาริก"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "สายฟ้านี้สร้างความเสียหายมากขึ้น"
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "แสงแห่งเตาหลอม"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "ลูกพลังเวทมนตร์นี้เผาศัตรูให้ลุกไหม้ (ต้องมี \"แสงแห่งผู้จาริก\")"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "แสงแห่งวาลาร์"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "ลำแสงบริสุทธิ์ทะลุศัตรูหลายตัวและเผาให้ลุกไหม้ (ต้องมี \"แสงแห่งเตาหลอม\")"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "ภูมิปัญญาแห่งภูเขาโลนลี่"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "ความสามารถพิเศษสร้างความเสียหายมากขึ้น และเข้าสู่โหมดสมบูรณ์แบบเร็วขึ้น"
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "วิชาขวานแห่งราชา"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "สร้างความเสียหายมากขึ้น และเข้าสู่โหมดสมบูรณ์แบบเร็วยิ่งขึ้น (ต้องมี \"ภูมิปัญญาแห่งภูเขาโลนลี่\")"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "วิชาขวานคนแคระ"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "เพิ่มความเสียหายของการโจมตีหนัก"
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "โทสะแห่งคนแคระ"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "ความคลั่งแห่งขุนเขา"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "ท่าพิฆาตที่รุนแรงขึ้น เผาศัตรูให้ลุกไหม้ (ต้องมี \"โทสะแห่งคนแคระ\")"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "พิโรธแห่งมอเรีย"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "ท่าพิฆาตที่รุนแรงที่สุด ปล่อยลูกไฟออกเป็นวงรอบตัว (ต้องมี \"ความคลั่งแห่งขุนเขา\")"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร"
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "พลังแห่งโกลอิน"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งคณะแหวน\")"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งคณะแหวน\")"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "พลังแห่งคาซัดดูม"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งโกลอิน\")"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "ขวานขว้าง"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "ขวานขว้าง"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "ขวานเอเรบอร์"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "ขวานขว้างต้องมนตร์เหล่านี้ สร้างความเสียหายเพิ่มขึ้น"
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "ขวานมอเรีย"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "ขวานต้องมนตร์เหล่านี้ปล่อยสายฟ้าเมื่อถูกเป้าหมาย (ต้องมี \"ขวานเอเรบอร์\")"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "เสื้อคลุมของฮัลเดียร์"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "ฮอบบิทซ่อนตัวใต้เสื้อคลุมเอลฟ์ได้นานขึ้น"
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "เสื้อคลุมของเคเลบอร์น"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "ฮอบบิทซ่อนตัวใต้เสื้อคลุมเอลฟ์ได้นานขึ้น (ต้องมี \"เสื้อคลุมของฮัลเดียร์\")"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "เสื้อคลุมของกาลาเดรียล"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "ฮอบบิทซ่อนตัวใต้เสื้อคลุมเอลฟ์ได้นานขึ้น (ต้องมี \"เสื้อคลุมของเคเลบอร์น\")"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "พลังแห่งแกฟเฟอร์"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "เพิ่มความเสียหายของการโจมตีด้วยดาบทุกแบบ เมื่อเข้าโจมตีจากด้านหลังศัตรู"
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "ดาบอาบยาพิษ"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "ท่าพิฆาตที่สร้างความเสียหายต่อเนื่อง"
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "เมฆาแห่งเงามืด"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "ปล่อยกลุ่มควันพิษที่สร้างความเสียหายต่อเนื่อง (ต้องมี \"ดาบอาบยาพิษ\")"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "เมฆาแห่งโทสะ"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "กลุ่มควันพิษที่รุนแรงที่สุด สร้างความเสียหายต่อเนื่อง (ต้องมี \"เมฆาแห่งเงามืด\")"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "พลังแห่งฮาล์ฟลิง"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "พลังแห่งแบ๊กกิ้นส์"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "เพิ่มพลังชีวิตอย่างถาวร (ต้องมี \"พลังแห่งฮาล์ฟลิง\")"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "มีดขว้าง"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "มีดขว้าง"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "สัญชาตญาณฮอบบิท"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "เพิ่มระยะที่ฮอบบิทเล็งศัตรูได้"
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "กริชอาบยาพิษ"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "กริชทุกเล่มที่ถูกศัตรู สร้างความเสียหายต่อเนื่อง"
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "กริชมอร์กูล"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "การโจมตีระยะไกลที่รุนแรงที่สุดของฮอบบิท (ต้องมี \"กริชอาบยาพิษ\")"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "ท่าปลิดวิญญาณ"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "ท่าปลิดวิญญาณ"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "อัพเกรด"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "แสงแห่งลอธลอริเอน"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "ความสามารถพิเศษสร้างความเสียหายมากขึ้น และเข้าสู่โหมดสมบูรณ์แบบเร็วขึ้น"
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "ของขวัญแห่งกาลาเดรียล"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "สร้างความเสียหายมากขึ้น และเข้าสู่โหมดสมบูรณ์แบบเร็วยิ่งขึ้น (ต้องมี \"แสงแห่งลอธลอริเอน\")"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "วิชาธนูเอลฟ์"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "ยิงลูกธนูสองดอกใส่สองเป้าหมายในครั้งเดียว"
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "โทสะแห่งเอลฟ์"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "ความคลั่งแห่งเอลรอนด์"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "ท่าพิฆาตที่รุนแรงขึ้น เผาศัตรูให้ลุกไหม้ (ต้องมี \"โทสะแห่งเอลฟ์\")"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "ลูกธนูเมิร์กวู้ด"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "ลูกธนูเอลฟ์ที่ได้รับพรเหล่านี้ สร้างความเสียหายเพิ่มขึ้น"
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "ลูกธนูลอธลอริเอน"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "ลูกธนูเหล่านี้ปล่อยสายฟ้าเมื่อถูกเป้าหมาย (ต้องมี \"ลูกธนูเมิร์กวู้ด\")"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "ลูกธนูแห่งวาลาร์"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "ลูกธนูวิเศษเหล่านี้เผาศัตรูให้ลุกไหม้ (ต้องมี \"ลูกธนูลอธลอริเอน\")"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "ลูกธนูเหล่านี้ทะลุและเผาศัตรูทุกตัวที่ขวางทาง (ต้องมี \"ลูกธนูแห่งวาลาร์\")"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "หายนะแห่งออร์ค"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "ท่าต่อเนื่อง: ปัดป้อง แล้วสังหารออร์คที่โจมตีเข้ามาในทันที"
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "หายนะแห่งนักรบ"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "ท่าต่อเนื่อง: ปัดป้อง แล้วสังหารศัตรูขนาดเท่ามนุษย์ในทันที"
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "หายนะแห่งเซารอน"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "ท่าต่อเนื่อง: ปัดป้อง แล้วสังหารอูรุกที่โจมตีเข้ามาในทันที"
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "ยังไม่ปลดล็อก"
+ },
+ {
+  "id": "upgradeNA",
+  "text": "ไม่มี"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "ท่านมีแต้มประสบการณ์ไม่พอสำหรับซื้ออัพเกรดนี้"
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "เขตสังหาร"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "อยู่ในโหมดสมบูรณ์แบบได้นานขึ้นระหว่างต่อสู้"
+ },
+ {
+  "id": "upgradePoints",
+  "text": "แต้มประสบการณ์"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "แต้มประสบการณ์:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "ลุกขึ้นล้างแค้น"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "โจมตีขณะลุกขึ้นยืน เพื่อเล่นงานศัตรูโดยไม่ทันตั้งตัว"
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "ฟาดสามจังหวะ"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "คอมโบรวดเร็วสำหรับศัตรูตัวเล็กที่ไม่มีโล่"
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "ซื้ออัพเกรดนี้หรือไม่?"
+ },
+ {
+  "id": "useAbilities",
+  "text": "ใช้อัพเกรดของคณะแหวน"
+ },
+ {
+  "id": "wantToSave",
+  "text": "บันทึกเกมหรือไม่?"
+ },
+ {
+  "id": "wizardPath",
+  "text": "เส้นทางพ่อมด"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]

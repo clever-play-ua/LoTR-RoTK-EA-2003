@@ -1,0 +1,160 @@
+m1	Němčina
+m2	Čeština
+m3	Francouzština
+m4	Italština
+m5	Nizozemština
+m6	Polština
+m7	Portugalština
+m8	Španělština
+m9	Švédština
+m10	Dostupné nové schopnosti
+m11	Aragorn
+m12	Opravdu?
+m13	Zpět
+m14	Uložená hra je poškozena.
+m15	Soubor není dostupný
+m16	Černá brána
+m17	Dokončete „Pelennorská pole“ a „Minas Tirith – Vnitřní nádvoří“
+m18	Zrušit
+m19	Hráč 1, vyberte hrdinu
+m20	Hráč 2, vyberte hrdinu
+m21	Dokončeno
+m22	Tento hrdina už tuto misi dokončil. Chcete-li ji hrát znovu, dokončete „Horu osudu“.
+m23	Dokončením „Hory osudu“ odemknete tohoto skrytého hrdinu.
+m24	Zamčeno
+m25	Tento hrdina teď není dostupný.
+m26	Tento hrdina kráčí Cestou hobitů. Pro tuto misi ho odemknete dokončením Cesty čaroděje, Cesty krále a Cesty hobitů.
+m27	Tento hrdina kráčí Cestou krále. Pro tuto misi ho odemknete dokončením Cesty čaroděje, Cesty krále a Cesty hobitů.
+m28	Dokončením „Černé brány“ odemknete tohoto hrdinu pro Cestu hobitů.
+m29	Tento hrdina kráčí Cestou čaroděje. Pro tuto misi ho odemknete dokončením Cesty čaroděje, Cesty krále a Cesty hobitů.
+m30	Dokončením „Hory osudu“ odemknete tohoto zvláštního hrdinu.
+m31	Tento hrdina je už vybrán.
+m32	Za tohoto hrdinu nelze tuto misi hrát.
+m33	Hledání uložených her…
+m34	Kontrolní bod
+m35	Vyberte jazyk.
+m36	Cirith Ungol
+m37	Dokončete „Odulino doupě“
+m38	Šplhat
+m39	Obnovit zdraví
+m40	Režim dokonalosti
+m41	Vždy zdrcující útok
+m42	Všechna vylepšení
+m43	Nekonečná munice
+m44	Kinetická munice
+m45	Nezranitelnost
+m46	Označení cíle
+m47	1) Spusťte misi
+m48	2) Stisknutím ESC pozastavte hru
+m49	3) Stiskněte a držte LCtrl, LShift a LAlt
+m50	4) Zadejte kód na numerické klávesnici
+m51	Tajné kódy
+m52	:
+m53	Dokončeno
+m54	Pokračovat
+m55	Pokračujte stisknutím libovolné klávesy
+m56	Pokračovat bez uložení
+m57	Nastavení ovladače
+m58	Připojte ovladač
+m59	Zkušenosti za misi
+m60	Hodnocení mise
+m61	Ve hře ve dvou můžete použít svého hrdinu z kterékoli uložené hry. Chcete-li začít znovu, zvolte „Ano“.
+m62	Statistika hry ve dvou
+m63	Hora osudu
+m64	Dokončete „Černou bránu“ a „Cirith Ungol“
+m65	Autoři
+m66	Smazat poškozené uložené hry?
+m67	Mazání poškozených uložených her.
+m68	​
+m69	Akce
+m70	Prázdné
+m71	Zadání kódu:
+m72	Odejít do nabídky
+m73	Faramir
+m74	Silný útok
+m75	Střelba
+m76	Frodo
+m77	Nastavení hry
+m78	Gandalf
+m79	Gimli
+m80	Vynikající
+m81	Slušné
+m82	Dobré
+m83	Dokonalé
+m84	Helmův žleb
+m85	Ve hře ve dvou nedostupné
+m86	Nikdy nebude použito
+m87	Nápověda
+m88	Změnit výběr nebo hodnotu
+m89	Změnit výběr
+m90	Nápověda
+m91	O misi
+m92	Vybrat
+m93	Nastavení
+m94	Nápověda
+m95	Cesta hobitů
+m96	Potíže s připojením
+m97	Odejít do nabídky
+m98	Ne
+m99	Rady
+m100	Nastavení
+m101	Stiskněte Start
+m102	Zkusit znovu
+m103	Byli jste poraženi
+m104	Vybrat
+m105	Opravdu?
+m106	Komba
+m107	Debug Win
+m108	Ano
+m109	Cesta do Železného pasu
+m110	Dokončete „Pelennorská pole“
+m111	Dokončete „Helmův žleb“
+m112	32bitové barvy
+m113	Akce
+m114	Analogová páčka
+m115	Stereo
+m116	3D
+m117	3D+EAX
+m118	Zvuk
+m119	Kvalita
+m120	Zpět
+m121	Ovládání
+m122	Typ ovladače:
+m123	Snadná
+m124	Těžká
+m125	Střední
+m126	Vynikající
+m127	Slušné
+m128	Vpřed
+m129	Hudba
+m130	Hlas
+m131	Hra
+m132	Dobré
+m133	Vysoká
+m134	Gamepad
+m135	Kláv./Myš
+m136	Vlevo/vpravo
+m137	Nízká
+m138	Stiskněte klávesu, kterou chcete přiřadit,
+m139	nebo
+m140	Esc pro zrušení
+m141	Střední
+m142	Hodnocení mise:
+m143	Citlivost myši
+m144	Ne
+m145	Vyp.
+m146	Zap.
+m147	Nastavení
+m148	Dokonalé
+m149	Hráč 1
+m150	Hráč 2
+m151	Akce hrdiny
+m152	Pohyb hrdiny
+m153	Výchozí
+m154	Tlačítka %d + %d
+m155	Titulky
+m156	Detaily postav
+m157	Nahoru/dolů
+m158	Obraz
+m159	Váš počítač tuto funkci nepodporuje.
+m160	Toto nastavení lze změnit pouze v hlavní nabídce.

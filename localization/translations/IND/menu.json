@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "Jerman"
+ },
+ {
+  "id": "ENG",
+  "text": "Indonesia"
+ },
+ {
+  "id": "FRA",
+  "text": "Prancis"
+ },
+ {
+  "id": "ITA",
+  "text": "Italia"
+ },
+ {
+  "id": "NLD",
+  "text": "Belanda"
+ },
+ {
+  "id": "POL",
+  "text": "Polandia"
+ },
+ {
+  "id": "POR",
+  "text": "Portugis"
+ },
+ {
+  "id": "SPA",
+  "text": "Spanyol"
+ },
+ {
+  "id": "SWE",
+  "text": "Swedia"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "Kemampuan baru tersedia"
+ },
+ {
+  "id": "aragorn",
+  "text": "Aragorn"
+ },
+ {
+  "id": "areyousure",
+  "text": "Kamu yakin?"
+ },
+ {
+  "id": "back",
+  "text": "Kembali"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "Kembali"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "Kembali"
+ },
+ {
+  "id": "badgames",
+  "text": "File simpanan rusak."
+ },
+ {
+  "id": "badmedia",
+  "text": "File tidak tersedia"
+ },
+ {
+  "id": "bla01",
+  "text": "Gerbang Hitam"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "Selesaikan Padang Pelennor dan Minas Tirith - Pelataran"
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "Selesaikan Padang Pelennor dan Minas Tirith - Pelataran"
+ },
+ {
+  "id": "cancel",
+  "text": "Batal"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "Pemain 1, pilih tokoh"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "Pemain 2, pilih tokoh"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "Selesai"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "Tokoh ini sudah menyelesaikan level ini. Selesaikan Gunung Maut untuk memainkannya lagi."
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "Selesaikan Gunung Maut untuk membuka tokoh tersembunyi ini."
+ },
+ {
+  "id": "charselLocked",
+  "text": "Terkunci"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "Tokoh ini belum tersedia."
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "Tokoh ini menempuh Jalan Hobbit. Untuk membukanya di level ini, selesaikan Jalan Penyihir, Jalan Raja, dan Jalan Hobbit."
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "Tokoh ini menempuh Jalan Raja. Untuk membukanya di level ini, selesaikan Jalan Penyihir, Jalan Raja, dan Jalan Hobbit."
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "Selesaikan Gerbang Hitam untuk membuka tokoh ini di Jalan Hobbit."
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "Tokoh ini menempuh Jalan Penyihir. Untuk membukanya di level ini, selesaikan Jalan Penyihir, Jalan Raja, dan Jalan Hobbit."
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "Selesaikan Gunung Maut untuk membuka tokoh khusus ini."
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "Tokoh ini sudah dipilih."
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "Tokoh ini tidak bisa dimainkan di level ini."
+ },
+ {
+  "id": "checkingmedia",
+  "text": "Mencari game tersimpan..."
+ },
+ {
+  "id": "checkpoint",
+  "text": "Checkpoint"
+ },
+ {
+  "id": "chooseLang",
+  "text": "Pilih bahasa."
+ },
+ {
+  "id": "cir00",
+  "text": "Cirith Ungol"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "Selesaikan Sarang Shelob"
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "Selesaikan Sarang Shelob"
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "Selesaikan Sarang Shelob"
+ },
+ {
+  "id": "climb",
+  "text": "Panjat"
+ },
+ {
+  "id": "code1",
+  "text": "Pulihkan Kesehatan"
+ },
+ {
+  "id": "code2",
+  "text": "Mode Sempurna"
+ },
+ {
+  "id": "code3",
+  "text": "Selalu Serangan Dahsyat"
+ },
+ {
+  "id": "code4",
+  "text": "Semua Peningkatan"
+ },
+ {
+  "id": "code5",
+  "text": "Amunisi Tak Terbatas"
+ },
+ {
+  "id": "code6",
+  "text": "Amunisi Kinetik"
+ },
+ {
+  "id": "code7",
+  "text": "Kebal"
+ },
+ {
+  "id": "code8",
+  "text": "Penanda Sasaran"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) Mulai level"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) Tekan ESC untuk menjeda game"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) Tekan dan tahan LCtrl, LShift, dan LAlt"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) Masukkan kode di Numpad"
+ },
+ {
+  "id": "codeTitle",
+  "text": "Kode Rahasia"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "Selesai"
+ },
+ {
+  "id": "continue",
+  "text": "Lanjutkan"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "Lanjutkan"
+ },
+ {
+  "id": "continueAny",
+  "text": "Tekan sembarang tombol untuk melanjutkan"
+ },
+ {
+  "id": "continuenosave",
+  "text": "Lanjutkan Tanpa Menyimpan"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "Pengaturan Kontroler"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "Hubungkan kontroler"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "Pengalaman Level"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "Nilai Level"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "Dalam mode Co-op, kamu bisa memakai tokohmu dari game tersimpan mana pun. Pilih \"Ya\" jika ingin mulai dari awal."
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "Statistik Co-op"
+ },
+ {
+  "id": "cra01",
+  "text": "Gunung Maut"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "Selesaikan Gerbang Hitam dan Cirith Ungol"
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "Selesaikan Gerbang Hitam dan Cirith Ungol"
+ },
+ {
+  "id": "creditsLabel",
+  "text": "Kredit"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "Kredit"
+ },
+ {
+  "id": "deletegames",
+  "text": "Hapus file simpanan yang rusak?"
+ },
+ {
+  "id": "deletinggames",
+  "text": "Menghapus file simpanan yang rusak."
+ },
+ {
+  "id": "dunno",
+  "text": "Aksi"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "Aksi"
+ },
+ {
+  "id": "loadingat",
+  "text": "Aksi"
+ },
+ {
+  "id": "emptygame",
+  "text": "Kosong"
+ },
+ {
+  "id": "enterCode",
+  "text": "Memasukkan kode:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "Keluar ke Menu"
+ },
+ {
+  "id": "faramir",
+  "text": "Faramir"
+ },
+ {
+  "id": "fierce",
+  "text": "Serangan Kuat"
+ },
+ {
+  "id": "fireRanged",
+  "text": "Tembak"
+ },
+ {
+  "id": "frodo",
+  "text": "Frodo"
+ },
+ {
+  "id": "gameSetup",
+  "text": "Pengaturan Game"
+ },
+ {
+  "id": "gandalf",
+  "text": "Gandalf"
+ },
+ {
+  "id": "gimli",
+  "text": "Gimli"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "Hebat"
+ },
+ {
+  "id": "gradeFair",
+  "text": "Lumayan"
+ },
+ {
+  "id": "gradeGood",
+  "text": "Bagus"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "Sempurna"
+ },
+ {
+  "id": "hel01",
+  "text": "Helm's Deep"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "Tidak tersedia dalam mode Co-op"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "Tidak akan pernah ditampilkan"
+ },
+ {
+  "id": "help",
+  "text": "Bantuan"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "Bantuan"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "Ubah pilihan atau nilai"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "Ubah pilihan"
+ },
+ {
+  "id": "helpLabel",
+  "text": "Petunjuk"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "Info Level"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "Pilih"
+ },
+ {
+  "id": "helpOptions",
+  "text": "Pengaturan"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "Pengaturan"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "Pengaturan"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "Bantuan"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "Jalan Hobbit"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "Koneksi Bermasalah"
+ },
+ {
+  "id": "inGameExit",
+  "text": "Keluar ke Menu"
+ },
+ {
+  "id": "inGameNo",
+  "text": "Tidak"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "Tips"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "Pengaturan"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "Tekan Start"
+ },
+ {
+  "id": "inGameRestart",
+  "text": "Coba Lagi"
+ },
+ {
+  "id": "retry",
+  "text": "Coba Lagi"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "Kamu Kalah"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "Pilih"
+ },
+ {
+  "id": "inGameSure",
+  "text": "Kamu yakin?"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "Kamu yakin?"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "Kombo"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "Ya"
+ },
+ {
+  "id": "ise01",
+  "text": "Jalan ke Isengard"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "Selesaikan Padang Pelennor"
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "Selesaikan Helm's Deep"
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "Warna 32-bit"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "Aksi"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "Stik Analog"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "Stereo"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "Stereo"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "Suara"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "Kualitas"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "Kembali"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "Kontrol"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "Jenis kontroler:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "Mudah"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "Mudah"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "Sulit"
+ },
+ {
+  "id": "optionsHard",
+  "text": "Sulit"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "Sedang"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "Sedang"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "Hebat"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "Lumayan"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "Maju"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "Musik"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "Dialog"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "Game"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "Bagus"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "Tinggi"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "Gamepad"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "Keyb./Mouse"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "Kiri/Kanan"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "Rendah"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "Tekan tombol untuk menetapkannya,"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "atau"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc untuk membatalkan"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "Sedang"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "Nilai Level:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "Sensitivitas Mouse"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "Tidak"
+ },
+ {
+  "id": "no",
+  "text": "Tidak"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "Mati"
+ },
+ {
+  "id": "optionsOff",
+  "text": "Mati"
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "Nyala"
+ },
+ {
+  "id": "optionsOn",
+  "text": "Nyala"
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "Pengaturan"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "Sempurna"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "Pemain 1"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "Pemain 2"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "Aksi Tokoh"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "Gerakan Tokoh"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "Atur Ulang"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "Tombol %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "Subtitel"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "Subtitel"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "Detail Tokoh"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "Atas/Bawah"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "Gambar"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "Komputermu tidak mendukung fitur ini."
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "Pengaturan ini hanya bisa diubah dari menu utama."
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "Ya"
+ },
+ {
+  "id": "yes",
+  "text": "Ya"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "Ganti Kamera"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "Kesulitan"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "Kesulitan"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "Serangan Jarak Jauh"
+ },
+ {
+  "id": "ranged",
+  "text": "Serangan Jarak Jauh"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "Serangan Jarak Jauh"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "Serangan Jarak Jauh"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "Serangan Kuat"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "Gamma"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "Lompat Mundur"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "Habisi Musuh"
+ },
+ {
+  "id": "killingmove",
+  "text": "Habisi Musuh"
+ },
+ {
+  "id": "loadingkm",
+  "text": "Habisi Musuh"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "Gerakan Tokoh"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "Gerakan Tokoh (putar 180°)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "Mundur"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "Maju"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "Ke Kiri"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "Ke Kanan"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "Tangkis"
+ },
+ {
+  "id": "parry",
+  "text": "Tangkis"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "Jeda"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "Jeda"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "Serangan Fisik"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "Resolusi Layar"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "Kualitas Efek"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "Kualitas Bayangan"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "Kemampuan Khusus"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "Serangan Cepat"
+ },
+ {
+  "id": "speed",
+  "text": "Serangan Cepat"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "Tombol"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "Tombol"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "Joystick"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "LMB"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "MMB"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "Mouse"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "RMB"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "Keluar"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "Memuat..."
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "TEKAN SEMBARANG TOMBOL"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "Lanjutkan"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "Ingin"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "mencoba lagi?"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "Panah Bawah"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "Panah Kiri"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Left WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "Panah Kanan"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Right WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "Spasi"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "Panah Atas"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "Tendang"
+ },
+ {
+  "id": "kills",
+  "text": "Terbunuh"
+ },
+ {
+  "id": "kingPath",
+  "text": "Jalan Raja"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. Hak cipta dilindungi undang-undang. The Lord of the Rings™, The Return of the King™, serta nama tokoh, benda, peristiwa, dan tempat di dalamnya adalah merek dagang The Saul Zaentz Company d/b/a Tolkien Enterprises yang digunakan di bawah lisensi oleh New Line Productions, Inc. Kode game dan sejumlah unsur audiovisual © 2003 Electronic Arts Inc. Hak cipta dilindungi undang-undang."
+ },
+ {
+  "id": "legal2",
+  "text": "Terjemahan draf"
+ },
+ {
+  "id": "legolas",
+  "text": "Legolas"
+ },
+ {
+  "id": "level",
+  "text": "Level"
+ },
+ {
+  "id": "levelUp",
+  "text": "Naik Level!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "Muat tokoh dari game lain?"
+ },
+ {
+  "id": "loadGame1",
+  "text": "Slot 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "Slot 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "Slot 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "Slot 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "Slot 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "Slot 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "Slot 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "Slot 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "Slot 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "Slot 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "Pilih Game untuk Dimuat"
+ },
+ {
+  "id": "loadgame",
+  "text": "Pilih Game untuk Dimuat"
+ },
+ {
+  "id": "loaderror",
+  "text": "Terjadi kesalahan saat memuat data."
+ },
+ {
+  "id": "loading",
+  "text": "Memuat"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "Tekan tombol aksi untuk memakai benda di tempat-tempat khusus."
+ },
+ {
+  "id": "loadingex",
+  "text": "Bilah Pengalaman"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "Kumpulkan poin pengalaman untuk menaikkan level tokoh dan membeli peningkatan. Isi bilah keahlian dengan kombo sulit untuk meraih pengalaman sebanyak mungkin."
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "Gunakan tombol ini untuk menghabisi musuh yang sudah tumbang."
+ },
+ {
+  "id": "loadingsk",
+  "text": "Bilah Keahlian"
+ },
+ {
+  "id": "loadingsp",
+  "text": "Kemampuan Khusus"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "Kombinasi tombol ini mengaktifkan kemampuan khusus tokohmu."
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "Co-op"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "Keluar"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "Online"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "Trailer"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "Tekan Start"
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "Tekan sembarang tombol"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "Pemain Tunggal"
+ },
+ {
+  "id": "merry",
+  "text": "Merry"
+ },
+ {
+  "id": "min00",
+  "text": "Minas Tirith - Puncak Tembok"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "Selesaikan Jalan ke Isengard"
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "Selesaikan Jalan ke Isengard"
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "Selesaikan Jalan ke Isengard"
+ },
+ {
+  "id": "min02",
+  "text": "Gerbang Selatan"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "Selesaikan Raja Orang Mati"
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "Selesaikan Raja Orang Mati"
+ },
+ {
+  "id": "min04",
+  "text": "Minas Tirith - Pelataran"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "Selesaikan Minas Tirith - Puncak Tembok"
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "Selesaikan Minas Tirith - Puncak Tembok"
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "Selesaikan Minas Tirith - Puncak Tembok"
+ },
+ {
+  "id": "newgame",
+  "text": "Game Baru"
+ },
+ {
+  "id": "newloadNew",
+  "text": "Game Baru"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "Muat Game"
+ },
+ {
+  "id": "newmediafull",
+  "text": "Disk penuh. Ruang kosong tidak cukup untuk menyimpan game."
+ },
+ {
+  "id": "newplay",
+  "text": "Lanjutkan Tanpa Menyimpan"
+ },
+ {
+  "id": "newstarting",
+  "text": "Memulai game..."
+ },
+ {
+  "id": "nogames",
+  "text": "Game tersimpan \"The Lord of the Rings: The Return of the King\" tidak ditemukan."
+ },
+ {
+  "id": "objective0",
+  "text": "Tekan tombol aksi untuk memakai benda."
+ },
+ {
+  "id": "objective1",
+  "text": "Hancurkan perisai musuh dengan Serangan Kuat."
+ },
+ {
+  "id": "objective10",
+  "text": "Bakar jaring laba-laba dan kepompong dengan obor."
+ },
+ {
+  "id": "objective11",
+  "text": "Saat tersembunyi di balik jubah, hobbit bisa menikam musuh dari belakang dengan tombol Habisi Musuh."
+ },
+ {
+  "id": "objective12",
+  "text": "Dorong Gollum dari tepi jurang dengan Serangan Kuat atau Serangan Fisik."
+ },
+ {
+  "id": "objective14",
+  "text": "Buat Gorbag limbung agar kamu bisa melukainya."
+ },
+ {
+  "id": "objective15",
+  "text": "Bunuh para prajurit mati agar sang raja bisa dilukai."
+ },
+ {
+  "id": "objective16",
+  "text": "Kalahkan 20 gelombang untuk keluar dari Palantir dan meraih lebih banyak pengalaman."
+ },
+ {
+  "id": "objective17",
+  "text": "Kalahkan 20 gelombang untuk keluar dari Palantir dan meraih lebih banyak pengalaman."
+ },
+ {
+  "id": "objective2",
+  "text": "Gunakan kombo untuk membunuh musuh lebih cepat."
+ },
+ {
+  "id": "objective3",
+  "text": "Naiklah ke puncak tembok untuk membuka gerbang."
+ },
+ {
+  "id": "objective4",
+  "text": "Balista dan tombak perang menghancurkan zirah mumakil dalam sekali serang."
+ },
+ {
+  "id": "objective5",
+  "text": "Tetaplah dekat anggota Persekutuan agar mereka selamat."
+ },
+ {
+  "id": "objective6",
+  "text": "Tangkis untuk menahan serangan musuh dan memantulkan anak panah."
+ },
+ {
+  "id": "objective7",
+  "text": "Jatuhkan tangga dengan Serangan Fisik untuk menahan serbuan."
+ },
+ {
+  "id": "objective8",
+  "text": "Gunakan kemampuan khusus saat kamu terdesak."
+ },
+ {
+  "id": "objective9",
+  "text": "Gunakan kemampuan khusus saat kamu terdesak."
+ },
+ {
+  "id": "ok",
+  "text": "OK"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "Volume Game"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "Pengaturan"
+ },
+ {
+  "id": "optionsMono",
+  "text": "Mono"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "Volume Musik"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "Suara"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "Surround"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "Volume Dialog"
+ },
+ {
+  "id": "osg01",
+  "text": "Pelarian dari Osgiliath"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "Selesaikan Gerbang Hitam"
+ },
+ {
+  "id": "overwrite",
+  "text": "Timpa game tersimpan \"The Lord of the Rings: The Return of the King\"?"
+ },
+ {
+  "id": "pat01",
+  "text": "Jalan Orang Mati"
+ },
+ {
+  "id": "pat02",
+  "text": "Raja Orang Mati"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "Selesaikan Jalan Orang Mati"
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "Selesaikan Jalan Orang Mati"
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "Selesaikan Jalan Orang Mati"
+ },
+ {
+  "id": "pel01",
+  "text": "Padang Pelennor"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "Selesaikan Gerbang Selatan"
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "Selesaikan Gerbang Selatan"
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "Selesaikan Gerbang Selatan"
+ },
+ {
+  "id": "perfectMode",
+  "text": "Mode Sempurna!"
+ },
+ {
+  "id": "pippin",
+  "text": "Pippin"
+ },
+ {
+  "id": "playanyway",
+  "text": "Mulai Game"
+ },
+ {
+  "id": "player",
+  "text": "Pemain"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "Dibeli"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "Dibeli"
+ },
+ {
+  "id": "purgegames",
+  "text": "Hapus game tersimpan"
+ },
+ {
+  "id": "reading",
+  "text": "Memuat game tersimpan..."
+ },
+ {
+  "id": "removecorrupt",
+  "text": "Menghapus file yang rusak."
+ },
+ {
+  "id": "replay",
+  "text": "Main Lagi"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "Kamu yakin? Hasilmu yang terdahulu di level ini akan hilang."
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "Kembali dalam"
+ },
+ {
+  "id": "sam",
+  "text": "Sam"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "Simpan game?"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "Simpan kemajuan Pemain 2?"
+ },
+ {
+  "id": "saveLabel",
+  "text": "Pilih Slot Simpanan"
+ },
+ {
+  "id": "saved",
+  "text": "Tersimpan."
+ },
+ {
+  "id": "saveerror",
+  "text": "Terjadi kesalahan saat menyimpan data."
+ },
+ {
+  "id": "savegame",
+  "text": "Pilih Slot Simpanan"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s - 1P: %d%% Co-op: %d%% - %02d/%02d, %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "Disk penuh. Ruang kosong tidak cukup untuk menyimpan game."
+ },
+ {
+  "id": "saving",
+  "text": "Menyimpan data..."
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "Kamu yakin? Semua kemajuan yang belum disimpan dalam game ini akan hilang."
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "Tersedia"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "Helm's Deep sudah diselesaikan. Selesaikan Gunung Maut untuk memainkannya lagi."
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "Pilih Level"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "Terkunci"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "Belum Dimainkan"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "Pengalaman Level:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "Nilai Level:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "Nilai Lumayan paling mudah diraih, tetapi memberi pengalaman paling sedikit."
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "Nilai Bagus dan Hebat lebih berharga, tetapi kamu harus mendaratkan beberapa serangan beruntun tanpa terluka."
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "Kumpulkan poin pengalaman untuk menaikkan level tokohmu serta menguasai jurus dan peningkatan yang lebih kuat."
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "Bilah keahlian menentukan nilai setiap musuh yang kamu bunuh. Makin banyak serangan beruntun yang kena, makin tinggi nilainya."
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "Isi bilah keahlian sampai nilai Sempurna agar seranganmu lebih kuat dan pengalaman yang kamu raih paling banyak."
+ },
+ {
+  "id": "secretCharacter",
+  "text": "Tokoh Rahasia"
+ },
+ {
+  "id": "secretLevel",
+  "text": "Level dan Materi Rahasia"
+ },
+ {
+  "id": "she01",
+  "text": "Sarang Shelob"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "Selesaikan Pelarian dari Osgiliath"
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "Selesaikan Pelarian dari Osgiliath"
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "Selesaikan Pelarian dari Osgiliath"
+ },
+ {
+  "id": "skill",
+  "text": "Keahlian"
+ },
+ {
+  "id": "specialFeature",
+  "text": "Materi Bonus"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "Seni Konsep Film"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "Seni konsep film karya Jeremy Bennett, John Howe, Paul Lasaine, dan Alan Lee"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "Hobbit tentang Game"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "Para hobbit bercerita tentang video game The Lord of the Rings"
+ },
+ {
+  "id": "specialhelm3",
+  "text": "Pembuatan Video Game"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "Di balik layar pembuatan video game The Lord of the Rings"
+ },
+ {
+  "id": "specialise01",
+  "text": "Wawancara Christopher Lee"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "Christopher Lee bercerita tentang peran Saruman dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialmin00",
+  "text": "Wawancara Ian McKellen"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "Ian McKellen bercerita tentang peran Gandalf dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialmin02",
+  "text": "Foto Produksi Film"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "Foto-foto dari syuting film The Lord of the Rings"
+ },
+ {
+  "id": "specialosg01",
+  "text": "Wawancara Sean Astin"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "Sean Astin bercerita tentang peran Sam dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialpat01",
+  "text": "Seni Konsep Game"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "Seni konsep video game The Lord of the Rings"
+ },
+ {
+  "id": "specialshe01",
+  "text": "Wawancara Elijah Wood"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "Elijah Wood bercerita tentang peran Frodo dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialtree1",
+  "text": "Palantir Saruman"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "Selesaikan Gunung Maut"
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "Selesaikan Gunung Maut"
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "Selesaikan Gunung Maut"
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "Selesaikan Gunung Maut"
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "Selesaikan Gunung Maut"
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "Selesaikan Gunung Maut"
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "Level rahasia Palantir"
+ },
+ {
+  "id": "specialtree2",
+  "text": "Wawancara Billy Boyd"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "Billy Boyd bercerita tentang peran Pippin dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialtree3",
+  "text": "Wawancara Dominic Monaghan"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "Dominic Monaghan bercerita tentang peran Merry dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialtree4",
+  "text": "Wawancara Andy Serkis"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "Andy Serkis bercerita tentang peran Gollum dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialtree5",
+  "text": "Wawancara David Wenham"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "David Wenham bercerita tentang peran Faramir dalam video game The Lord of the Rings"
+ },
+ {
+  "id": "specialtree6",
+  "text": "Kode Rahasia"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "Kode rahasia yang membuka fitur tersembunyi video game The Lord of the Rings"
+ },
+ {
+  "id": "specialtree7",
+  "text": "Palantir Sauron"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "Selesaikan Gunung Maut dan capai Level 10 dengan tiga tokoh: Gandalf, Sam, serta Aragorn, Legolas, atau Gimli"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "Level rahasia Palantir"
+ },
+ {
+  "id": "test",
+  "text": "Ini tes."
+ },
+ {
+  "id": "total",
+  "text": "Total"
+ },
+ {
+  "id": "totalExperience",
+  "text": "Total Pengalaman"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "Total Pengalaman:"
+ },
+ {
+  "id": "up",
+  "text": "XP"
+ },
+ {
+  "id": "upgradeAll",
+  "text": "Semua"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "Ahli Pedang Gondor"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "Kemampuan khusus melukai musuh lebih parah dan lebih cepat membawamu ke Mode Sempurna."
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "Penobat Raja"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "Melukai musuh lebih parah dan makin cepat membawamu ke Mode Sempurna. (Butuh Ahli Pedang Gondor)"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "Kemahiran Pedang Raja"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "Menambah daya rusak Serangan Cepat."
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "Serangan Dahsyat"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "Amarah Penjaga Hutan"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "Serangan Dahsyat yang menyambar musuh dengan petir."
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "Serangan Dahsyat yang menyambar musuh dengan petir."
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "Serangan Dahsyat yang menyambar musuh dengan petir."
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "Amuk Alam Liar"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "Serangan Dahsyat yang lebih kuat dan membakar musuh. (Butuh Amarah Penjaga Hutan)"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "Murka Numenor"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "Serangan Dahsyat terkuat yang melepaskan lingkaran bola api. (Butuh Amuk Alam Liar)"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "Kekuatan Batu"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "Kekuatan Batu"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "Kekuatan Batu"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "Kekuatan Batu"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "Kekuatan Batu"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "Menambah kesehatanmu secara permanen."
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "Menambah kesehatanmu secara permanen."
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "Menambah kesehatanmu secara permanen."
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "Menambah kesehatanmu secara permanen."
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "Kekuatan Besi"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "Kekuatan Besi"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "Kekuatan Besi"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "Kekuatan Besi"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "Kekuatan Besi"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Batu)"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Batu)"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Batu)"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Batu)"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Batu)"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "Kekuatan Persekutuan"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "Kekuatan Persekutuan"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "Kekuatan Persekutuan"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "Kekuatan Persekutuan"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "Kekuatan Persekutuan"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Besi)"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "Kekuatan Bintang Senja"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Persekutuan)"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "Panah Kayu Ash"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "Panah Kayu Ash"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "Panah Kayu Ash"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "Panah Kayu Ash"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "Panah Dunedain"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "Panah Peri yang diberkati ini melukai musuh lebih parah."
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "Panah Rivendell"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "Panah ini melepaskan petir saat mengenai sasaran. (Butuh Panah Dunedain)"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "Panah Mithril"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "Panah Mithril"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "Panah ajaib ini membakar musuh. (Butuh Panah Rivendell)"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "Tokoh"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "Penebas Orc"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "KOMBO: ampuh untuk membunuh musuh tanpa perisai."
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "Vonis Terakhir"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "KOMBO: melukai, menjatuhkan, lalu menghabisi musuh kuat."
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "Gambit Balrog"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "KOMBO: melukai, menjatuhkan, lalu menghantam musuh."
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "Pembebasan Gelap"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "KOMBO: cepat mengalahkan musuh berperisai."
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "Pembelah Perisai"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "KOMBO: menghancurkan perisai musuh kuat, menjatuhkannya, lalu menyerangnya."
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "Sambaran Petir"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "KOMBO: rangkaian serangan cepat dan kuat yang mengalahkan satu atau beberapa musuh tanpa perisai."
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "Palu Raja Helm"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "KOMBO: rangkaian mematikan yang menghancurkan perisai musuh lalu menyerang sekali lagi."
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "Vonis Kilat"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "KOMBO: rangkaian cepat yang mematikan bagi musuh tanpa perisai."
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "Daya Persekutuan"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "Menambah daya rusak serangan tertentu milik anggota Persekutuan."
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "Selesai membeli peningkatan?"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "Diperoleh"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "Dengan poin pengalaman, kamu bisa membeli peningkatan untuk tokoh ini atau untuk seluruh Persekutuan."
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "Peningkatan Persekutuan hanya bisa dipakai oleh tokoh yang sudah mencapai level yang diperlukan."
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "Selamat! Pengalamanmu sudah cukup untuk menaikkan level tokohmu."
+ },
+ {
+  "id": "upgradeFF",
+  "text": "Tebasan Ganda"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "Kombo dahsyat yang menghancurkan perisai musuh."
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "Persekutuan"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "Kesaktian Penyihir"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "Perisai sihir melukai musuh lebih parah dan bertahan lebih lama."
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "Kesaktian Palantir"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "Perisai sihir mementalkan musuh lebih jauh dan bertahan lebih lama. (Butuh Kesaktian Penyihir)"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "Sihir Grey Havens"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "Perisai sihir menjatuhkan musuh dan bertahan lebih lama. (Butuh Kesaktian Palantir)"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "Daya Istari"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "Menambah daya rusak Serangan Jarak Jauh dan Serangan Dahsyat."
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "Kabut Perang"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "Serangan ini memunculkan awan kabut yang menjatuhkan musuh."
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "Murka Anor"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "Serangan Dahsyat yang lebih kuat dan menciptakan lingkaran petir. (Butuh Kabut Perang)"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "Api Udun"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "Serangan Dahsyat terkuat yang menciptakan lingkaran api dan membakar musuh. (Butuh Murka Anor)"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Besi)"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Besi)"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Besi)"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Besi)"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "Cahaya Peziarah"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "Petir ini melukai musuh lebih parah."
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "Cahaya Tungku"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "Proyektil ajaib ini membakar musuh. (Butuh Cahaya Peziarah)"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "Cahaya Valar"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "Proyektil cahaya murni ini menembus beberapa musuh dan membakar mereka. (Butuh Cahaya Tungku)"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "Kearifan Gunung Sunyi"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "Kemampuan khusus melukai musuh lebih parah dan lebih cepat membawamu ke Mode Sempurna."
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "Kemahiran Kapak Raja"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "Melukai musuh lebih parah dan makin cepat membawamu ke Mode Sempurna. (Butuh Kearifan Gunung Sunyi)"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "Kemahiran Kapak Kurcaci"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "Menambah daya rusak Serangan Kuat."
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "Amarah Kurcaci"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "Amuk Gunung"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "Serangan Dahsyat yang lebih kuat dan membakar musuh. (Butuh Amarah Kurcaci)"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "Murka Moria"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "Serangan Dahsyat terkuat yang melepaskan lingkaran bola api. (Butuh Amuk Gunung)"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "Menambah kesehatanmu secara permanen."
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "Kekuatan Gloin"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Persekutuan)"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Persekutuan)"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "Kekuatan Khazad-dum"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Gloin)"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "Kapak Lempar"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "Kapak Lempar"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "Kapak Erebor"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "Kapak lempar bertuah ini melukai musuh lebih parah."
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "Kapak Moria"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "Kapak bertuah ini melepaskan petir saat mengenai sasaran. (Butuh Kapak Erebor)"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "Jubah Haldir"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "Hobbit lebih lama tersembunyi di balik jubah Peri."
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "Jubah Celeborn"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "Hobbit lebih lama tersembunyi di balik jubah Peri. (Butuh Jubah Haldir)"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "Jubah Galadriel"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "Hobbit lebih lama tersembunyi di balik jubah Peri. (Butuh Jubah Celeborn)"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "Kekuatan Gaffer Gamgee"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "Menambah daya rusak semua serangan pedang saat kamu menyerang musuh dari belakang."
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "Bilah Beracun"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "Serangan Dahsyat yang terus melukai musuh selama beberapa waktu."
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "Awan Bayangan"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "Menciptakan awan beracun yang terus melukai musuh selama beberapa waktu. (Butuh Bilah Beracun)"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "Awan Amarah"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "Awan beracun terkuat yang terus melukai musuh selama beberapa waktu. (Butuh Awan Bayangan)"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "Kekuatan Halfling"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "Kekuatan Baggins"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "Menambah kesehatanmu secara permanen. (Butuh Kekuatan Halfling)"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "Pisau Lempar"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "Pisau Lempar"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "Naluri Hobbit"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "Menambah jarak bidik hobbit ke arah musuh."
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "Belati Beracun"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "Setiap belati yang mengenai musuh terus melukainya selama beberapa waktu."
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "Belati Morgul"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "Serangan Jarak Jauh terkuat milik hobbit. (Butuh Belati Beracun)"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "Pukulan Maut"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "Pukulan Maut"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "Peningkatan"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "Cahaya Lothlorien"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "Kemampuan khusus melukai musuh lebih parah dan lebih cepat membawamu ke Mode Sempurna."
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "Anugerah Galadriel"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "Melukai musuh lebih parah dan makin cepat membawamu ke Mode Sempurna. (Butuh Cahaya Lothlorien)"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "Kemahiran Busur Peri"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "Menembakkan dua anak panah ke dua sasaran dalam sekali bidik."
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "Amarah Peri"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "Amuk Elrond"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "Serangan Dahsyat yang lebih kuat dan membakar musuh. (Butuh Amarah Peri)"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "Panah Mirkwood"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "Panah Peri yang diberkati ini melukai musuh lebih parah."
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "Panah Lothlorien"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "Panah ini melepaskan petir saat mengenai sasaran. (Butuh Panah Mirkwood)"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "Panah Valar"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "Panah ajaib ini membakar musuh. (Butuh Panah Lothlorien)"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "Panah ini menembus dan membakar semua musuh di jalurnya. (Butuh Panah Valar)"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "Pembasmi Orc"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "RANTAI: tangkis, lalu bunuh Orc penyerang seketika."
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "Pembasmi Prajurit"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "RANTAI: tangkis, lalu bunuh musuh seukuran manusia seketika."
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "Pembasmi Sauron"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "RANTAI: tangkis, lalu bunuh Uruk penyerang seketika."
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "Belum terbuka."
+ },
+ {
+  "id": "upgradeNA",
+  "text": "N/A"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "Poin pengalamanmu tidak cukup untuk membeli peningkatan ini."
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "Zona Maut"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "Memperpanjang Mode Sempurna dalam pertempuran."
+ },
+ {
+  "id": "upgradePoints",
+  "text": "Poin Pengalaman"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "Poin Pengalaman:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "Bangkit Membalas"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "Seranglah sambil bangkit berdiri untuk mengejutkan musuh."
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "Tiga Tebasan"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "Kombo cepat untuk melawan musuh kecil tanpa perisai."
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "Beli peningkatan ini?"
+ },
+ {
+  "id": "useAbilities",
+  "text": "Gunakan Peningkatan Persekutuan"
+ },
+ {
+  "id": "wantToSave",
+  "text": "Simpan game?"
+ },
+ {
+  "id": "wizardPath",
+  "text": "Jalan Penyihir"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]

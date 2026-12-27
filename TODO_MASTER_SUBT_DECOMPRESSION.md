@@ -1,5 +1,7 @@
 # TODO: Decompressing the pristine multi-language `subT` (Rdat) table
 
+> **Solved, kept as history.** `unpack_rdat` in `rotk/scw.py` unpacks `Rdat` chunks.
+
 Status as of this writing: **unsolved**. This file exists so a future session
 doesn't have to re-derive the container layer from scratch before getting to
 the actual open problem.

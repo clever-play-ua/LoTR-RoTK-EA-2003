@@ -1,0 +1,59 @@
+{
+ "languages": [
+  {
+   "tag": "UKR",
+   "menu": "lotr_strings.json",
+   "levels": "lotr_level_strings.json",
+   "text": "ua"
+  },
+  {
+   "tag": "THA",
+   "menu": "translations/THA/menu.json",
+   "levels": "translations/THA/levels.json"
+  },
+  {
+   "tag": "VIE",
+   "menu": "translations/VIE/menu.json",
+   "levels": "translations/VIE/levels.json"
+  },
+  {
+   "tag": "ARA",
+   "menu": "translations/ARA/menu.json",
+   "levels": "translations/ARA/levels.json"
+  },
+  {
+   "tag": "KOR",
+   "menu": "translations/KOR/menu.json",
+   "levels": "translations/KOR/levels.json"
+  }
+ ],
+ "pictures": "menu",
+ "fonts": [
+  "../../BFME-Localizations/001_BFME_1/004_BFME1_UKRAINIAN/v4_2.22/patcher/assets/albertusmt.otf",
+  "../../BFME-Localizations/000_TOOLKIT/fonts/albertusmt_ar.ttf",
+  {
+   "file": "../../BFME-Localizations/001_BFME_1/003_BFME1_KOREAN/v1/YonseiB.TTF",
+   "sample": "한",
+   "scale": 1.05
+  },
+  {
+   "file": "fonts/NotoSansThaiLooped-Medium.ttf",
+   "sample": "ก",
+   "scale": 0.8
+  },
+  "NotoSerif-Bold.ttf"
+ ],
+ "subtitle_color": "#F0DC9C",
+ "heights": [
+  480,
+  600,
+  720,
+  768,
+  900,
+  1024,
+  1080,
+  1200,
+  1440,
+  1600
+ ]
+}

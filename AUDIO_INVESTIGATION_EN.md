@@ -1,5 +1,8 @@
 # LOTR: The Return of the King (2003, EA) — Audio/Dialogue Format Investigation
 
+> **Solved, kept as history.** The sound is not MicroTalk and not packed: it is Microsoft IMA ADPCM in
+> mono blocks of 512 bytes, described by the `shdr` resource. See `rotk/audio.py`. The codec conclusions below are wrong.
+
 Status: **UNSOLVED**. This is a detailed record of a deep reverse-engineering attempt at
 extracting/decoding the in-game dialogue audio, so a future session (or another person)
 doesn't have to re-derive everything from scratch. Substantial, *verified* progress was

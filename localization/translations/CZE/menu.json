@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "Němčina"
+ },
+ {
+  "id": "ENG",
+  "text": "Čeština"
+ },
+ {
+  "id": "FRA",
+  "text": "Francouzština"
+ },
+ {
+  "id": "ITA",
+  "text": "Italština"
+ },
+ {
+  "id": "NLD",
+  "text": "Nizozemština"
+ },
+ {
+  "id": "POL",
+  "text": "Polština"
+ },
+ {
+  "id": "POR",
+  "text": "Portugalština"
+ },
+ {
+  "id": "SPA",
+  "text": "Španělština"
+ },
+ {
+  "id": "SWE",
+  "text": "Švédština"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "Dostupné nové schopnosti"
+ },
+ {
+  "id": "aragorn",
+  "text": "Aragorn"
+ },
+ {
+  "id": "areyousure",
+  "text": "Opravdu?"
+ },
+ {
+  "id": "back",
+  "text": "Zpět"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "Zpět"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "Zpět"
+ },
+ {
+  "id": "badgames",
+  "text": "Uložená hra je poškozena."
+ },
+ {
+  "id": "badmedia",
+  "text": "Soubor není dostupný"
+ },
+ {
+  "id": "bla01",
+  "text": "Černá brána"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "Dokončete „Pelennorská pole“ a „Minas Tirith – Vnitřní nádvoří“"
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "Dokončete „Pelennorská pole“ a „Minas Tirith – Vnitřní nádvoří“"
+ },
+ {
+  "id": "cancel",
+  "text": "Zrušit"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "Hráč 1, vyberte hrdinu"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "Hráč 2, vyberte hrdinu"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "Dokončeno"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "Tento hrdina už tuto misi dokončil. Chcete-li ji hrát znovu, dokončete „Horu osudu“."
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "Dokončením „Hory osudu“ odemknete tohoto skrytého hrdinu."
+ },
+ {
+  "id": "charselLocked",
+  "text": "Zamčeno"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "Tento hrdina teď není dostupný."
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "Tento hrdina kráčí Cestou hobitů. Pro tuto misi ho odemknete dokončením Cesty čaroděje, Cesty krále a Cesty hobitů."
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "Tento hrdina kráčí Cestou krále. Pro tuto misi ho odemknete dokončením Cesty čaroděje, Cesty krále a Cesty hobitů."
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "Dokončením „Černé brány“ odemknete tohoto hrdinu pro Cestu hobitů."
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "Tento hrdina kráčí Cestou čaroděje. Pro tuto misi ho odemknete dokončením Cesty čaroděje, Cesty krále a Cesty hobitů."
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "Dokončením „Hory osudu“ odemknete tohoto zvláštního hrdinu."
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "Tento hrdina je už vybrán."
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "Za tohoto hrdinu nelze tuto misi hrát."
+ },
+ {
+  "id": "checkingmedia",
+  "text": "Hledání uložených her…"
+ },
+ {
+  "id": "checkpoint",
+  "text": "Kontrolní bod"
+ },
+ {
+  "id": "chooseLang",
+  "text": "Vyberte jazyk."
+ },
+ {
+  "id": "cir00",
+  "text": "Cirith Ungol"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "Dokončete „Odulino doupě“"
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "Dokončete „Odulino doupě“"
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "Dokončete „Odulino doupě“"
+ },
+ {
+  "id": "climb",
+  "text": "Šplhat"
+ },
+ {
+  "id": "code1",
+  "text": "Obnovit zdraví"
+ },
+ {
+  "id": "code2",
+  "text": "Režim dokonalosti"
+ },
+ {
+  "id": "code3",
+  "text": "Vždy zdrcující útok"
+ },
+ {
+  "id": "code4",
+  "text": "Všechna vylepšení"
+ },
+ {
+  "id": "code5",
+  "text": "Nekonečná munice"
+ },
+ {
+  "id": "code6",
+  "text": "Kinetická munice"
+ },
+ {
+  "id": "code7",
+  "text": "Nezranitelnost"
+ },
+ {
+  "id": "code8",
+  "text": "Označení cíle"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) Spusťte misi"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) Stisknutím ESC pozastavte hru"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) Stiskněte a držte LCtrl, LShift a LAlt"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) Zadejte kód na numerické klávesnici"
+ },
+ {
+  "id": "codeTitle",
+  "text": "Tajné kódy"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "Dokončeno"
+ },
+ {
+  "id": "continue",
+  "text": "Pokračovat"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "Pokračovat"
+ },
+ {
+  "id": "continueAny",
+  "text": "Pokračujte stisknutím libovolné klávesy"
+ },
+ {
+  "id": "continuenosave",
+  "text": "Pokračovat bez uložení"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "Nastavení ovladače"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "Připojte ovladač"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "Zkušenosti za misi"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "Hodnocení mise"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "Ve hře ve dvou můžete použít svého hrdinu z kterékoli uložené hry. Chcete-li začít znovu, zvolte „Ano“."
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "Statistika hry ve dvou"
+ },
+ {
+  "id": "cra01",
+  "text": "Hora osudu"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "Dokončete „Černou bránu“ a „Cirith Ungol“"
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "Dokončete „Černou bránu“ a „Cirith Ungol“"
+ },
+ {
+  "id": "creditsLabel",
+  "text": "Autoři"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "Autoři"
+ },
+ {
+  "id": "deletegames",
+  "text": "Smazat poškozené uložené hry?"
+ },
+ {
+  "id": "deletinggames",
+  "text": "Mazání poškozených uložených her."
+ },
+ {
+  "id": "dunno",
+  "text": "Akce"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "Akce"
+ },
+ {
+  "id": "loadingat",
+  "text": "Akce"
+ },
+ {
+  "id": "emptygame",
+  "text": "Prázdné"
+ },
+ {
+  "id": "enterCode",
+  "text": "Zadání kódu:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "Odejít do nabídky"
+ },
+ {
+  "id": "faramir",
+  "text": "Faramir"
+ },
+ {
+  "id": "fierce",
+  "text": "Silný útok"
+ },
+ {
+  "id": "fireRanged",
+  "text": "Střelba"
+ },
+ {
+  "id": "frodo",
+  "text": "Frodo"
+ },
+ {
+  "id": "gameSetup",
+  "text": "Nastavení hry"
+ },
+ {
+  "id": "gandalf",
+  "text": "Gandalf"
+ },
+ {
+  "id": "gimli",
+  "text": "Gimli"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "Vynikající"
+ },
+ {
+  "id": "gradeFair",
+  "text": "Slušné"
+ },
+ {
+  "id": "gradeGood",
+  "text": "Dobré"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "Dokonalé"
+ },
+ {
+  "id": "hel01",
+  "text": "Helmův žleb"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "Ve hře ve dvou nedostupné"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "Nikdy nebude použito"
+ },
+ {
+  "id": "help",
+  "text": "Nápověda"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "Nápověda"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "Změnit výběr nebo hodnotu"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "Změnit výběr"
+ },
+ {
+  "id": "helpLabel",
+  "text": "Nápověda"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "O misi"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "Vybrat"
+ },
+ {
+  "id": "helpOptions",
+  "text": "Nastavení"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "Nastavení"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "Nastavení"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "Nápověda"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "Cesta hobitů"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "Potíže s připojením"
+ },
+ {
+  "id": "inGameExit",
+  "text": "Odejít do nabídky"
+ },
+ {
+  "id": "inGameNo",
+  "text": "Ne"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "Rady"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "Nastavení"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "Stiskněte Start"
+ },
+ {
+  "id": "inGameRestart",
+  "text": "Zkusit znovu"
+ },
+ {
+  "id": "retry",
+  "text": "Zkusit znovu"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "Byli jste poraženi"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "Vybrat"
+ },
+ {
+  "id": "inGameSure",
+  "text": "Opravdu?"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "Opravdu?"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "Komba"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "Ano"
+ },
+ {
+  "id": "ise01",
+  "text": "Cesta do Železného pasu"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "Dokončete „Pelennorská pole“"
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "Dokončete „Helmův žleb“"
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "32bitové barvy"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "Akce"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "Analogová páčka"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "Stereo"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "Stereo"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "Zvuk"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "Kvalita"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "Zpět"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "Ovládání"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "Typ ovladače:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "Snadná"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "Snadná"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "Těžká"
+ },
+ {
+  "id": "optionsHard",
+  "text": "Těžká"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "Střední"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "Střední"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "Vynikající"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "Slušné"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "Vpřed"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "Hudba"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "Hlas"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "Hra"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "Dobré"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "Vysoká"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "Gamepad"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "Kláv./Myš"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "Vlevo/vpravo"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "Nízká"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "Stiskněte klávesu, kterou chcete přiřadit,"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "nebo"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc pro zrušení"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "Střední"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "Hodnocení mise:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "Citlivost myši"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "Ne"
+ },
+ {
+  "id": "no",
+  "text": "Ne"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "Vyp."
+ },
+ {
+  "id": "optionsOff",
+  "text": "Vyp."
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "Zap."
+ },
+ {
+  "id": "optionsOn",
+  "text": "Zap."
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "Nastavení"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "Dokonalé"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "Hráč 1"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "Hráč 2"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "Akce hrdiny"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "Pohyb hrdiny"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "Výchozí"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "Tlačítka %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "Titulky"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "Titulky"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "Detaily postav"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "Nahoru/dolů"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "Obraz"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "Váš počítač tuto funkci nepodporuje."
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "Toto nastavení lze změnit pouze v hlavní nabídce."
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "Ano"
+ },
+ {
+  "id": "yes",
+  "text": "Ano"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "Změna kamery"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "Obtížnost"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "Obtížnost"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "Útok na dálku"
+ },
+ {
+  "id": "ranged",
+  "text": "Útok na dálku"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "Útok na dálku"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "Útok na dálku"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "Silný útok"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "Gama"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "Skok vzad"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "Dorážka"
+ },
+ {
+  "id": "killingmove",
+  "text": "Dorážka"
+ },
+ {
+  "id": "loadingkm",
+  "text": "Dorážka"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "Pohyb hrdiny"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "Pohyb hrdiny (otočka o 180°)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "Pohyb vzad"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "Pohyb vpřed"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "Pohyb vlevo"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "Pohyb vpravo"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "Vykrytí"
+ },
+ {
+  "id": "parry",
+  "text": "Vykrytí"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "Pauza"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "Pauza"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "Fyzický útok"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "Rozlišení"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "Kvalita efektů"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "Kvalita stínů"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "Zvláštní schopnost"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "Rychlý útok"
+ },
+ {
+  "id": "speed",
+  "text": "Rychlý útok"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "Tlačítko"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "Tlačítka"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "Joystick"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "LTM"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "STM"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "Myš"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "PTM"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "Konec"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "Načítání…"
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "STISKNĚTE LIBOVOLNOU KLÁVESU"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "Pokračovat"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "Chcete to"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "zkusit znovu?"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "Šipka dolů"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "Šipka vlevo"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Levý WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "Šipka vpravo"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Pravý WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "Mezerník"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "Šipka nahoru"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "Kop"
+ },
+ {
+  "id": "kills",
+  "text": "Zabito"
+ },
+ {
+  "id": "kingPath",
+  "text": "Cesta krále"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. Všechna práva vyhrazena. The Lord of the Rings™, The Return of the King™ a jména postav, názvy předmětů, událostí a míst jsou ochranné známky společnosti The Saul Zaentz Company d/b/a Tolkien Enterprises užívané v licenci společností New Line Productions, Inc. Herní kód a některé audiovizuální prvky © 2003 Electronic Arts Inc. Všechna práva vyhrazena."
+ },
+ {
+  "id": "legal2",
+  "text": "Pracovní překlad"
+ },
+ {
+  "id": "legolas",
+  "text": "Legolas"
+ },
+ {
+  "id": "level",
+  "text": "Úroveň"
+ },
+ {
+  "id": "levelUp",
+  "text": "Nová úroveň!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "Načíst hrdinu z jiné hry?"
+ },
+ {
+  "id": "loadGame1",
+  "text": "Hra 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "Hra 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "Hra 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "Hra 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "Hra 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "Hra 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "Hra 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "Hra 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "Hra 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "Hra 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "Vyberte hru k načtení"
+ },
+ {
+  "id": "loadgame",
+  "text": "Vyberte hru k načtení"
+ },
+ {
+  "id": "loaderror",
+  "text": "Při načítání dat došlo k chybě."
+ },
+ {
+  "id": "loading",
+  "text": "Načítání"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "Na zvláštních místech použijete předměty stisknutím tlačítka akce."
+ },
+ {
+  "id": "loadingex",
+  "text": "Ukazatel zkušeností"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "Získávejte body zkušeností, zvyšujte úroveň hrdiny a kupujte vylepšení. Složitými komby plňte ukazatel mistrovství a získáte co nejvíce zkušeností."
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "Tímto tlačítkem dorazíte nepřítele sraženého k zemi."
+ },
+ {
+  "id": "loadingsk",
+  "text": "Ukazatel mistrovství"
+ },
+ {
+  "id": "loadingsp",
+  "text": "Zvláštní schopnost"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "Tato kombinace tlačítek spustí zvláštní schopnost vašeho hrdiny."
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "Hra ve dvou"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "Konec"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "Hra po síti"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "Upoutávka"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "Stiskněte Start"
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "Stiskněte libovolnou klávesu"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "Hra pro jednoho"
+ },
+ {
+  "id": "merry",
+  "text": "Smíšek"
+ },
+ {
+  "id": "min00",
+  "text": "Minas Tirith – Na hradbách"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "Dokončete „Cestu do Železného pasu“"
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "Dokončete „Cestu do Železného pasu“"
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "Dokončete „Cestu do Železného pasu“"
+ },
+ {
+  "id": "min02",
+  "text": "Jižní brána"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "Dokončete „Krále mrtvých“"
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "Dokončete „Krále mrtvých“"
+ },
+ {
+  "id": "min04",
+  "text": "Minas Tirith – Vnitřní nádvoří"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "Dokončete „Minas Tirith – Na hradbách“"
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "Dokončete „Minas Tirith – Na hradbách“"
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "Dokončete „Minas Tirith – Na hradbách“"
+ },
+ {
+  "id": "newgame",
+  "text": "Nová hra"
+ },
+ {
+  "id": "newloadNew",
+  "text": "Nová hra"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "Načíst hru"
+ },
+ {
+  "id": "newmediafull",
+  "text": "Disk je plný. K uložení hry chybí volné místo."
+ },
+ {
+  "id": "newplay",
+  "text": "Pokračovat bez uložení"
+ },
+ {
+  "id": "newstarting",
+  "text": "Hra začíná…"
+ },
+ {
+  "id": "nogames",
+  "text": "Nebyla nalezena žádná uložená hra „Pán prstenů: Návrat krále“."
+ },
+ {
+  "id": "objective0",
+  "text": "Předmět použijete stisknutím tlačítka akce."
+ },
+ {
+  "id": "objective1",
+  "text": "Silnými útoky rozbíjejte štíty nepřátel."
+ },
+ {
+  "id": "objective10",
+  "text": "Pavučiny a zámotky spalujte pochodněmi."
+ },
+ {
+  "id": "objective11",
+  "text": "Hobiti skrytí pod pláštěm mohou tlačítkem dorážky probodnout nepřítele zezadu."
+ },
+ {
+  "id": "objective12",
+  "text": "Silnými nebo fyzickými útoky srazte Gluma přes okraj."
+ },
+ {
+  "id": "objective14",
+  "text": "Omračte Gorbaga, abyste ho mohli zranit."
+ },
+ {
+  "id": "objective15",
+  "text": "Zabíjejte mrtvé válečníky, aby se král stal zranitelným."
+ },
+ {
+  "id": "objective16",
+  "text": "Přežijte 20 vln, abyste se dostali z palantíru a získali víc zkušeností."
+ },
+ {
+  "id": "objective17",
+  "text": "Přežijte 20 vln, abyste se dostali z palantíru a získali víc zkušeností."
+ },
+ {
+  "id": "objective2",
+  "text": "Pomocí komb zabíjejte nepřátele rychleji."
+ },
+ {
+  "id": "objective3",
+  "text": "Dostaňte se na vrchol hradby a otevřete bránu."
+ },
+ {
+  "id": "objective4",
+  "text": "Balisty a válečná kopí prorazí zbroj olifantů jedinou ranou."
+ },
+ {
+  "id": "objective5",
+  "text": "Držte se poblíž členů Společenstva, abyste je ochránili."
+ },
+ {
+  "id": "objective6",
+  "text": "Vykrýváním zastavíte útoky nepřátel a odrazíte šípy."
+ },
+ {
+  "id": "objective7",
+  "text": "Fyzickým útokem srážejte žebříky a zadržte nápor."
+ },
+ {
+  "id": "objective8",
+  "text": "V nouzi použijte zvláštní schopnost."
+ },
+ {
+  "id": "objective9",
+  "text": "V nouzi použijte zvláštní schopnost."
+ },
+ {
+  "id": "ok",
+  "text": "OK"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "Hlasitost hry"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "Nastavení"
+ },
+ {
+  "id": "optionsMono",
+  "text": "Mono"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "Hlasitost hudby"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "Zvuk"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "Surround"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "Hlasitost řeči"
+ },
+ {
+  "id": "osg01",
+  "text": "Útěk z Osgiliathu"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "Dokončete „Černou bránu“"
+ },
+ {
+  "id": "overwrite",
+  "text": "Přepsat uloženou hru „Pán prstenů: Návrat krále“?"
+ },
+ {
+  "id": "pat01",
+  "text": "Stezky mrtvých"
+ },
+ {
+  "id": "pat02",
+  "text": "Král mrtvých"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "Dokončete „Stezky mrtvých“"
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "Dokončete „Stezky mrtvých“"
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "Dokončete „Stezky mrtvých“"
+ },
+ {
+  "id": "pel01",
+  "text": "Pelennorská pole"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "Dokončete „Jižní bránu“"
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "Dokončete „Jižní bránu“"
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "Dokončete „Jižní bránu“"
+ },
+ {
+  "id": "perfectMode",
+  "text": "Dokonalost!"
+ },
+ {
+  "id": "pippin",
+  "text": "Pipin"
+ },
+ {
+  "id": "playanyway",
+  "text": "Začít hru"
+ },
+ {
+  "id": "player",
+  "text": "Hráč"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "Zakoupeno"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "Zakoupeno"
+ },
+ {
+  "id": "purgegames",
+  "text": "Smazat uloženou hru"
+ },
+ {
+  "id": "reading",
+  "text": "Načítání uložené hry…"
+ },
+ {
+  "id": "removecorrupt",
+  "text": "Mazání poškozeného souboru."
+ },
+ {
+  "id": "replay",
+  "text": "Hrát znovu"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "Opravdu? Výsledky předchozího průchodu touto misí budou ztraceny."
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "Návrat za"
+ },
+ {
+  "id": "sam",
+  "text": "Sam"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "Uložit hru?"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "Uložit postup hráče 2?"
+ },
+ {
+  "id": "saveLabel",
+  "text": "Vyberte pozici pro uložení"
+ },
+ {
+  "id": "saved",
+  "text": "Uloženo."
+ },
+ {
+  "id": "saveerror",
+  "text": "Při ukládání dat došlo k chybě."
+ },
+ {
+  "id": "savegame",
+  "text": "Vyberte pozici pro uložení"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s – sám: %d%%, ve dvou: %d%% – %02d/%02d, %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "Disk je plný. K uložení hry chybí volné místo."
+ },
+ {
+  "id": "saving",
+  "text": "Ukládání dat…"
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "Opravdu? Veškerý neuložený postup v této hře bude ztracen."
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "Dostupné"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "„Helmův žleb“ je už dokončen. Chcete-li ho hrát znovu, dokončete „Horu osudu“."
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "Vyberte misi"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "Zamčeno"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "Dosud nehráno"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "Zkušenosti za misi:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "Hodnocení mise:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "Hodnocení „Slušné“ získáte nejsnáze, ale přináší nejméně zkušeností."
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "Hodnocení „Dobré“ a „Vynikající“ mají větší cenu, ale musíte zasadit několik ran za sebou a nenechat se zranit."
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "Získávejte body zkušeností, zvyšujte úroveň hrdiny a osvojte si silnější dovednosti a vylepšení."
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "Ukazatel mistrovství určuje hodnocení každého zabití. Čím víc úspěšných ran za sebou, tím lepší hodnocení."
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "Naplňte ukazatel mistrovství až na „Dokonalé“ a budete působit větší zranění a získávat nejvíce zkušeností."
+ },
+ {
+  "id": "secretCharacter",
+  "text": "Tajný hrdina"
+ },
+ {
+  "id": "secretLevel",
+  "text": "Tajné mise a materiály"
+ },
+ {
+  "id": "she01",
+  "text": "Odulino doupě"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "Dokončete „Útěk z Osgiliathu“"
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "Dokončete „Útěk z Osgiliathu“"
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "Dokončete „Útěk z Osgiliathu“"
+ },
+ {
+  "id": "skill",
+  "text": "Mistrovství"
+ },
+ {
+  "id": "specialFeature",
+  "text": "Bonusové materiály"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "Výtvarné návrhy filmu"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "Výtvarné návrhy filmu: Jeremy Bennett, John Howe, Paul Lasaine a Alan Lee"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "Hobiti o hrách"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "Hobiti vyprávějí o videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialhelm3",
+  "text": "Vznik videohry"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "V zákulisí: jak vznikala videohra „Pán prstenů“"
+ },
+ {
+  "id": "specialise01",
+  "text": "Rozhovor: Christopher Lee"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "Christopher Lee vypráví o roli Sarumana ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialmin00",
+  "text": "Rozhovor: Ian McKellen"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "Ian McKellen vypráví o roli Gandalfa ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialmin02",
+  "text": "Fotografie z natáčení"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "Fotografie z natáčení filmů „Pán prstenů“"
+ },
+ {
+  "id": "specialosg01",
+  "text": "Rozhovor: Sean Astin"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "Sean Astin vypráví o roli Sama ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialpat01",
+  "text": "Výtvarné návrhy hry"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "Výtvarné návrhy videohry „Pán prstenů“"
+ },
+ {
+  "id": "specialshe01",
+  "text": "Rozhovor: Elijah Wood"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "Elijah Wood vypráví o roli Froda ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialtree1",
+  "text": "Sarumanův palantír"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "Dokončete „Horu osudu“"
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "Dokončete „Horu osudu“"
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "Dokončete „Horu osudu“"
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "Dokončete „Horu osudu“"
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "Dokončete „Horu osudu“"
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "Dokončete „Horu osudu“"
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "Tajné mise palantíru"
+ },
+ {
+  "id": "specialtree2",
+  "text": "Rozhovor: Billy Boyd"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "Billy Boyd vypráví o roli Pipina ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialtree3",
+  "text": "Rozhovor: Dominic Monaghan"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "Dominic Monaghan vypráví o roli Smíška ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialtree4",
+  "text": "Rozhovor: Andy Serkis"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "Andy Serkis vypráví o roli Gluma ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialtree5",
+  "text": "Rozhovor: David Wenham"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "David Wenham vypráví o roli Faramira ve videohře „Pán prstenů“"
+ },
+ {
+  "id": "specialtree6",
+  "text": "Tajné kódy"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "Tajné kódy, které odemykají skryté možnosti videohry „Pán prstenů“"
+ },
+ {
+  "id": "specialtree7",
+  "text": "Sauronův palantír"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "Dokončete „Horu osudu“ a dosáhněte 10. úrovně se třemi hrdiny: s Gandalfem, Samem a jedním z trojice Aragorn, Legolas, Gimli"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "Tajné mise palantíru"
+ },
+ {
+  "id": "test",
+  "text": "Toto je test."
+ },
+ {
+  "id": "total",
+  "text": "Celkem"
+ },
+ {
+  "id": "totalExperience",
+  "text": "Body celkem"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "Body celkem:"
+ },
+ {
+  "id": "up",
+  "text": "b."
+ },
+ {
+  "id": "upgradeAll",
+  "text": "Vše"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "Gondorský mistr meče"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "Zvláštní schopnost působí větší zranění a rychleji uvádí do režimu dokonalosti."
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "Tvůrce králů"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "Působí větší zranění a ještě rychleji uvádí do režimu dokonalosti. (Vyžaduje: „Gondorský mistr meče“)"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "Královské umění meče"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "Zvyšuje zranění způsobené vaším rychlým útokem."
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "Zdrcující útok"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "Zuřivost hraničáře"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "Zdrcující útok, který zasahuje bleskem."
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "Zdrcující útok, který zasahuje bleskem."
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "Zdrcující útok, který zasahuje bleskem."
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "Běsnění divočiny"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "Silnější zdrcující útok, který nepřátele zapaluje. (Vyžaduje: „Zuřivost hraničáře“)"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "Hněv Númenoru"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "Nejsilnější zdrcující útok, který vypouští kruh ohnivých koulí. (Vyžaduje: „Běsnění divočiny“)"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "Síla kamene"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "Síla kamene"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "Síla kamene"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "Síla kamene"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "Síla kamene"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "Trvale zvyšuje vaše zdraví."
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "Trvale zvyšuje vaše zdraví."
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "Trvale zvyšuje vaše zdraví."
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "Trvale zvyšuje vaše zdraví."
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "Síla železa"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "Síla železa"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "Síla železa"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "Síla železa"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "Síla železa"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla kamene“)"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla kamene“)"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla kamene“)"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla kamene“)"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla kamene“)"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "Síla Společenstva"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "Síla Společenstva"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "Síla Společenstva"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "Síla Společenstva"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "Síla Společenstva"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla železa“)"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "Síla Večernice"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla Společenstva“)"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "Jasanové šípy"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "Jasanové šípy"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "Jasanové šípy"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "Jasanové šípy"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "Dúnadanské šípy"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "Tyto požehnané elfí šípy působí větší zranění."
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "Šípy z Roklinky"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "Tyto šípy při zásahu vypouštějí blesk. (Vyžaduje: „Dúnadanské šípy“)"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "Mithrilové šípy"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "Mithrilové šípy"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "Tyto kouzelné šípy nepřátele zapalují. (Vyžaduje: „Šípy z Roklinky“)"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "Hrdina"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "Skřetobijec"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "KOMBO: dobře zabíjí nepřátele bez štítů."
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "Poslední rozsudek"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "KOMBO: zraní, srazí k zemi a pak dorazí silné nepřátele."
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "Balrogův gambit"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "KOMBO: zraní nepřítele, srazí ho k zemi a udeří."
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "Temné vysvobození"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "KOMBO: rychle si poradí s nepřáteli se štíty."
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "Drtič štítů"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "KOMBO: rozbije štít silného nepřítele, srazí ho k zemi a udeří."
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "Úder blesku"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "KOMBO: řada rychlých a mocných ran, která skolí jednoho či více nepřátel bez štítů."
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "Helmovo kladivo"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "KOMBO: smrtící série, která rozbije nepřátelské štíty a zasadí další ránu."
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "Rychlý soud"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "KOMBO: rychlá série, smrtící pro nepřátele bez štítů."
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "Moc Společenstva"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "Zvyšuje zranění, které člen Společenstva působí určitým útokem."
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "Ukončit nákup vylepšení?"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "Získáno"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "Za body zkušeností můžete koupit vylepšení pro tohoto hrdinu nebo pro celé Společenstvo."
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "Vylepšení Společenstva mohou používat jen hrdinové, kteří dosáhli potřebné úrovně."
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "Gratulujeme! Získali jste dost zkušeností, abyste zvýšili úroveň svého hrdiny."
+ },
+ {
+  "id": "upgradeFF",
+  "text": "Dvojitý úder"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "Drtivé kombo, které rozbíjí nepřátelské štíty."
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "Společenstvo"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "Moc čaroděje"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "Kouzelný štít působí větší zranění a déle vydrží."
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "Moc palantíru"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "Kouzelný štít odhazuje nepřátele dál a déle vydrží. (Vyžaduje: „Moc čaroděje“)"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "Kouzlo Přístavů"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "Kouzelný štít sráží nepřátele k zemi a déle vydrží. (Vyžaduje: „Moc palantíru“)"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "Moc Istari"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "Zvyšuje zranění způsobené vašimi útoky na dálku a zdrcujícími útoky."
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "Mlha války"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "Tento útok zvedne oblak mlhy, který sráží nepřátele k zemi."
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "Hněv Anoru"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "Silnější zdrcující útok, který vytváří kruh blesků. (Vyžaduje: „Mlha války“)"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "Plamen Udúnu"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "Nejsilnější zdrcující útok, který vytváří kruh plamenů a nepřátele zapaluje. (Vyžaduje: „Hněv Anoru“)"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla železa“)"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla železa“)"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla železa“)"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla železa“)"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "Světlo poutníka"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "Tento blesk působí větší zranění."
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "Světlo výhní"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "Tato kouzelná střela nepřátele zapaluje. (Vyžaduje: „Světlo poutníka“)"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "Světlo Valar"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "Střela čistého světla pronikne několika nepřáteli a zapálí je. (Vyžaduje: „Světlo výhní“)"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "Moudrost Osamělé hory"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "Zvláštní schopnost působí větší zranění a rychleji uvádí do režimu dokonalosti."
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "Královské umění sekery"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "Působí větší zranění a ještě rychleji uvádí do režimu dokonalosti. (Vyžaduje: „Moudrost Osamělé hory“)"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "Trpasličí umění sekery"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "Zvyšuje zranění způsobené vaším silným útokem."
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "Trpasličí zuřivost"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "Běsnění hor"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "Silnější zdrcující útok, který nepřátele zapaluje. (Vyžaduje: „Trpasličí zuřivost“)"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "Hněv Morie"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "Nejsilnější zdrcující útok, který vypouští kruh ohnivých koulí. (Vyžaduje: „Běsnění hor“)"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "Trvale zvyšuje vaše zdraví."
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "Síla Glóina"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla Společenstva“)"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla Společenstva“)"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "Síla Khazad-dúmu"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla Glóina“)"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "Vrhací sekery"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "Vrhací sekery"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "Sekery z Ereboru"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "Tyto očarované vrhací sekery působí větší zranění."
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "Sekery z Morie"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "Tyto očarované sekery při zásahu vypouštějí blesk. (Vyžaduje: „Sekery z Ereboru“)"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "Haldirův plášť"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "Hobit zůstane pod elfím pláštěm skrytý déle."
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "Celebornův plášť"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "Hobit zůstane pod elfím pláštěm skrytý déle. (Vyžaduje: „Haldirův plášť“)"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "Galadrielin plášť"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "Hobit zůstane pod elfím pláštěm skrytý déle. (Vyžaduje: „Celebornův plášť“)"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "Kmotrova síla"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "Zvyšuje zranění způsobené všemi útoky mečem, když napadnete nepřítele zezadu."
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "Otrávená čepel"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "Zdrcující útok, který působí déletrvající zranění."
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "Mračno stínu"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "Vytvoří jedovaté mračno, které působí déletrvající zranění. (Vyžaduje: „Otrávená čepel“)"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "Mračno zuřivosti"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "Nejsilnější jedovaté mračno, které působí déletrvající zranění. (Vyžaduje: „Mračno stínu“)"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "Síla půlčíka"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "Síla Pytlíků"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "Trvale zvyšuje vaše zdraví. (Vyžaduje: „Síla půlčíka“)"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "Vrhací nože"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "Vrhací nože"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "Hobití smysly"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "Zvyšuje vzdálenost, na kterou může hobit mířit na nepřátele."
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "Otrávené dýky"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "Každá dýka, která zasáhne nepřítele, působí déletrvající zranění."
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "Morgulské dýky"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "Nejsilnější útok hobitů na dálku. (Vyžaduje: „Otrávené dýky“)"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "Smrtící úder"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "Smrtící úder"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "Vylepšení"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "Světlo Lothlórienu"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "Zvláštní schopnost působí větší zranění a rychleji uvádí do režimu dokonalosti."
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "Galadrielin dar"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "Působí větší zranění a ještě rychleji uvádí do režimu dokonalosti. (Vyžaduje: „Světlo Lothlórienu“)"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "Elfí lukostřelba"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "Jediným výstřelem vypustí dva šípy na dva cíle."
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "Elfí zuřivost"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "Elrondovo běsnění"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "Silnější zdrcující útok, který nepřátele zapaluje. (Vyžaduje: „Elfí zuřivost“)"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "Šípy z Temného hvozdu"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "Tyto požehnané elfí šípy působí větší zranění."
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "Šípy z Lothlórienu"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "Tyto šípy při zásahu vypouštějí blesk. (Vyžaduje: „Šípy z Temného hvozdu“)"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "Šípy Valar"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "Tyto kouzelné šípy nepřátele zapalují. (Vyžaduje: „Šípy z Lothlórienu“)"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "Tyto šípy probodnou a zapálí všechny nepřátele, kteří jim stojí v cestě. (Vyžaduje: „Šípy Valar“)"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "Zhouba skřetů"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "PROTIÚDER: vykryjte ránu a okamžitě zabijte útočícího skřeta."
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "Zhouba válečníků"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "PROTIÚDER: vykryjte ránu a okamžitě zabijte nepřítele lidské velikosti."
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "Zhouba Saurona"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "PROTIÚDER: vykryjte ránu a okamžitě zabijte útočícího skuruta."
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "Dosud neodemčeno."
+ },
+ {
+  "id": "upgradeNA",
+  "text": "–"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "Na toto vylepšení nemáte dost bodů zkušeností."
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "Zóna smrti"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "Prodlužuje v boji režim dokonalosti."
+ },
+ {
+  "id": "upgradePoints",
+  "text": "Body zkušeností"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "Body zkušeností:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "Pomsta povstalého"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "Útočte při vstávání ze země a překvapte nepřátele."
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "Trojitý úder"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "Rychlé kombo proti menším nepřátelům bez štítů."
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "Koupit toto vylepšení?"
+ },
+ {
+  "id": "useAbilities",
+  "text": "Použijte vylepšení Společenstva"
+ },
+ {
+  "id": "wantToSave",
+  "text": "Uložit hru?"
+ },
+ {
+  "id": "wizardPath",
+  "text": "Cesta čaroděje"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]

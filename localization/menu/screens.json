@@ -1,0 +1,6 @@
+[
+ {"elements": ["scoringNameText", "upgradeNameText"], "if": {"size": 1.8}, "set": {"size": 1.35, "y": 0.0667}},
+ {"elements": ["levelValue"], "if": {"size": 1.8}, "set": {"size": 1.35, "y": -0.0104}},
+ {"elements": ["replay", "continueTextUnlit"], "if": {"opacity": 0.25}, "set": {"color": "#C4D2E0", "opacity": 0.5}},
+ {"elements": ["replay", "continueTextLit"], "if": {"opacity": 0.5}, "set": {"color": "#FFFFFF"}}
+]

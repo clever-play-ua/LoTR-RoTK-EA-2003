@@ -1,0 +1,90 @@
+{
+ "languages": [
+  {
+   "tag": "UKR",
+   "menu": "lotr_strings.json",
+   "levels": "lotr_level_strings.json",
+   "text": "ua",
+   "title": "title/title_uk_2.jpg",
+   "main_menu": "title/menu_uk.jpg"
+  },
+  {
+   "tag": "ARA",
+   "menu": "translations/ARA/menu.json",
+   "levels": "translations/ARA/levels.json",
+   "title": "title/title_ara.jpg",
+   "main_menu": "title/menu_ara.jpg"
+  },
+  {
+   "tag": "CZE",
+   "menu": "translations/CZE/menu.json",
+   "levels": "translations/CZE/levels.json",
+   "title": "title/title_cze.jpg",
+   "main_menu": "title/menu_cze.jpg"
+  },
+  {
+   "tag": "IND",
+   "menu": "translations/IND/menu.json",
+   "levels": "translations/IND/levels.json",
+   "title": "title/title_ind.jpg",
+   "main_menu": "title/menu_ind.jpg"
+  },
+  {
+   "tag": "KOR",
+   "menu": "translations/KOR/menu.json",
+   "levels": "translations/KOR/levels.json",
+   "title": "title/title_kor.jpg",
+   "main_menu": "title/menu_kor.jpg"
+  },
+  {
+   "tag": "THA",
+   "menu": "translations/THA/menu.json",
+   "levels": "translations/THA/levels.json",
+   "title": "title/title_tha.jpg",
+   "main_menu": "title/menu_tha.jpg"
+  },
+  {
+   "tag": "TUR",
+   "menu": "translations/TUR/menu.json",
+   "levels": "translations/TUR/levels.json",
+   "title": "title/title_tur.jpg",
+   "main_menu": "title/menu_tur.jpg"
+  },
+  {
+   "tag": "VIE",
+   "menu": "translations/VIE/menu.json",
+   "levels": "translations/VIE/levels.json",
+   "title": "title/title_vie.jpg",
+   "main_menu": "title/menu_vie.jpg"
+  }
+ ],
+ "pictures": "menu",
+ "fonts": [
+  "../../BFME-Localizations/001_BFME_1/004_BFME1_UKRAINIAN/v4_2.22/patcher/assets/albertusmt.otf",
+  "../../BFME-Localizations/000_TOOLKIT/fonts/albertusmt_ar.ttf",
+  {
+   "file": "../../BFME-Localizations/001_BFME_1/003_BFME1_KOREAN/v1/YonseiB.TTF",
+   "sample": "한",
+   "scale": 1.05
+  },
+  {
+   "file": "fonts/NotoSansThaiLooped-Medium.ttf",
+   "sample": "ก",
+   "scale": 0.8
+  },
+  "NotoSerif-Bold.ttf"
+ ],
+ "subtitle_color": "#F0DC9C",
+ "heights": [
+  480,
+  600,
+  720,
+  768,
+  900,
+  1024,
+  1080,
+  1200,
+  1440,
+  1600
+ ]
+}

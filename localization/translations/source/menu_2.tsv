@@ -1,0 +1,161 @@
+n	id	ukrainian	russian
+m161	kWinFE_InptCfg_Yes	Так	Да
+m162	kWinFE_InptCfg_altCameras	Зміна камери	Смена камер
+m163	kWinFE_InptCfg_difficulty	Складність	Сложность
+m164	kWinFE_InptCfg_equipRanged	Дальня атака	Дальняя Атака
+m165	kWinFE_InptCfg_fierceAttack	Силова атака	Силовая Атака
+m166	kWinFE_InptCfg_gamma	Гамма	Гамма
+m167	kWinFE_InptCfg_jump_back	Стрибок назад	Прыжок Назад
+m168	kWinFE_InptCfg_killing_move	Добивання	Добивание
+m169	kWinFE_InptCfg_moveChar	Рух героя	Передвижение Героя
+m170	kWinFE_InptCfg_moveCharFlip	Рух героя (поворот на 180°)	Передвижение героя (поворот 180)
+m171	kWinFE_InptCfg_move_back	Рух назад	Передвижение Назад
+m172	kWinFE_InptCfg_move_forward	Рух уперед	Передвижение Вперед
+m173	kWinFE_InptCfg_move_left	Рух ліворуч	Передвижение Влево
+m174	kWinFE_InptCfg_move_right	Рух праворуч	Передвижение Вправо
+m175	kWinFE_InptCfg_parry	Парирування	Парирование
+m176	kWinFE_InptCfg_pause	Пауза	пауза
+m177	kWinFE_InptCfg_physical	Фізична атака	Физическая Атака
+m178	kWinFE_InptCfg_screenRes	Роздільна здатність	Разрешение Экрана
+m179	kWinFE_InptCfg_sfx	Якість ефектів	Качество Эффектов
+m180	kWinFE_InptCfg_shadow	Якість тіней	Качество Теней
+m181	kWinFE_InptCfg_specAbility	Спеціальна здібність	Специальные Способности
+m182	kWinFE_InptCfg_speed_attack	Швидка атака	Быстрая Атака
+m183	kWinFE_LLInputWin_Button	Кнопка	Кнопка
+m184	kWinFE_LLInputWin_ButtonPlural	Кнопки	Кнопки
+m185	kWinFE_LLInputWin_Joystick	Джойстик	джойстик
+m186	kWinFE_LLInputWin_LtMouse	ЛКМ	ЛКМ
+m187	kWinFE_LLInputWin_MidMouse	СКМ	СКМ
+m188	kWinFE_LLInputWin_Mouse	Миша	мышь
+m189	kWinFE_LLInputWin_RtMouse	ПКМ	ПКМ
+m190	kWinFE_UI_XML_Exit	Вихід	выход
+m191	kWinFE_UI_XML_Loading	Завантаження…	Загрузка...
+m192	kWinFE_UI_XML_PressAnyKey	НАТИСНІТЬ БУДЬ-ЯКУ КЛАВІШУ	НАЖМИТЕ ЛЮБУЮ КЛАВИШУ
+m193	kWinFE_UI_XML_Resume	Продовжити	продолжить
+m194	kWinFE_UI_XML_TryAgainL1	Бажаєте	вы хотите
+m195	kWinFE_UI_XML_TryAgainL2	спробувати знову?	попытаться снова?
+m196	kWinFE_WinInptDX_0	0	0
+m197	kWinFE_WinInptDX_1	1	1
+m198	kWinFE_WinInptDX_2	2	2
+m199	kWinFE_WinInptDX_3	3	3
+m200	kWinFE_WinInptDX_4	4	4
+m201	kWinFE_WinInptDX_5	5	5
+m202	kWinFE_WinInptDX_6	6	6
+m203	kWinFE_WinInptDX_7	7	7
+m204	kWinFE_WinInptDX_8	8	8
+m205	kWinFE_WinInptDX_9	9	9
+m206	kWinFE_WinInptDX_A	A	A
+m207	kWinFE_WinInptDX_ABNT_C1	abntc-1	abntc-1
+m208	kWinFE_WinInptDX_ABNT_C2	abntc-2	abntc-2
+m209	kWinFE_WinInptDX_ADD	Numpad +	Numpad +
+m210	kWinFE_WinInptDX_APOSTROPHE	'	'
+m211	kWinFE_WinInptDX_APPS	apps	apps
+m212	kWinFE_WinInptDX_AT	at	at
+m213	kWinFE_WinInptDX_AX	ax	ax
+m214	kWinFE_WinInptDX_B	B	B
+m215	kWinFE_WinInptDX_BACK	Backspace	Backspace
+m216	kWinFE_WinInptDX_BACKSLASH	\	\
+m217	kWinFE_WinInptDX_C	C	C
+m218	kWinFE_WinInptDX_CALCULATOR	calculator	calculator
+m219	kWinFE_WinInptDX_CAPITAL	Caps	Caps
+m220	kWinFE_WinInptDX_COMMA	,	,
+m221	kWinFE_WinInptDX_CONVERT	convert	convert
+m222	kWinFE_WinInptDX_D	D	D
+m223	kWinFE_WinInptDX_DECIMAL	Numpad .	Numpad .
+m224	kWinFE_WinInptDX_DELETE	Del	Del
+m225	kWinFE_WinInptDX_DIVIDE	Numpad /	Numpad /
+m226	kWinFE_WinInptDX_DOWN	Down Arrow	Down Arrow
+m227	kWinFE_WinInptDX_E	E	E
+m228	kWinFE_WinInptDX_END	End	End
+m229	kWinFE_WinInptDX_EQUALS	=	=
+m230	kWinFE_WinInptDX_ESCAPE	Esc	Esc
+m231	kWinFE_WinInptDX_F	F	F
+m232	kWinFE_WinInptDX_F1	F1	F1
+m233	kWinFE_WinInptDX_F10	F10	F10
+m234	kWinFE_WinInptDX_F11	F11	F11
+m235	kWinFE_WinInptDX_F12	F12	F12
+m236	kWinFE_WinInptDX_F13	F13	F13
+m237	kWinFE_WinInptDX_F14	F14	F14
+m238	kWinFE_WinInptDX_F15	F15	F15
+m239	kWinFE_WinInptDX_F2	F2	F2
+m240	kWinFE_WinInptDX_F3	F3	F3
+m241	kWinFE_WinInptDX_F4	F4	F4
+m242	kWinFE_WinInptDX_F5	F5	F5
+m243	kWinFE_WinInptDX_F6	F6	F6
+m244	kWinFE_WinInptDX_F7	F7	F7
+m245	kWinFE_WinInptDX_F8	F8	F8
+m246	kWinFE_WinInptDX_F9	F9	F9
+m247	kWinFE_WinInptDX_G	G	G
+m248	kWinFE_WinInptDX_GRAVE	~	~
+m249	kWinFE_WinInptDX_H	H	H
+m250	kWinFE_WinInptDX_HOME	Home	Home
+m251	kWinFE_WinInptDX_I	I	I
+m252	kWinFE_WinInptDX_INSERT	Ins	Ins
+m253	kWinFE_WinInptDX_J	J	J
+m254	kWinFE_WinInptDX_K	K	K
+m255	kWinFE_WinInptDX_KANA	Kana	Kana
+m256	kWinFE_WinInptDX_KANJI	kanji	kanji
+m257	kWinFE_WinInptDX_L	L	L
+m258	kWinFE_WinInptDX_LBRACKET	[	[
+m259	kWinFE_WinInptDX_LCONTROL	L-Ctrl	L-Ctrl
+m260	kWinFE_WinInptDX_LEFT	Left Arrow	Left Arrow
+m261	kWinFE_WinInptDX_LMENU	L-Alt	L-Alt
+m262	kWinFE_WinInptDX_LSHIFT	L-Shift	L-Shift
+m263	kWinFE_WinInptDX_LWIN	Left WIN	Left WIN
+m264	kWinFE_WinInptDX_M	M	M
+m265	kWinFE_WinInptDX_MAIL	mail	mail
+m266	kWinFE_WinInptDX_MEDIASLCT	media select	media select
+m267	kWinFE_WinInptDX_MEDIASTOP	media stop	media stop
+m268	kWinFE_WinInptDX_MINUS	-	-
+m269	kWinFE_WinInptDX_MULTIPLY	Numpad *	Numpad *
+m270	kWinFE_WinInptDX_MUTE	mute	mute
+m271	kWinFE_WinInptDX_MYCOMPUTER	my computer	my computer
+m272	kWinFE_WinInptDX_N	N	N
+m273	kWinFE_WinInptDX_NEXT	Page Down	Page Down
+m274	kWinFE_WinInptDX_NEXTTRACK	next track	next track
+m275	kWinFE_WinInptDX_NOCONVERT	no-convert	no-convert
+m276	kWinFE_WinInptDX_NUMLOCK	Numlock	Numlock
+m277	kWinFE_WinInptDX_NUMPAD0	Numpad 0	Numpad 0
+m278	kWinFE_WinInptDX_NUMPAD1	Numpad 1	Numpad 1
+m279	kWinFE_WinInptDX_NUMPAD2	Numpad 2	Numpad 2
+m280	kWinFE_WinInptDX_NUMPAD3	Numpad 3	Numpad 3
+m281	kWinFE_WinInptDX_NUMPAD4	Numpad 4	Numpad 4
+m282	kWinFE_WinInptDX_NUMPAD5	Numpad 5	Numpad 5
+m283	kWinFE_WinInptDX_NUMPAD6	Numpad 6	Numpad 6
+m284	kWinFE_WinInptDX_NUMPAD7	Numpad 7	Numpad 7
+m285	kWinFE_WinInptDX_NUMPAD8	Numpad 8	Numpad 8
+m286	kWinFE_WinInptDX_NUMPAD9	Numpad 9	Numpad 9
+m287	kWinFE_WinInptDX_NUMPADCMA	Numpad ,	Numpad ,
+m288	kWinFE_WinInptDX_NUMPADENT	Numpad Enter	Numpad Enter
+m289	kWinFE_WinInptDX_NUMPADEQ	Numpad =	Numpad =
+m290	kWinFE_WinInptDX_O	O	O
+m291	kWinFE_WinInptDX_OEM_102	OEM 102	OEM 102
+m292	kWinFE_WinInptDX_P	P	P
+m293	kWinFE_WinInptDX_PAUSE	Pause	Pause
+m294	kWinFE_WinInptDX_PERIOD	.	.
+m295	kWinFE_WinInptDX_PLAYPAUSE	play pause	play pause
+m296	kWinFE_WinInptDX_POWER	power	power
+m297	kWinFE_WinInptDX_PREVTRACK	prev track	prev track
+m298	kWinFE_WinInptDX_PRIOR	Page Up	Page Up
+m299	kWinFE_WinInptDX_Q	Q	Q
+m300	kWinFE_WinInptDX_R	R	R
+m301	kWinFE_WinInptDX_RBRACKET	]	]
+m302	kWinFE_WinInptDX_RCONTROL	R-Ctrl	R-Ctrl
+m303	kWinFE_WinInptDX_RETURN	Enter	Enter
+m304	kWinFE_WinInptDX_RIGHT	Right Arrow	Right Arrow
+m305	kWinFE_WinInptDX_RMENU	R-Alt	R-Alt
+m306	kWinFE_WinInptDX_RSHIFT	R-Shift	R-Shift
+m307	kWinFE_WinInptDX_RWIN	Right WIN	Right WIN
+m308	kWinFE_WinInptDX_S	S	S
+m309	kWinFE_WinInptDX_SCROLL	Scroll	Scroll
+m310	kWinFE_WinInptDX_SEMICOLON	;	;
+m311	kWinFE_WinInptDX_SLASH	/	/
+m312	kWinFE_WinInptDX_SLEEP	sleep	sleep
+m313	kWinFE_WinInptDX_SPCBAR	Space	Space
+m314	kWinFE_WinInptDX_STOP	stop	stop
+m315	kWinFE_WinInptDX_SUBTRACT	Numpad -	Numpad -
+m316	kWinFE_WinInptDX_SYSRQ	sysreq	sysreq
+m317	kWinFE_WinInptDX_T	T	T
+m318	kWinFE_WinInptDX_TAB	Tab	Tab
+m319	kWinFE_WinInptDX_U	U	U
+m320	kWinFE_WinInptDX_UNDERLINE	_	_

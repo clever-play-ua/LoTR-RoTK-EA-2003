@@ -1,0 +1,51 @@
+menu:~main @03_main down .5 down .5 enter 3 @04_controls right 1 @05_video right 1 @06_sound esc 3 enter 2 @20_load enter 3 @21_save enter 8 @22_map 9 esc 1.5 @27_savegame enter 2.5 @29_slots
+shop:~main enter 2 enter 3 enter 2 enter 5 enter 5 @24_hero enter 2 @25_locked enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @30_results mode=3 @33_shop down .6 @34_shop down .6 @35_shop down .6 @36_shop right .8 @37_shop enter 1.5 @38_buy
+level:~main enter 2 enter 3 enter 2 enter 2 enter 4 enter 4 enter 2 enter 2 22 @41_f 5 @42_f 5 @43_f 5 @43g_f 5 @43h_f enter 9 @44_b 3 @45_b 3 @46_b 3 @47_b 3 @48_b esc 2 @50_pause down .4 enter 1.5 @51_tip esc 1.5 down .4 down .4 enter 2.5 @53_combo down*4 .5 @54_combo esc 2 @56_p up .5 enter 1.5 @55_quit
+save_level:0 0 18=41000000 8=ffffffff c=7f
+saves:~main enter 2 enter 3 enter 17 esc 1.5 @27_savegame enter 2.5 @29_slots
+film:~main enter 2 down .5 enter 4 @60_new enter 83 @61_film 5 @62_film 5 @63_film 5 @64_film 5 @65_film 5 @66_film 5 @67_film 5 @68_film 5 @69_film 5 @70_film 5 @71_film
+logos:12 @h01 2 @h02 2 @h03 2 @h04 2 @h05 2 @h06 2 @h07 2 @h08 2 @h09 2 @h10 2 @h11 2 @h12 2 @h13 2 @h14 2 @h15
+lang:8 @a1 4 @a2 4 @a3 4 @a4 4 @a5 enter 4 @a6 enter 4 @a7 enter 4 @a8 enter 4 @a9 enter 4 @b1 enter 4 @b2
+level0:~main down .4 up .4
+level1:enter 2 enter 3 enter 2 enter 2 enter 4 enter 4 enter 2 enter 2 22 @81_lvl @82_lvl
+pick2:text down*1 .5 @c21 enter 4 @c22 ~main @c23 down .5 down .5 enter 3 @c24
+pick3:text down*2 .5 @c31 enter 4 @c32 ~main @c33 down .5 down .5 enter 3 @c34
+pick4:text down*3 .5 @c41 enter 4 @c42 ~main @c43 down .5 down .5 enter 3 @c44
+pick5:text down*4 .5 @c51 enter 4 @c52 ~main @c53 down .5 down .5 enter 3 @c54
+pick6:text down*5 .5 @c61 enter 4 @c62 ~main @c63 down .5 down .5 enter 3 @c64
+pick7:text down*6 .5 @c71 enter 4 @c72 ~main @c73 down .5 down .5 enter 3 @c74
+pick8:text down*7 .5 @c81 enter 4 @c82 ~main @c83 down .5 down .5 enter 3 @c84
+picked:text down*7 .5 enter 4 ~main enter 2 enter 3 enter 2 enter 2 enter 4 enter 4 enter 2 enter 2 22 @d1 5 5 5 enter 9 @d2 4 @d3 esc 2 @d4 down .4 down .4 enter 2.5 @d5
+save_picked:0 0 18=41000000 8=ffffffff c=7f
+title1:text down*0 .5 enter 10 @t11 enter 4 @t12 enter 4 @t13 enter 4 @t14
+title2:text down*1 .5 enter 10 @t21 enter 4 @t22 enter 4 @t23 enter 4 @t24
+title3:text down*2 .5 enter 10 @t31 enter 4 @t32 enter 4 @t33 enter 4 @t34
+title4:text down*3 .5 enter 10 @t41 enter 4 @t42 enter 4 @t43 enter 4 @t44
+title5:text down*4 .5 enter 10 @t51 enter 4 @t52 enter 4 @t53 enter 4 @t54
+title6:text down*5 .5 enter 10 @t61 enter 4 @t62 enter 4 @t63 enter 4 @t64
+title7:text down*6 .5 enter 10 @t71 enter 4 @t72 enter 4 @t73 enter 4 @t74
+title8:text down*7 .5 enter 10 @t81 enter 4 @t82 enter 4 @t83 enter 4 @t84
+look1:text down*0 .5 enter 4 ~main down .5 down .5 enter 3 @k11 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k12 mode=3 @k13 right .8 @k14
+look2:text down*1 .5 enter 4 ~main down .5 down .5 enter 3 @k21 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k22 mode=3 @k23 right .8 @k24
+look3:text down*2 .5 enter 4 ~main down .5 down .5 enter 3 @k31 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k32 mode=3 @k33 right .8 @k34
+look4:text down*3 .5 enter 4 ~main down .5 down .5 enter 3 @k41 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k42 mode=3 @k43 right .8 @k44
+look5:text down*4 .5 enter 4 ~main down .5 down .5 enter 3 @k51 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k52 mode=3 @k53 right .8 @k54
+look6:text down*5 .5 enter 4 ~main down .5 down .5 enter 3 @k61 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k62 mode=3 @k63 right .8 @k64
+look7:text down*6 .5 enter 4 ~main down .5 down .5 enter 3 @k71 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k72 mode=3 @k73 right .8 @k74
+look8:text down*7 .5 enter 4 ~main down .5 down .5 enter 3 @k81 esc 3 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @k82 mode=3 @k83 right .8 @k84
+coop:~main down .5 enter 3 @w1 enter 3 @w2 enter 3 @w3 enter 3 @w4 enter 3 @w5 enter 4 @w6
+relang:text down*0 .5 enter 4 ~main @l01 down .4 down .4 down .4 down .4 @l02 enter 3 @l03 down .4 down .4 down .4 down .4 enter 4 @l04 ~main 1 @l05 down .4 down .4 down .4 down .4 enter 3 @l06 down .4 enter 4 @l07 ~main 1 @l08 down .5 down .5 enter 3 @l09 esc 3 enter 3 @l10
+main1:text down*0 .5 enter 4 ~main 1 @m11 down .4 down .4 down .4 down .4 @m12 enter 3 @m13
+main2:text down*1 .5 enter 4 ~main 1 @m21 down .4 down .4 down .4 down .4 @m22 enter 3 @m23
+main3:text down*2 .5 enter 4 ~main 1 @m31 down .4 down .4 down .4 down .4 @m32 enter 3 @m33
+main4:text down*3 .5 enter 4 ~main 1 @m41 down .4 down .4 down .4 down .4 @m42 enter 3 @m43
+main5:text down*4 .5 enter 4 ~main 1 @m51 down .4 down .4 down .4 down .4 @m52 enter 3 @m53
+main6:text down*5 .5 enter 4 ~main 1 @m61 down .4 down .4 down .4 down .4 @m62 enter 3 @m63
+main7:text down*6 .5 enter 4 ~main 1 @m71 down .4 down .4 down .4 down .4 @m72 enter 3 @m73
+main8:text down*7 .5 enter 4 ~main 1 @m81 down .4 down .4 down .4 down .4 @m82 enter 3 @m83
+hud:~main enter 2 enter 3 enter 2 enter 2 enter 4 enter 4 enter 2 enter 2 22 5 5 5 5 enter 9 @44_b 3 @45_b
+save_hud:0 0 18=41000000 8=ffffffff c=7f
+circle:~main enter 2 enter 3 enter 2 enter 2 enter 4 enter 4 enter 2 enter 2 22 5 5 5 5 enter 9 @46_c f5 .5 @47_c .5 @48_c 1 @49_c 1 @4a_c
+save_circle:0 0 18=41000000 8=ffffffff c=7f
+glow:text down*0 .5 enter 4 ~main @g1 down .6 @g2 up .5 enter 2 enter 3 enter 2 enter 5 enter 5 enter 2 enter 1.5 w=562a84=00000000 w=5bcb24=0070bf46 w=562abc=ffffffff020000000e000000 14 @g3 enter 1.5 @g4 enter 1.5 @g5 left .8 @g6 right .8 @g7 right .8 @g8
+credits:text down*0 .5 enter 4 ~main down*3 .6 enter 3 @n1 6 @n2 8 @n3 12 @n4 esc 3 @n5

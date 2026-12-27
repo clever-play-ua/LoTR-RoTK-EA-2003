@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+tools/gametest/game/
+tools/gametest/out/

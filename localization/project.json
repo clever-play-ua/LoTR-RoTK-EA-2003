@@ -1,0 +1,12 @@
+{
+  "languages": [
+    {"tag": "UKR", "menu": "lotr_strings.json", "levels": "lotr_level_strings.json", "text": "ua"},
+    {"tag": "RUS", "menu": "lotr_strings.json", "levels": "lotr_level_strings.json", "text": "string"}
+  ],
+  "pictures": "menu",
+  "fonts": ["../../BFME-Localizations/001_BFME_1/004_BFME1_UKRAINIAN/v4_2.22/patcher/assets/albertusmt.otf"],
+  "subtitle_color": "#F0DC9C",
+  "images": {"fro03/txfg-f/layer1": "title/title_uk_2.jpg", "fro03/txfg-f/mainback": "title/menu_uk.jpg"},
+  "voices": "voice_uk",
+  "voice_original": 0.3
+}

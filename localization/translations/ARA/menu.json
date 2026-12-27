@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "الألمانية"
+ },
+ {
+  "id": "ENG",
+  "text": "العربية"
+ },
+ {
+  "id": "FRA",
+  "text": "الفرنسية"
+ },
+ {
+  "id": "ITA",
+  "text": "الإيطالية"
+ },
+ {
+  "id": "NLD",
+  "text": "الهولندية"
+ },
+ {
+  "id": "POL",
+  "text": "البولندية"
+ },
+ {
+  "id": "POR",
+  "text": "البرتغالية"
+ },
+ {
+  "id": "SPA",
+  "text": "الإسبانية"
+ },
+ {
+  "id": "SWE",
+  "text": "السويدية"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "قدرات جديدة متاحة"
+ },
+ {
+  "id": "aragorn",
+  "text": "أراغورن"
+ },
+ {
+  "id": "areyousure",
+  "text": "هل أنت متأكد؟"
+ },
+ {
+  "id": "back",
+  "text": "رجوع"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "رجوع"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "رجوع"
+ },
+ {
+  "id": "badgames",
+  "text": "ملف الحفظ تالف."
+ },
+ {
+  "id": "badmedia",
+  "text": "الملف غير متاح"
+ },
+ {
+  "id": "bla01",
+  "text": "البوابة السوداء"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "أكمل \"حقول بيلينور\" و\"ميناس تيريث - الساحة\""
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "أكمل \"حقول بيلينور\" و\"ميناس تيريث - الساحة\""
+ },
+ {
+  "id": "cancel",
+  "text": "إلغاء"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "اللاعب 1، اختر شخصيتك"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "اللاعب 2، اختر شخصيتك"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "مكتمل"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "أكملت هذه الشخصية هذه المرحلة. أكمل \"جبل الهلاك\" لتعيد لعبها."
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "أكمل \"جبل الهلاك\" لفتح هذه الشخصية المخفية."
+ },
+ {
+  "id": "charselLocked",
+  "text": "مقفل"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "هذه الشخصية غير متاحة الآن."
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "هذه الشخصية تسلك طريق الهوبيت. لفتحها في هذه المرحلة، أكمل طريق الساحر وطريق الملك وطريق الهوبيت."
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "هذه الشخصية تسلك طريق الملك. لفتحها في هذه المرحلة، أكمل طريق الساحر وطريق الملك وطريق الهوبيت."
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "أكمل \"البوابة السوداء\" لفتح هذه الشخصية في طريق الهوبيت."
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "هذه الشخصية تسلك طريق الساحر. لفتحها في هذه المرحلة، أكمل طريق الساحر وطريق الملك وطريق الهوبيت."
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "أكمل \"جبل الهلاك\" لفتح هذه الشخصية الخاصة."
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "هذه الشخصية مختارة بالفعل."
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "لا يمكن اللعب بهذه الشخصية في هذه المرحلة."
+ },
+ {
+  "id": "checkingmedia",
+  "text": "البحث عن الألعاب المحفوظة..."
+ },
+ {
+  "id": "checkpoint",
+  "text": "نقطة حفظ"
+ },
+ {
+  "id": "chooseLang",
+  "text": "اختر اللغة."
+ },
+ {
+  "id": "cir00",
+  "text": "كيريث أونغول"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "أكمل \"وكر شيلوب\""
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "أكمل \"وكر شيلوب\""
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "أكمل \"وكر شيلوب\""
+ },
+ {
+  "id": "climb",
+  "text": "تسلق"
+ },
+ {
+  "id": "code1",
+  "text": "استعادة الصحة"
+ },
+ {
+  "id": "code2",
+  "text": "الوضع المثالي"
+ },
+ {
+  "id": "code3",
+  "text": "ضربة مدمرة دائما"
+ },
+ {
+  "id": "code4",
+  "text": "كل الترقيات"
+ },
+ {
+  "id": "code5",
+  "text": "ذخيرة لا تنتهي"
+ },
+ {
+  "id": "code6",
+  "text": "مقذوفات دافعة"
+ },
+ {
+  "id": "code7",
+  "text": "مناعة تامة"
+ },
+ {
+  "id": "code8",
+  "text": "مؤشر الهدف"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) ابدأ مرحلة"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) اضغط ESC لإيقاف اللعبة مؤقتا"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) اضغط باستمرار على LCtrl و LShift و LAlt"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) أدخل الرمز من لوحة الأرقام"
+ },
+ {
+  "id": "codeTitle",
+  "text": "رموز سرية"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "مكتمل"
+ },
+ {
+  "id": "continue",
+  "text": "متابعة"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "متابعة"
+ },
+ {
+  "id": "continueAny",
+  "text": "اضغط أي مفتاح للمتابعة"
+ },
+ {
+  "id": "continuenosave",
+  "text": "متابعة دون حفظ"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "إعدادات ذراع التحكم"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "يرجى توصيل ذراع التحكم"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "خبرة المرحلة"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "تقييم المرحلة"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "في اللعب الثنائي يمكنك استخدام شخصيتك من أي لعبة محفوظة. اختر \"نعم\" إن أردت البدء من جديد."
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "إحصاءات اللعب الثنائي"
+ },
+ {
+  "id": "cra01",
+  "text": "جبل الهلاك"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "أكمل \"البوابة السوداء\" و\"كيريث أونغول\""
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "أكمل \"البوابة السوداء\" و\"كيريث أونغول\""
+ },
+ {
+  "id": "creditsLabel",
+  "text": "فريق العمل"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "فريق العمل"
+ },
+ {
+  "id": "deletegames",
+  "text": "حذف ملفات الحفظ التالفة؟"
+ },
+ {
+  "id": "deletinggames",
+  "text": "يجري حذف ملفات الحفظ التالفة."
+ },
+ {
+  "id": "dunno",
+  "text": "تفاعل"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "تفاعل"
+ },
+ {
+  "id": "loadingat",
+  "text": "تفاعل"
+ },
+ {
+  "id": "emptygame",
+  "text": "فارغ"
+ },
+ {
+  "id": "enterCode",
+  "text": "لإدخال رمز:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "الخروج إلى القائمة"
+ },
+ {
+  "id": "faramir",
+  "text": "فارامير"
+ },
+ {
+  "id": "fierce",
+  "text": "هجوم عنيف"
+ },
+ {
+  "id": "fireRanged",
+  "text": "إطلاق"
+ },
+ {
+  "id": "frodo",
+  "text": "فرودو"
+ },
+ {
+  "id": "gameSetup",
+  "text": "إعدادات اللعبة"
+ },
+ {
+  "id": "gandalf",
+  "text": "غاندالف"
+ },
+ {
+  "id": "gimli",
+  "text": "غيملي"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "ممتاز"
+ },
+ {
+  "id": "gradeFair",
+  "text": "مقبول"
+ },
+ {
+  "id": "gradeGood",
+  "text": "جيد"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "مثالي"
+ },
+ {
+  "id": "hel01",
+  "text": "هيلمز ديب"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "غير متاح في اللعب الثنائي"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "لن يستدعى أبدا"
+ },
+ {
+  "id": "help",
+  "text": "المساعدة"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "المساعدة"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "تغيير الاختيار أو القيمة"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "تغيير الاختيار"
+ },
+ {
+  "id": "helpLabel",
+  "text": "تلميح"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "معلومات المرحلة"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "اختيار"
+ },
+ {
+  "id": "helpOptions",
+  "text": "الإعدادات"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "الإعدادات"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "الإعدادات"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "المساعدة"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "طريق الهوبيت"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "مشكلات في الاتصال"
+ },
+ {
+  "id": "inGameExit",
+  "text": "الخروج إلى القائمة"
+ },
+ {
+  "id": "inGameNo",
+  "text": "لا"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "نصائح"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "الإعدادات"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "اضغط \"ابدأ\""
+ },
+ {
+  "id": "inGameRestart",
+  "text": "حاول مجددا"
+ },
+ {
+  "id": "retry",
+  "text": "حاول مجددا"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "لقد خسرت"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "اختيار"
+ },
+ {
+  "id": "inGameSure",
+  "text": "هل أنت متأكد؟"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "هل أنت متأكد؟"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "الضربات المركبة"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "نعم"
+ },
+ {
+  "id": "ise01",
+  "text": "الطريق إلى آيزنغارد"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "أكمل \"حقول بيلينور\""
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "أكمل \"هيلمز ديب\""
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "ألوان 32 بت"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "تفاعل"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "العصا التناظرية"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "ستيريو"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "ستيريو"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "الصوت"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "الجودة"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "رجوع"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "التحكم"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "نوع ذراع التحكم:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "سهل"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "سهل"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "صعب"
+ },
+ {
+  "id": "optionsHard",
+  "text": "صعب"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "متوسط"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "متوسط"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "ممتاز"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "مقبول"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "إلى الأمام"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "الموسيقى"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "الحوار"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "اللعبة"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "جيد"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "عالية"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "ذراع التحكم"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "مفاتيح وماوس"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "يسار/يمين"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "منخفضة"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "اضغط مفتاحا لتعيينه،"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "أو"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc للإلغاء"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "متوسطة"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "تقييم المرحلة:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "حساسية الماوس"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "لا"
+ },
+ {
+  "id": "no",
+  "text": "لا"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "إيقاف"
+ },
+ {
+  "id": "optionsOff",
+  "text": "إيقاف"
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "تشغيل"
+ },
+ {
+  "id": "optionsOn",
+  "text": "تشغيل"
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "الإعدادات"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "مثالي"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "اللاعب 1"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "اللاعب 2"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "أفعال الشخصية"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "حركة الشخصية"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "إعادة ضبط"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "الزران %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "الترجمة"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "الترجمة"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "تفاصيل الشخصيات"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "أعلى/أسفل"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "العرض"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "جهازك لا يدعم هذه الميزة."
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "لا يمكن تغيير هذا الإعداد إلا من القائمة الرئيسية."
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "نعم"
+ },
+ {
+  "id": "yes",
+  "text": "نعم"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "تغيير الكاميرا"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "الصعوبة"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "الصعوبة"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "هجوم بعيد"
+ },
+ {
+  "id": "ranged",
+  "text": "هجوم بعيد"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "هجوم بعيد"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "هجوم بعيد"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "هجوم عنيف"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "غاما"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "قفز إلى الخلف"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "إجهاز"
+ },
+ {
+  "id": "killingmove",
+  "text": "إجهاز"
+ },
+ {
+  "id": "loadingkm",
+  "text": "إجهاز"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "حركة الشخصية"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "حركة الشخصية (دوران 180 درجة)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "الحركة للخلف"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "الحركة للأمام"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "الحركة لليسار"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "الحركة لليمين"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "صد"
+ },
+ {
+  "id": "parry",
+  "text": "صد"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "إيقاف مؤقت"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "إيقاف مؤقت"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "هجوم جسدي"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "دقة الشاشة"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "جودة المؤثرات"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "جودة الظلال"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "قدرة خاصة"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "هجوم سريع"
+ },
+ {
+  "id": "speed",
+  "text": "هجوم سريع"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "زر"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "أزرار"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "عصا التحكم"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "زر أيسر"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "زر أوسط"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "ماوس"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "زر أيمن"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "خروج"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "يجري التحميل..."
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "اضغط أي مفتاح"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "متابعة"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "هل تريد"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "المحاولة مجددا؟"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "سهم أسفل"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "سهم أيسر"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Left WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "سهم أيمن"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Right WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "مسافة"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "سهم أعلى"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "ركلة"
+ },
+ {
+  "id": "kills",
+  "text": "القتلى"
+ },
+ {
+  "id": "kingPath",
+  "text": "طريق الملك"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. جميع الحقوق محفوظة. The Lord of the Rings™ و The Return of the King™ وأسماء الشخصيات والأشياء والأحداث والأماكن الواردة فيهما علامات تجارية لشركة The Saul Zaentz Company d/b/a Tolkien Enterprises وتستخدمها بترخيص شركة New Line Productions, Inc. برنامج اللعبة وبعض العناصر السمعية والبصرية © 2003 Electronic Arts Inc. جميع الحقوق محفوظة."
+ },
+ {
+  "id": "legal2",
+  "text": "مسودة ترجمة"
+ },
+ {
+  "id": "legolas",
+  "text": "ليغولاس"
+ },
+ {
+  "id": "level",
+  "text": "المستوى"
+ },
+ {
+  "id": "levelUp",
+  "text": "مستوى جديد!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "تحميل شخصية من لعبة أخرى؟"
+ },
+ {
+  "id": "loadGame1",
+  "text": "اللعبة 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "اللعبة 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "اللعبة 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "اللعبة 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "اللعبة 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "اللعبة 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "اللعبة 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "اللعبة 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "اللعبة 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "اللعبة 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "اختر لعبة لتحميلها"
+ },
+ {
+  "id": "loadgame",
+  "text": "اختر لعبة لتحميلها"
+ },
+ {
+  "id": "loaderror",
+  "text": "حدث خطأ أثناء تحميل البيانات."
+ },
+ {
+  "id": "loading",
+  "text": "يجري التحميل"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "اضغط زر التفاعل لاستخدام الأشياء في الأماكن الخاصة."
+ },
+ {
+  "id": "loadingex",
+  "text": "شريط الخبرة"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "اجمع نقاط الخبرة لرفع مستوى شخصيتك وشراء الترقيات. املأ شريط المهارة بالضربات المركبة المتقدمة لتكسب أكبر قدر من الخبرة."
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "استخدم هذا الزر للإجهاز على عدو مطروح أرضا."
+ },
+ {
+  "id": "loadingsk",
+  "text": "شريط المهارة"
+ },
+ {
+  "id": "loadingsp",
+  "text": "القدرة الخاصة"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "اضغط هذه الأزرار معا لاستخدام القدرة الخاصة لشخصيتك."
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "لعب ثنائي"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "خروج"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "لعب عبر الشبكة"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "العرض الدعائي"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "اضغط \"ابدأ\""
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "اضغط أي مفتاح"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "لعب فردي"
+ },
+ {
+  "id": "merry",
+  "text": "ميري"
+ },
+ {
+  "id": "min00",
+  "text": "ميناس تيريث - على الأسوار"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "أكمل \"الطريق إلى آيزنغارد\""
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "أكمل \"الطريق إلى آيزنغارد\""
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "أكمل \"الطريق إلى آيزنغارد\""
+ },
+ {
+  "id": "min02",
+  "text": "البوابة الجنوبية"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "أكمل \"ملك الموتى\""
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "أكمل \"ملك الموتى\""
+ },
+ {
+  "id": "min04",
+  "text": "ميناس تيريث - الساحة"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "أكمل \"ميناس تيريث - على الأسوار\""
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "أكمل \"ميناس تيريث - على الأسوار\""
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "أكمل \"ميناس تيريث - على الأسوار\""
+ },
+ {
+  "id": "newgame",
+  "text": "لعبة جديدة"
+ },
+ {
+  "id": "newloadNew",
+  "text": "لعبة جديدة"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "تحميل لعبة"
+ },
+ {
+  "id": "newmediafull",
+  "text": "القرص ممتلئ. لا توجد مساحة كافية لحفظ اللعبة."
+ },
+ {
+  "id": "newplay",
+  "text": "متابعة دون حفظ"
+ },
+ {
+  "id": "newstarting",
+  "text": "تبدأ اللعبة الآن..."
+ },
+ {
+  "id": "nogames",
+  "text": "لم يعثر على لعبة محفوظة من \"سيد الخواتم: عودة الملك\"."
+ },
+ {
+  "id": "objective0",
+  "text": "اضغط زر التفاعل لاستخدام الأشياء."
+ },
+ {
+  "id": "objective1",
+  "text": "حطم دروع الأعداء بالهجمات العنيفة."
+ },
+ {
+  "id": "objective10",
+  "text": "أحرق خيوط العنكبوت والشرانق بالمشاعل."
+ },
+ {
+  "id": "objective11",
+  "text": "تحت العباءة، يستطيع الهوبيت طعن العدو من الخلف بزر الإجهاز."
+ },
+ {
+  "id": "objective12",
+  "text": "ادفع غولوم عن الحافة بهجمات عنيفة أو جسدية."
+ },
+ {
+  "id": "objective14",
+  "text": "أفقد غورباغ توازنه لتتمكن من إيذائه."
+ },
+ {
+  "id": "objective15",
+  "text": "اقتل المحاربين الموتى ليصبح الملك عرضة للأذى."
+ },
+ {
+  "id": "objective16",
+  "text": "اهزم 20 موجة لتخرج من البالانتير وتكسب مزيدا من الخبرة."
+ },
+ {
+  "id": "objective17",
+  "text": "اهزم 20 موجة لتخرج من البالانتير وتكسب مزيدا من الخبرة."
+ },
+ {
+  "id": "objective2",
+  "text": "الضربات المركبة تساعدك على قتل الأعداء أسرع."
+ },
+ {
+  "id": "objective3",
+  "text": "اصعد إلى أعلى السور لتفتح البوابة."
+ },
+ {
+  "id": "objective4",
+  "text": "قاذفات السهام ورماح الحرب تحطم دروع الموماكيل بضربة واحدة."
+ },
+ {
+  "id": "objective5",
+  "text": "ابق قريبا من أفراد الرفقة لتحميهم."
+ },
+ {
+  "id": "objective6",
+  "text": "استخدم الصد لإيقاف هجمات الأعداء ورد السهام."
+ },
+ {
+  "id": "objective7",
+  "text": "أسقط السلالم بهجوم جسدي لتوقف الزحف."
+ },
+ {
+  "id": "objective8",
+  "text": "استخدم القدرة الخاصة في المواقف الصعبة."
+ },
+ {
+  "id": "objective9",
+  "text": "استخدم القدرة الخاصة في المواقف الصعبة."
+ },
+ {
+  "id": "ok",
+  "text": "موافق"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "مستوى صوت اللعبة"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "الإعدادات"
+ },
+ {
+  "id": "optionsMono",
+  "text": "مونو"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "مستوى صوت الموسيقى"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "الصوت"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "محيطي"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "مستوى صوت الحوار"
+ },
+ {
+  "id": "osg01",
+  "text": "الهروب من أوسغيلياث"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "أكمل \"البوابة السوداء\""
+ },
+ {
+  "id": "overwrite",
+  "text": "استبدال اللعبة المحفوظة \"سيد الخواتم: عودة الملك\"؟"
+ },
+ {
+  "id": "pat01",
+  "text": "مسالك الموتى"
+ },
+ {
+  "id": "pat02",
+  "text": "ملك الموتى"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "أكمل \"مسالك الموتى\""
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "أكمل \"مسالك الموتى\""
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "أكمل \"مسالك الموتى\""
+ },
+ {
+  "id": "pel01",
+  "text": "حقول بيلينور"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "أكمل \"البوابة الجنوبية\""
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "أكمل \"البوابة الجنوبية\""
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "أكمل \"البوابة الجنوبية\""
+ },
+ {
+  "id": "perfectMode",
+  "text": "أداء مثالي!"
+ },
+ {
+  "id": "pippin",
+  "text": "بيبين"
+ },
+ {
+  "id": "playanyway",
+  "text": "بدء اللعبة"
+ },
+ {
+  "id": "player",
+  "text": "اللاعب"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "تم الشراء"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "تم الشراء"
+ },
+ {
+  "id": "purgegames",
+  "text": "حذف لعبة محفوظة"
+ },
+ {
+  "id": "reading",
+  "text": "يجري تحميل اللعبة المحفوظة..."
+ },
+ {
+  "id": "removecorrupt",
+  "text": "يجري حذف الملف التالف."
+ },
+ {
+  "id": "replay",
+  "text": "إعادة اللعب"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "هل أنت متأكد؟ ستفقد نتائجك السابقة في هذه المرحلة."
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "العودة خلال"
+ },
+ {
+  "id": "sam",
+  "text": "سام"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "حفظ اللعبة؟"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "حفظ تقدم اللاعب 2؟"
+ },
+ {
+  "id": "saveLabel",
+  "text": "اختر مكانا للحفظ"
+ },
+ {
+  "id": "saved",
+  "text": "تم الحفظ."
+ },
+ {
+  "id": "saveerror",
+  "text": "حدث خطأ أثناء حفظ البيانات."
+ },
+ {
+  "id": "savegame",
+  "text": "اختر مكانا للحفظ"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s، فردي: %d%%، ثنائي: %d%%، %02d/%02d، %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "القرص ممتلئ. لا توجد مساحة كافية لحفظ اللعبة."
+ },
+ {
+  "id": "saving",
+  "text": "يجري حفظ البيانات..."
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "هل أنت متأكد؟ ستفقد كل تقدم غير محفوظ في هذه اللعبة."
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "متاح"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "أكملت \"هيلمز ديب\" من قبل. أكمل \"جبل الهلاك\" لتعيد لعبها."
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "اختر المرحلة"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "مقفل"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "لم تكتمل بعد"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "خبرة المرحلة:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "تقييم المرحلة:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "تقييم \"مقبول\" هو الأسهل، لكنه يمنح أقل قدر من الخبرة."
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "تقييما \"جيد\" و\"ممتاز\" أعلى قيمة، لكنهما يتطلبان عدة ضربات متتالية دون أن تصاب."
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "اجمع نقاط الخبرة لرفع مستوى شخصيتك وإتقان مهارات وترقيات أقوى."
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "يحدد شريط المهارة تقييم كل عملية قتل. كلما زادت ضرباتك الناجحة المتتالية ارتفع التقييم."
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "املأ شريط المهارة حتى تقييم \"مثالي\" لتلحق ضررا أكبر وتكسب أكبر قدر من الخبرة."
+ },
+ {
+  "id": "secretCharacter",
+  "text": "شخصية سرية"
+ },
+ {
+  "id": "secretLevel",
+  "text": "مراحل ومواد سرية"
+ },
+ {
+  "id": "she01",
+  "text": "وكر شيلوب"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "أكمل \"الهروب من أوسغيلياث\""
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "أكمل \"الهروب من أوسغيلياث\""
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "أكمل \"الهروب من أوسغيلياث\""
+ },
+ {
+  "id": "skill",
+  "text": "المهارة"
+ },
+ {
+  "id": "specialFeature",
+  "text": "مواد إضافية"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "رسوم الفيلم التصورية"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "رسوم الفيلم التصورية: جيريمي بينيت وجون هاو وبول لاسين وآلان لي"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "الهوبيت والألعاب"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "الهوبيت يتحدثون عن لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialhelm3",
+  "text": "صناعة اللعبة"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "خلف الكواليس: كيف صنعت لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialise01",
+  "text": "مقابلة مع كريستوفر لي"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "كريستوفر لي يتحدث عن دور سارومان في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialmin00",
+  "text": "مقابلة مع إيان ماكيلين"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "إيان ماكيلين يتحدث عن دور غاندالف في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialmin02",
+  "text": "لقطات من تصوير الفيلم"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "لقطات من تصوير أفلام \"سيد الخواتم\""
+ },
+ {
+  "id": "specialosg01",
+  "text": "مقابلة مع شون أستين"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "شون أستين يتحدث عن دور سام في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialpat01",
+  "text": "رسوم اللعبة التصورية"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "الرسوم التصورية للعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialshe01",
+  "text": "مقابلة مع إيلايجا وود"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "إيلايجا وود يتحدث عن دور فرودو في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialtree1",
+  "text": "بالانتير سارومان"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "أكمل \"جبل الهلاك\""
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "أكمل \"جبل الهلاك\""
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "أكمل \"جبل الهلاك\""
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "أكمل \"جبل الهلاك\""
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "أكمل \"جبل الهلاك\""
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "أكمل \"جبل الهلاك\""
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "مراحل البالانتير السرية"
+ },
+ {
+  "id": "specialtree2",
+  "text": "مقابلة مع بيلي بويد"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "بيلي بويد يتحدث عن دور بيبين في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialtree3",
+  "text": "مقابلة مع دومينيك موناغان"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "دومينيك موناغان يتحدث عن دور ميري في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialtree4",
+  "text": "مقابلة مع آندي سيركيس"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "آندي سيركيس يتحدث عن دور غولوم في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialtree5",
+  "text": "مقابلة مع ديفيد وينهام"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "ديفيد وينهام يتحدث عن دور فارامير في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialtree6",
+  "text": "رموز سرية"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "رموز سرية تكشف الميزات المخفية في لعبة \"سيد الخواتم\""
+ },
+ {
+  "id": "specialtree7",
+  "text": "بالانتير سورون"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "أكمل \"جبل الهلاك\" وارفع ثلاث شخصيات إلى المستوى 10: غاندالف وسام، ثم أراغورن أو ليغولاس أو غيملي"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "مراحل البالانتير السرية"
+ },
+ {
+  "id": "test",
+  "text": "هذا اختبار."
+ },
+ {
+  "id": "total",
+  "text": "المجموع"
+ },
+ {
+  "id": "totalExperience",
+  "text": "مجموع الخبرة"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "مجموع الخبرة:"
+ },
+ {
+  "id": "up",
+  "text": "نقطة"
+ },
+ {
+  "id": "upgradeAll",
+  "text": "الكل"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "سيد السيف الغوندوري"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "تلحق القدرة الخاصة ضررا أكبر وتدخلك الوضع المثالي أسرع."
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "صانع الملوك"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "تلحق القدرة الخاصة ضررا أكبر وتدخلك الوضع المثالي أسرع من ذي قبل. (تتطلب \"سيد السيف الغوندوري\")"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "الإتقان الملكي للسيف"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "يزيد ضرر هجومك السريع."
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "هجوم مدمر"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "غضب الحارس الجوال"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "هجوم مدمر يضرب بالبرق."
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "هجوم مدمر يضرب بالبرق."
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "هجوم مدمر يضرب بالبرق."
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "حنق البراري"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "هجوم مدمر أقوى يشعل النار في الأعداء. (يتطلب \"غضب الحارس الجوال\")"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "سخط نومينور"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "أقوى هجوم مدمر، يطلق حلقة من كرات النار. (يتطلب \"حنق البراري\")"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "قوة الحجر"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "قوة الحجر"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "قوة الحجر"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "قوة الحجر"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "قوة الحجر"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "تزيد صحتك زيادة دائمة."
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "تزيد صحتك زيادة دائمة."
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "تزيد صحتك زيادة دائمة."
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "تزيد صحتك زيادة دائمة."
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "قوة الحديد"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "قوة الحديد"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "قوة الحديد"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "قوة الحديد"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "قوة الحديد"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحجر\")"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحجر\")"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحجر\")"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحجر\")"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحجر\")"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "قوة الرفقة"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "قوة الرفقة"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "قوة الرفقة"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "قوة الرفقة"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "قوة الرفقة"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحديد\")"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "قوة نجمة المساء"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الرفقة\")"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "سهام الدردار"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "سهام الدردار"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "سهام الدردار"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "سهام الدردار"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "سهام الدونيداين"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "سهام الجان المباركة هذه تلحق ضررا إضافيا."
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "سهام ريفنديل"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "تطلق هذه السهام برقا عند الإصابة. (تتطلب \"سهام الدونيداين\")"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "سهام الميثريل"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "سهام الميثريل"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "تشعل هذه السهام السحرية النار في الأعداء. (تتطلب \"سهام ريفنديل\")"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "الشخصية"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "قاطع الأورك"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "ضربة مركبة: فعالة في قتل الأعداء بلا دروع."
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "الحكم الأخير"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "ضربة مركبة: تجرح العدو القوي وتطرحه أرضا ثم تجهز عليه."
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "مناورة البالروغ"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "ضربة مركبة: تجرح العدو وتطرحه أرضا ثم تضربه."
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "الخلاص المظلم"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "ضربة مركبة: تقضي سريعا على الأعداء ذوي الدروع."
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "محطم الدروع"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "ضربة مركبة: تحطم درع العدو القوي وتطرحه أرضا ثم تضربه."
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "ضربة البرق"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "ضربة مركبة: سلسلة ضربات سريعة وقوية تقضي على عدو أو أكثر بلا دروع."
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "مطرقة هيلم"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "ضربة مركبة: سلسلة قاتلة تحطم دروع الأعداء وتتبعها بضربة أخرى."
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "العدالة السريعة"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "ضربة مركبة: سلسلة سريعة قاتلة للأعداء بلا دروع."
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "بأس الرفقة"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "يزيد ضرر هجوم معين لأحد أفراد الرفقة."
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "هل انتهيت من شراء الترقيات؟"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "المكتسب"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "يمكنك بنقاط الخبرة شراء ترقيات لهذه الشخصية أو للرفقة كلها."
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "لا تستخدم ترقيات الرفقة إلا الشخصيات التي بلغت المستوى المطلوب."
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "تهانينا! جمعت خبرة كافية لرفع مستوى شخصيتك."
+ },
+ {
+  "id": "upgradeFF",
+  "text": "ضربة مزدوجة"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "ضربة مركبة مدمرة تحطم دروع الأعداء."
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "الرفقة"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "بأس الساحر"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "يلحق الدرع السحري ضررا أكبر ويدوم أطول."
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "بأس البالانتير"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "يدفع الدرع السحري الأعداء أبعد ويدوم أطول. (يتطلب \"بأس الساحر\")"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "سحر الموانئ الرمادية"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "يطرح الدرع السحري الأعداء أرضا ويدوم أطول. (يتطلب \"بأس البالانتير\")"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "بأس الإيستاري"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "يزيد ضرر هجماتك البعيدة والمدمرة."
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "ضباب الحرب"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "يثير هذا الهجوم سحابة ضباب تطرح الأعداء أرضا."
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "سخط آنور"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "هجوم مدمر أقوى يصنع حلقة من البرق. (يتطلب \"ضباب الحرب\")"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "لهب أودون"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "أقوى هجوم مدمر، يصنع حلقة من اللهب ويشعل النار في الأعداء. (يتطلب \"سخط آنور\")"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحديد\")"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحديد\")"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحديد\")"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الحديد\")"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "نور الرحالة"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "يلحق هذا البرق ضررا أكبر."
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "نور المسابك"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "تشعل هذه القذيفة السحرية النار في الأعداء. (تتطلب \"نور الرحالة\")"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "نور الفالار"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "قذيفة من نور خالص تخترق عدة أعداء وتشعل النار فيهم. (تتطلب \"نور المسابك\")"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "حكمة الجبل الوحيد"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "تلحق القدرة الخاصة ضررا أكبر وتدخلك الوضع المثالي أسرع."
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "الإتقان الملكي للفأس"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "تلحق القدرة الخاصة ضررا أكبر وتدخلك الوضع المثالي أسرع من ذي قبل. (تتطلب \"حكمة الجبل الوحيد\")"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "إتقان الأقزام للفأس"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "يزيد ضرر هجومك العنيف."
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "غضب القزم"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "حنق الجبال"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "هجوم مدمر أقوى يشعل النار في الأعداء. (يتطلب \"غضب القزم\")"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "سخط موريا"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "أقوى هجوم مدمر، يطلق حلقة من كرات النار. (يتطلب \"حنق الجبال\")"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "تزيد صحتك زيادة دائمة."
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "قوة غلوين"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الرفقة\")"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الرفقة\")"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "قوة خازاد دوم"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة غلوين\")"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "فؤوس الرمي"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "فؤوس الرمي"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "فؤوس إيريبور"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "فؤوس الرمي المسحورة هذه تلحق ضررا إضافيا."
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "فؤوس موريا"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "تطلق هذه الفؤوس المسحورة برقا عند الإصابة. (تتطلب \"فؤوس إيريبور\")"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "عباءة هالدير"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "يبقى الهوبيت مخفيا مدة أطول تحت عباءة الجان."
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "عباءة كيليبورن"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "يبقى الهوبيت مخفيا مدة أطول تحت عباءة الجان. (تتطلب \"عباءة هالدير\")"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "عباءة غالادريل"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "يبقى الهوبيت مخفيا مدة أطول تحت عباءة الجان. (تتطلب \"عباءة كيليبورن\")"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "قوة العجوز غامجي"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "تزيد ضرر كل هجمات السيف حين تهاجم العدو من الخلف."
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "نصل مسموم"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "هجوم مدمر يلحق ضررا مستمرا."
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "سحابة الظل"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "تصنع سحابة سامة تلحق ضررا مستمرا. (تتطلب \"نصل مسموم\")"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "سحابة الغضب"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "أقوى سحابة سامة، تلحق ضررا مستمرا. (تتطلب \"سحابة الظل\")"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "قوة الهافلينغ"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "قوة آل باغنز"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "تزيد صحتك زيادة دائمة. (تتطلب \"قوة الهافلينغ\")"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "سكاكين الرمي"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "سكاكين الرمي"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "حاسة الهوبيت"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "تزيد المسافة التي يصوب منها الهوبيت نحو الأعداء."
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "خناجر مسمومة"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "كل خنجر يصيب عدوا يلحق به ضررا مستمرا."
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "خناجر مورغول"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "أقوى هجوم بعيد للهوبيت. (يتطلب \"خناجر مسمومة\")"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "ضربة قاتلة"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "ضربة قاتلة"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "الترقيات"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "نور لوثلورين"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "تلحق القدرة الخاصة ضررا أكبر وتدخلك الوضع المثالي أسرع."
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "هدية غالادريل"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "تلحق القدرة الخاصة ضررا أكبر وتدخلك الوضع المثالي أسرع من ذي قبل. (تتطلب \"نور لوثلورين\")"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "إتقان الجان للقوس"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "يطلق سهمين على هدفين في رمية واحدة."
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "غضب الجان"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "حنق إلروند"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "هجوم مدمر أقوى يشعل النار في الأعداء. (يتطلب \"غضب الجان\")"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "سهام ميركوود"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "سهام الجان المباركة هذه تلحق ضررا إضافيا."
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "سهام لوثلورين"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "تطلق هذه السهام برقا عند الإصابة. (تتطلب \"سهام ميركوود\")"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "سهام الفالار"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "تشعل هذه السهام السحرية النار في الأعداء. (تتطلب \"سهام لوثلورين\")"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "تخترق هذه السهام كل الأعداء في طريقها وتشعل النار فيهم. (تتطلب \"سهام الفالار\")"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "هلاك الأورك"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "سلسلة: صد الضربة ثم اقتل فورا الأورك المهاجم."
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "هلاك المحاربين"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "سلسلة: صد الضربة ثم اقتل فورا عدوا بحجم البشر."
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "هلاك سورون"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "سلسلة: صد الضربة ثم اقتل فورا الأوروك المهاجم."
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "لم يفتح بعد."
+ },
+ {
+  "id": "upgradeNA",
+  "text": "غير متاح"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "نقاط خبرتك لا تكفي لشراء هذه الترقية."
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "منطقة الموت"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "تطيل مدة الوضع المثالي أثناء القتال."
+ },
+ {
+  "id": "upgradePoints",
+  "text": "نقاط الخبرة"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "نقاط الخبرة:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "انتقام الناهض"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "هاجم وأنت تنهض لتباغت الأعداء."
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "ضربة ثلاثية"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "ضربة مركبة سريعة ضد الأعداء الصغار بلا دروع."
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "شراء هذه الترقية؟"
+ },
+ {
+  "id": "useAbilities",
+  "text": "استخدم ترقيات الرفقة"
+ },
+ {
+  "id": "wantToSave",
+  "text": "حفظ اللعبة؟"
+ },
+ {
+  "id": "wizardPath",
+  "text": "طريق الساحر"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]

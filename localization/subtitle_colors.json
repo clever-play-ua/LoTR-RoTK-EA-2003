@@ -1,0 +1,13 @@
+[
+  {"number": 1, "name": "Белый", "color": "#FFFFFF"},
+  {"number": 2, "name": "Тёплый белый", "color": "#F2EBDC"},
+  {"number": 3, "name": "Кремовый", "color": "#FFF0C0"},
+  {"number": 4, "name": "Светлое золото", "color": "#F0DC9C", "chosen": true},
+  {"number": 5, "name": "Золото логотипа", "color": "#E3C273"},
+  {"number": 6, "name": "Старое золото", "color": "#CFA250"},
+  {"number": 7, "name": "Мифриловый (серебро)", "color": "#C4D2E0"},
+  {"number": 8, "name": "Эльфийский (бледно-зелёный)", "color": "#CFE3BC"},
+  {"number": 9, "name": "Медный", "color": "#E8B98A"},
+  {"number": 10, "name": "Светло-серый", "color": "#B8B8B8"},
+  {"number": 0, "name": "Как в оригинале (жёлтый)", "color": "#FFFF00"}
+]

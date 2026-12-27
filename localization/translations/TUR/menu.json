@@ -1,0 +1,3074 @@
+[
+ {
+  "id": "DEU",
+  "text": "Almanca"
+ },
+ {
+  "id": "ENG",
+  "text": "Türkçe"
+ },
+ {
+  "id": "FRA",
+  "text": "Fransızca"
+ },
+ {
+  "id": "ITA",
+  "text": "İtalyanca"
+ },
+ {
+  "id": "NLD",
+  "text": "Felemenkçe"
+ },
+ {
+  "id": "POL",
+  "text": "Lehçe"
+ },
+ {
+  "id": "POR",
+  "text": "Portekizce"
+ },
+ {
+  "id": "SPA",
+  "text": "İspanyolca"
+ },
+ {
+  "id": "SWE",
+  "text": "İsveççe"
+ },
+ {
+  "id": "abilitiesUnlocked",
+  "text": "Yeni yetenekler açıldı"
+ },
+ {
+  "id": "aragorn",
+  "text": "Aragorn"
+ },
+ {
+  "id": "areyousure",
+  "text": "Emin misiniz?"
+ },
+ {
+  "id": "back",
+  "text": "Geri"
+ },
+ {
+  "id": "helpGoBack",
+  "text": "Geri"
+ },
+ {
+  "id": "kWinFE_InptCfg_Backward",
+  "text": "Geri"
+ },
+ {
+  "id": "badgames",
+  "text": "Kayıt dosyası bozuk."
+ },
+ {
+  "id": "badmedia",
+  "text": "Dosyaya erişilemiyor"
+ },
+ {
+  "id": "bla01",
+  "text": "Kara Kapı"
+ },
+ {
+  "id": "bla01LockDescCoop",
+  "text": "Pelennor Çayırları ve Minas Tirith – Avlu bölümlerini tamamlayın"
+ },
+ {
+  "id": "bla01LockDescSingle",
+  "text": "Pelennor Çayırları ve Minas Tirith – Avlu bölümlerini tamamlayın"
+ },
+ {
+  "id": "cancel",
+  "text": "İptal"
+ },
+ {
+  "id": "charSelPlayer1Sel",
+  "text": "1. Oyuncu, karakterinizi seçin"
+ },
+ {
+  "id": "charSelPlayer2Sel",
+  "text": "2. Oyuncu, karakterinizi seçin"
+ },
+ {
+  "id": "charselCompleted",
+  "text": "Tamamlandı"
+ },
+ {
+  "id": "charselCompletedHelp",
+  "text": "Bu karakter bu bölümü zaten tamamladı. Yeniden oynamak için Hüküm Dağı bölümünü tamamlayın."
+ },
+ {
+  "id": "charselHiddenHelp",
+  "text": "Bu gizli karakteri açmak için Hüküm Dağı bölümünü tamamlayın."
+ },
+ {
+  "id": "charselLocked",
+  "text": "Kilitli"
+ },
+ {
+  "id": "charselLockedHelp",
+  "text": "Bu karakter şu anda kullanılamıyor."
+ },
+ {
+  "id": "charselLockedHobbitHelp",
+  "text": "Bu karakter Hobbitlerin Yolu'nda ilerliyor. Onu bu bölümde açmak için Büyücünün Yolu, Kralın Yolu ve Hobbitlerin Yolu'nu tamamlayın."
+ },
+ {
+  "id": "charselLockedKingHelp",
+  "text": "Bu karakter Kralın Yolu'nda ilerliyor. Onu bu bölümde açmak için Büyücünün Yolu, Kralın Yolu ve Hobbitlerin Yolu'nu tamamlayın."
+ },
+ {
+  "id": "charselLockedMerryHelp",
+  "text": "Bu karakteri Hobbitlerin Yolu'nda açmak için Kara Kapı bölümünü tamamlayın."
+ },
+ {
+  "id": "charselLockedWizardHelp",
+  "text": "Bu karakter Büyücünün Yolu'nda ilerliyor. Onu bu bölümde açmak için Büyücünün Yolu, Kralın Yolu ve Hobbitlerin Yolu'nu tamamlayın."
+ },
+ {
+  "id": "charselSpecialHelp",
+  "text": "Bu özel karakteri açmak için Hüküm Dağı bölümünü tamamlayın."
+ },
+ {
+  "id": "charselTakenHelp",
+  "text": "Bu karakter zaten seçildi."
+ },
+ {
+  "id": "charselUnplayableHelp",
+  "text": "Bu bölüm bu karakterle oynanamaz."
+ },
+ {
+  "id": "checkingmedia",
+  "text": "Kayıtlı oyunlar aranıyor…"
+ },
+ {
+  "id": "checkpoint",
+  "text": "Kontrol Noktası"
+ },
+ {
+  "id": "chooseLang",
+  "text": "Bir dil seçin."
+ },
+ {
+  "id": "cir00",
+  "text": "Cirith Ungol"
+ },
+ {
+  "id": "cir00LockDescCoop",
+  "text": "Shelob'un İni bölümünü tamamlayın"
+ },
+ {
+  "id": "cir00LockDescSingle",
+  "text": "Shelob'un İni bölümünü tamamlayın"
+ },
+ {
+  "id": "specialshe01LockDesc",
+  "text": "Shelob'un İni bölümünü tamamlayın"
+ },
+ {
+  "id": "climb",
+  "text": "Tırman"
+ },
+ {
+  "id": "code1",
+  "text": "Sağlığı Yenile"
+ },
+ {
+  "id": "code2",
+  "text": "Kusursuz Mod"
+ },
+ {
+  "id": "code3",
+  "text": "Daima Yıkıcı Saldırı"
+ },
+ {
+  "id": "code4",
+  "text": "Tüm Geliştirmeler"
+ },
+ {
+  "id": "code5",
+  "text": "Sınırsız Cephane"
+ },
+ {
+  "id": "code6",
+  "text": "Kinetik Cephane"
+ },
+ {
+  "id": "code7",
+  "text": "Ölümsüzlük"
+ },
+ {
+  "id": "code8",
+  "text": "Hedef Göstergesi"
+ },
+ {
+  "id": "codeInstr1",
+  "text": "1) Bir bölüm başlatın"
+ },
+ {
+  "id": "codeInstr2",
+  "text": "2) Oyunu duraklatmak için ESC tuşuna basın"
+ },
+ {
+  "id": "codeInstr3",
+  "text": "3) LCtrl, LShift ve LAlt tuşlarını basılı tutun"
+ },
+ {
+  "id": "codeInstr4",
+  "text": "4) Kodu sayısal tuş takımından girin"
+ },
+ {
+  "id": "codeTitle",
+  "text": "Gizli Kodlar"
+ },
+ {
+  "id": "colon",
+  "text": ":"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COLON",
+  "text": ":"
+ },
+ {
+  "id": "completed",
+  "text": "Tamamlandı"
+ },
+ {
+  "id": "continue",
+  "text": "Devam Et"
+ },
+ {
+  "id": "inGameReturn",
+  "text": "Devam Et"
+ },
+ {
+  "id": "continueAny",
+  "text": "Devam etmek için bir tuşa basın"
+ },
+ {
+  "id": "continuenosave",
+  "text": "Kaydetmeden Devam Et"
+ },
+ {
+  "id": "controllerConfiguration",
+  "text": "Kumanda Ayarları"
+ },
+ {
+  "id": "controllerRequired",
+  "text": "Lütfen kumandayı bağlayın"
+ },
+ {
+  "id": "coopMissionExp",
+  "text": "Bölüm Deneyimi"
+ },
+ {
+  "id": "coopMissionRating",
+  "text": "Bölüm Derecesi"
+ },
+ {
+  "id": "coopNewGameWarning",
+  "text": "Eşli oyunda, herhangi bir kayıtlı oyundaki karakterinizi kullanabilirsiniz. Baştan başlamak istiyorsanız “Evet”i seçin."
+ },
+ {
+  "id": "coopStatsLabel",
+  "text": "Eşli Oyun İstatistikleri"
+ },
+ {
+  "id": "cra01",
+  "text": "Hüküm Dağı"
+ },
+ {
+  "id": "cra01LockDescCoop",
+  "text": "Kara Kapı ve Cirith Ungol bölümlerini tamamlayın"
+ },
+ {
+  "id": "cra01LockDescSingle",
+  "text": "Kara Kapı ve Cirith Ungol bölümlerini tamamlayın"
+ },
+ {
+  "id": "creditsLabel",
+  "text": "Yapımcılar"
+ },
+ {
+  "id": "mainMenuCredits",
+  "text": "Yapımcılar"
+ },
+ {
+  "id": "deletegames",
+  "text": "Bozuk kayıtlar silinsin mi?"
+ },
+ {
+  "id": "deletinggames",
+  "text": "Bozuk kayıtlar siliniyor."
+ },
+ {
+  "id": "dunno",
+  "text": "Eylem"
+ },
+ {
+  "id": "kWinFE_InptCfg_action",
+  "text": "Eylem"
+ },
+ {
+  "id": "loadingat",
+  "text": "Eylem"
+ },
+ {
+  "id": "emptygame",
+  "text": "Boş"
+ },
+ {
+  "id": "enterCode",
+  "text": "Kod girmek için:"
+ },
+ {
+  "id": "exitToMenu",
+  "text": "Menüye Dön"
+ },
+ {
+  "id": "faramir",
+  "text": "Faramir"
+ },
+ {
+  "id": "fierce",
+  "text": "Güçlü Saldırı"
+ },
+ {
+  "id": "fireRanged",
+  "text": "Ateş Et"
+ },
+ {
+  "id": "frodo",
+  "text": "Frodo"
+ },
+ {
+  "id": "gameSetup",
+  "text": "Oyun Ayarları"
+ },
+ {
+  "id": "gandalf",
+  "text": "Gandalf"
+ },
+ {
+  "id": "gimli",
+  "text": "Gimli"
+ },
+ {
+  "id": "gradeExcellent",
+  "text": "Mükemmel"
+ },
+ {
+  "id": "gradeFair",
+  "text": "Orta"
+ },
+ {
+  "id": "gradeGood",
+  "text": "İyi"
+ },
+ {
+  "id": "gradePerfect",
+  "text": "Kusursuz"
+ },
+ {
+  "id": "hel01",
+  "text": "Miğfer Dibi"
+ },
+ {
+  "id": "hel01LockDescCoop",
+  "text": "Eşli oyunda oynanamaz"
+ },
+ {
+  "id": "hel01LockDescSingle",
+  "text": "Hiçbir zaman çağrılmaz"
+ },
+ {
+  "id": "help",
+  "text": "Yardım"
+ },
+ {
+  "id": "kWinFE_InptCfg_HelpPrompt",
+  "text": "Yardım"
+ },
+ {
+  "id": "helpChangeModSel",
+  "text": "Seçimi veya değeri değiştir"
+ },
+ {
+  "id": "helpChangeSel",
+  "text": "Seçimi değiştir"
+ },
+ {
+  "id": "helpLabel",
+  "text": "İpucu"
+ },
+ {
+  "id": "helpLevelInfo",
+  "text": "Bölüm bilgisi"
+ },
+ {
+  "id": "helpMakeSel",
+  "text": "Seç"
+ },
+ {
+  "id": "helpOptions",
+  "text": "Ayarlar"
+ },
+ {
+  "id": "inGameOptions",
+  "text": "Ayarlar"
+ },
+ {
+  "id": "mainMenuOptions",
+  "text": "Ayarlar"
+ },
+ {
+  "id": "helpScreen_WIN",
+  "text": "Yardım"
+ },
+ {
+  "id": "hobbitPath",
+  "text": "Hobbitlerin Yolu"
+ },
+ {
+  "id": "inGameBadConn",
+  "text": "Bağlantı sorunu"
+ },
+ {
+  "id": "inGameExit",
+  "text": "Menüye Dön"
+ },
+ {
+  "id": "inGameNo",
+  "text": "Hayır"
+ },
+ {
+  "id": "inGameObjective",
+  "text": "İpuçları"
+ },
+ {
+  "id": "inGameOptionsPage",
+  "text": "Ayarlar"
+ },
+ {
+  "id": "inGamePressStart",
+  "text": "Start düğmesine basın"
+ },
+ {
+  "id": "inGameRestart",
+  "text": "Yeniden Dene"
+ },
+ {
+  "id": "retry",
+  "text": "Yeniden Dene"
+ },
+ {
+  "id": "inGameSOD",
+  "text": "Yenildiniz"
+ },
+ {
+  "id": "inGameSelect",
+  "text": "Seç"
+ },
+ {
+  "id": "inGameSure",
+  "text": "Emin misiniz?"
+ },
+ {
+  "id": "kWinFE_InptCfg_AreYouSure",
+  "text": "Emin misiniz?"
+ },
+ {
+  "id": "inGameUpgrades",
+  "text": "Kombolar"
+ },
+ {
+  "id": "inGameWin",
+  "text": "Debug Win"
+ },
+ {
+  "id": "inGameYes",
+  "text": "Evet"
+ },
+ {
+  "id": "ise01",
+  "text": "Isengard Yolu"
+ },
+ {
+  "id": "ise01LockDescCoop",
+  "text": "Pelennor Çayırları bölümünü tamamlayın"
+ },
+ {
+  "id": "ise01LockDescSingle",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "osg01LockDescSingle",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "pat01LockDescCoop",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "pat01LockDescSingle",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "specialhelm1LockDesc",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "specialhelm2LockDesc",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "specialhelm3LockDesc",
+  "text": "Miğfer Dibi bölümünü tamamlayın"
+ },
+ {
+  "id": "kWinFE_InptCfg_32bitColor",
+  "text": "32 Bit Renk"
+ },
+ {
+  "id": "kWinFE_InptCfg_Action",
+  "text": "Eylem"
+ },
+ {
+  "id": "kWinFE_InptCfg_AnalogStick",
+  "text": "Analog Çubuk"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl0",
+  "text": "Stereo"
+ },
+ {
+  "id": "optionsStereo",
+  "text": "Stereo"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl1",
+  "text": "3D"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioLvl2",
+  "text": "3D+EAX"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioPg",
+  "text": "Ses"
+ },
+ {
+  "id": "kWinFE_InptCfg_AudioQuality",
+  "text": "Kalite"
+ },
+ {
+  "id": "kWinFE_InptCfg_Back",
+  "text": "Geri"
+ },
+ {
+  "id": "kWinFE_InptCfg_ControlsPg",
+  "text": "Kontroller"
+ },
+ {
+  "id": "kWinFE_InptCfg_CtrlrType",
+  "text": "Kumanda türü:"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffEasy",
+  "text": "Kolay"
+ },
+ {
+  "id": "optionsEasy",
+  "text": "Kolay"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffExpert",
+  "text": "Zor"
+ },
+ {
+  "id": "optionsHard",
+  "text": "Zor"
+ },
+ {
+  "id": "kWinFE_InptCfg_DiffNormal",
+  "text": "Normal"
+ },
+ {
+  "id": "optionsNormal",
+  "text": "Normal"
+ },
+ {
+  "id": "kWinFE_InptCfg_Excellent",
+  "text": "Mükemmel"
+ },
+ {
+  "id": "kWinFE_InptCfg_Fair",
+  "text": "Orta"
+ },
+ {
+  "id": "kWinFE_InptCfg_Forward",
+  "text": "İleri"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol0",
+  "text": "Müzik"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol1",
+  "text": "Konuşma"
+ },
+ {
+  "id": "kWinFE_InptCfg_GameVol2",
+  "text": "Oyun"
+ },
+ {
+  "id": "kWinFE_InptCfg_Good",
+  "text": "İyi"
+ },
+ {
+  "id": "kWinFE_InptCfg_High",
+  "text": "Yüksek"
+ },
+ {
+  "id": "kWinFE_InptCfg_Joystick",
+  "text": "Kumanda"
+ },
+ {
+  "id": "kWinFE_InptCfg_KbdMouse",
+  "text": "Klavye/Fare"
+ },
+ {
+  "id": "kWinFE_InptCfg_LeftRightNavKeys",
+  "text": "Sol/Sağ"
+ },
+ {
+  "id": "kWinFE_InptCfg_Low",
+  "text": "Düşük"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt1",
+  "text": "Atamak için bir tuşa basın"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt2",
+  "text": "veya"
+ },
+ {
+  "id": "kWinFE_InptCfg_MapKyPopTxt3",
+  "text": "Esc ile iptal edin"
+ },
+ {
+  "id": "kWinFE_InptCfg_Medium",
+  "text": "Orta"
+ },
+ {
+  "id": "kWinFE_InptCfg_MnRating",
+  "text": "Bölüm derecesi:"
+ },
+ {
+  "id": "kWinFE_InptCfg_MouseSens",
+  "text": "Fare Hassasiyeti"
+ },
+ {
+  "id": "kWinFE_InptCfg_No",
+  "text": "Hayır"
+ },
+ {
+  "id": "no",
+  "text": "Hayır"
+ },
+ {
+  "id": "kWinFE_InptCfg_Off",
+  "text": "Kapalı"
+ },
+ {
+  "id": "optionsOff",
+  "text": "Kapalı"
+ },
+ {
+  "id": "kWinFE_InptCfg_On",
+  "text": "Açık"
+ },
+ {
+  "id": "optionsOn",
+  "text": "Açık"
+ },
+ {
+  "id": "kWinFE_InptCfg_Options",
+  "text": "Ayarlar"
+ },
+ {
+  "id": "kWinFE_InptCfg_Perfect",
+  "text": "Kusursuz"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player1",
+  "text": "1. Oyuncu"
+ },
+ {
+  "id": "kWinFE_InptCfg_Player2",
+  "text": "2. Oyuncu"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrActionHeading",
+  "text": "Karakter Eylemleri"
+ },
+ {
+  "id": "kWinFE_InptCfg_PlyrCtrlHeading",
+  "text": "Karakter Hareketi"
+ },
+ {
+  "id": "kWinFE_InptCfg_Reset",
+  "text": "Sıfırla"
+ },
+ {
+  "id": "kWinFE_InptCfg_SpecAbGPadDscFmt",
+  "text": "Düğme %d + %d"
+ },
+ {
+  "id": "kWinFE_InptCfg_Subtitles",
+  "text": "Altyazılar"
+ },
+ {
+  "id": "optionsSubtitles",
+  "text": "Altyazılar"
+ },
+ {
+  "id": "kWinFE_InptCfg_TextureLevel",
+  "text": "Karakter Detayı"
+ },
+ {
+  "id": "kWinFE_InptCfg_UpDownNavKeys",
+  "text": "Yukarı/Aşağı"
+ },
+ {
+  "id": "kWinFE_InptCfg_VideoPg",
+  "text": "Görüntü"
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnHwSupp",
+  "text": "Bilgisayarınız bu özelliği desteklemiyor."
+ },
+ {
+  "id": "kWinFE_InptCfg_WarnNoChg",
+  "text": "Bu ayar yalnızca ana menüden değiştirilebilir."
+ },
+ {
+  "id": "kWinFE_InptCfg_Yes",
+  "text": "Evet"
+ },
+ {
+  "id": "yes",
+  "text": "Evet"
+ },
+ {
+  "id": "kWinFE_InptCfg_altCameras",
+  "text": "Kamera Değiştir"
+ },
+ {
+  "id": "kWinFE_InptCfg_difficulty",
+  "text": "Zorluk"
+ },
+ {
+  "id": "optionsDifficulty",
+  "text": "Zorluk"
+ },
+ {
+  "id": "kWinFE_InptCfg_equipRanged",
+  "text": "Menzilli Saldırı"
+ },
+ {
+  "id": "ranged",
+  "text": "Menzilli Saldırı"
+ },
+ {
+  "id": "upgradeGanRange1",
+  "text": "Menzilli Saldırı"
+ },
+ {
+  "id": "upgradeGanRange1Desc",
+  "text": "Menzilli Saldırı"
+ },
+ {
+  "id": "kWinFE_InptCfg_fierceAttack",
+  "text": "Güçlü Saldırı"
+ },
+ {
+  "id": "kWinFE_InptCfg_gamma",
+  "text": "Gama"
+ },
+ {
+  "id": "kWinFE_InptCfg_jump_back",
+  "text": "Geri Sıçrama"
+ },
+ {
+  "id": "kWinFE_InptCfg_killing_move",
+  "text": "Bitirici Vuruş"
+ },
+ {
+  "id": "killingmove",
+  "text": "Bitirici Vuruş"
+ },
+ {
+  "id": "loadingkm",
+  "text": "Bitirici Vuruş"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveChar",
+  "text": "Karakter Hareketi"
+ },
+ {
+  "id": "kWinFE_InptCfg_moveCharFlip",
+  "text": "Karakter Hareketi (180° dönüş)"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_back",
+  "text": "Geri Git"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_forward",
+  "text": "İleri Git"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_left",
+  "text": "Sola Git"
+ },
+ {
+  "id": "kWinFE_InptCfg_move_right",
+  "text": "Sağa Git"
+ },
+ {
+  "id": "kWinFE_InptCfg_parry",
+  "text": "Savuşturma"
+ },
+ {
+  "id": "parry",
+  "text": "Savuşturma"
+ },
+ {
+  "id": "kWinFE_InptCfg_pause",
+  "text": "Duraklat"
+ },
+ {
+  "id": "kWinFE_UI_XML_Pause",
+  "text": "Duraklat"
+ },
+ {
+  "id": "kWinFE_InptCfg_physical",
+  "text": "Fiziksel Saldırı"
+ },
+ {
+  "id": "kWinFE_InptCfg_screenRes",
+  "text": "Çözünürlük"
+ },
+ {
+  "id": "kWinFE_InptCfg_sfx",
+  "text": "Efekt Kalitesi"
+ },
+ {
+  "id": "kWinFE_InptCfg_shadow",
+  "text": "Gölge Kalitesi"
+ },
+ {
+  "id": "kWinFE_InptCfg_specAbility",
+  "text": "Özel Yetenek"
+ },
+ {
+  "id": "kWinFE_InptCfg_speed_attack",
+  "text": "Hızlı Saldırı"
+ },
+ {
+  "id": "speed",
+  "text": "Hızlı Saldırı"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Button",
+  "text": "Düğme"
+ },
+ {
+  "id": "kWinFE_LLInputWin_ButtonPlural",
+  "text": "Düğmeler"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Joystick",
+  "text": "Joystick"
+ },
+ {
+  "id": "kWinFE_LLInputWin_LtMouse",
+  "text": "Sol Tık"
+ },
+ {
+  "id": "kWinFE_LLInputWin_MidMouse",
+  "text": "Orta Tık"
+ },
+ {
+  "id": "kWinFE_LLInputWin_Mouse",
+  "text": "Fare"
+ },
+ {
+  "id": "kWinFE_LLInputWin_RtMouse",
+  "text": "Sağ Tık"
+ },
+ {
+  "id": "kWinFE_UI_XML_Exit",
+  "text": "Çıkış"
+ },
+ {
+  "id": "kWinFE_UI_XML_Loading",
+  "text": "Yükleniyor…"
+ },
+ {
+  "id": "kWinFE_UI_XML_PressAnyKey",
+  "text": "BİR TUŞA BASIN"
+ },
+ {
+  "id": "kWinFE_UI_XML_Resume",
+  "text": "Devam Et"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL1",
+  "text": "Yeniden"
+ },
+ {
+  "id": "kWinFE_UI_XML_TryAgainL2",
+  "text": "denemek ister misiniz?"
+ },
+ {
+  "id": "kWinFE_WinInptDX_0",
+  "text": "0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_1",
+  "text": "1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_2",
+  "text": "2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_3",
+  "text": "3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_4",
+  "text": "4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_5",
+  "text": "5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_6",
+  "text": "6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_7",
+  "text": "7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_8",
+  "text": "8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_9",
+  "text": "9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_A",
+  "text": "A"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C1",
+  "text": "abntc-1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ABNT_C2",
+  "text": "abntc-2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_ADD",
+  "text": "Numpad +"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APOSTROPHE",
+  "text": "'"
+ },
+ {
+  "id": "kWinFE_WinInptDX_APPS",
+  "text": "apps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AT",
+  "text": "at"
+ },
+ {
+  "id": "kWinFE_WinInptDX_AX",
+  "text": "ax"
+ },
+ {
+  "id": "kWinFE_WinInptDX_B",
+  "text": "B"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACK",
+  "text": "Backspace"
+ },
+ {
+  "id": "kWinFE_WinInptDX_BACKSLASH",
+  "text": "\\"
+ },
+ {
+  "id": "kWinFE_WinInptDX_C",
+  "text": "C"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CALCULATOR",
+  "text": "calculator"
+ },
+ {
+  "id": "kWinFE_WinInptDX_CAPITAL",
+  "text": "Caps"
+ },
+ {
+  "id": "kWinFE_WinInptDX_COMMA",
+  "text": ","
+ },
+ {
+  "id": "kWinFE_WinInptDX_CONVERT",
+  "text": "convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_D",
+  "text": "D"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DECIMAL",
+  "text": "Numpad ."
+ },
+ {
+  "id": "kWinFE_WinInptDX_DELETE",
+  "text": "Del"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DIVIDE",
+  "text": "Numpad /"
+ },
+ {
+  "id": "kWinFE_WinInptDX_DOWN",
+  "text": "Aşağı Ok"
+ },
+ {
+  "id": "kWinFE_WinInptDX_E",
+  "text": "E"
+ },
+ {
+  "id": "kWinFE_WinInptDX_END",
+  "text": "End"
+ },
+ {
+  "id": "kWinFE_WinInptDX_EQUALS",
+  "text": "="
+ },
+ {
+  "id": "kWinFE_WinInptDX_ESCAPE",
+  "text": "Esc"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F",
+  "text": "F"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F1",
+  "text": "F1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F10",
+  "text": "F10"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F11",
+  "text": "F11"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F12",
+  "text": "F12"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F13",
+  "text": "F13"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F14",
+  "text": "F14"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F15",
+  "text": "F15"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F2",
+  "text": "F2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F3",
+  "text": "F3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F4",
+  "text": "F4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F5",
+  "text": "F5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F6",
+  "text": "F6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F7",
+  "text": "F7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F8",
+  "text": "F8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_F9",
+  "text": "F9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_G",
+  "text": "G"
+ },
+ {
+  "id": "kWinFE_WinInptDX_GRAVE",
+  "text": "~"
+ },
+ {
+  "id": "kWinFE_WinInptDX_H",
+  "text": "H"
+ },
+ {
+  "id": "kWinFE_WinInptDX_HOME",
+  "text": "Home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_I",
+  "text": "I"
+ },
+ {
+  "id": "kWinFE_WinInptDX_INSERT",
+  "text": "Ins"
+ },
+ {
+  "id": "kWinFE_WinInptDX_J",
+  "text": "J"
+ },
+ {
+  "id": "kWinFE_WinInptDX_K",
+  "text": "K"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANA",
+  "text": "Kana"
+ },
+ {
+  "id": "kWinFE_WinInptDX_KANJI",
+  "text": "kanji"
+ },
+ {
+  "id": "kWinFE_WinInptDX_L",
+  "text": "L"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LBRACKET",
+  "text": "["
+ },
+ {
+  "id": "kWinFE_WinInptDX_LCONTROL",
+  "text": "L-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LEFT",
+  "text": "Sol Ok"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LMENU",
+  "text": "L-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LSHIFT",
+  "text": "L-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_LWIN",
+  "text": "Sol WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_M",
+  "text": "M"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MAIL",
+  "text": "mail"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASLCT",
+  "text": "media select"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MEDIASTOP",
+  "text": "media stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MINUS",
+  "text": "-"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MULTIPLY",
+  "text": "Numpad *"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MUTE",
+  "text": "mute"
+ },
+ {
+  "id": "kWinFE_WinInptDX_MYCOMPUTER",
+  "text": "my computer"
+ },
+ {
+  "id": "kWinFE_WinInptDX_N",
+  "text": "N"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXT",
+  "text": "Page Down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NEXTTRACK",
+  "text": "next track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NOCONVERT",
+  "text": "no-convert"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMLOCK",
+  "text": "Numlock"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD0",
+  "text": "Numpad 0"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD1",
+  "text": "Numpad 1"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD2",
+  "text": "Numpad 2"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD3",
+  "text": "Numpad 3"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD4",
+  "text": "Numpad 4"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD5",
+  "text": "Numpad 5"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD6",
+  "text": "Numpad 6"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD7",
+  "text": "Numpad 7"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD8",
+  "text": "Numpad 8"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPAD9",
+  "text": "Numpad 9"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADCMA",
+  "text": "Numpad ,"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADENT",
+  "text": "Numpad Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_NUMPADEQ",
+  "text": "Numpad ="
+ },
+ {
+  "id": "kWinFE_WinInptDX_O",
+  "text": "O"
+ },
+ {
+  "id": "kWinFE_WinInptDX_OEM_102",
+  "text": "OEM 102"
+ },
+ {
+  "id": "kWinFE_WinInptDX_P",
+  "text": "P"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PAUSE",
+  "text": "Pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PERIOD",
+  "text": "."
+ },
+ {
+  "id": "kWinFE_WinInptDX_PLAYPAUSE",
+  "text": "play pause"
+ },
+ {
+  "id": "kWinFE_WinInptDX_POWER",
+  "text": "power"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PREVTRACK",
+  "text": "prev track"
+ },
+ {
+  "id": "kWinFE_WinInptDX_PRIOR",
+  "text": "Page Up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Q",
+  "text": "Q"
+ },
+ {
+  "id": "kWinFE_WinInptDX_R",
+  "text": "R"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RBRACKET",
+  "text": "]"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RCONTROL",
+  "text": "R-Ctrl"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RETURN",
+  "text": "Enter"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RIGHT",
+  "text": "Sağ Ok"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RMENU",
+  "text": "R-Alt"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RSHIFT",
+  "text": "R-Shift"
+ },
+ {
+  "id": "kWinFE_WinInptDX_RWIN",
+  "text": "Sağ WIN"
+ },
+ {
+  "id": "kWinFE_WinInptDX_S",
+  "text": "S"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SCROLL",
+  "text": "Scroll"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SEMICOLON",
+  "text": ";"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLASH",
+  "text": "/"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SLEEP",
+  "text": "sleep"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SPCBAR",
+  "text": "Boşluk"
+ },
+ {
+  "id": "kWinFE_WinInptDX_STOP",
+  "text": "stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SUBTRACT",
+  "text": "Numpad -"
+ },
+ {
+  "id": "kWinFE_WinInptDX_SYSRQ",
+  "text": "sysreq"
+ },
+ {
+  "id": "kWinFE_WinInptDX_T",
+  "text": "T"
+ },
+ {
+  "id": "kWinFE_WinInptDX_TAB",
+  "text": "Tab"
+ },
+ {
+  "id": "kWinFE_WinInptDX_U",
+  "text": "U"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNDERLINE",
+  "text": "_"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UNLABELED",
+  "text": "unlabeled"
+ },
+ {
+  "id": "kWinFE_WinInptDX_UP",
+  "text": "Yukarı Ok"
+ },
+ {
+  "id": "kWinFE_WinInptDX_V",
+  "text": "V"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEDOWN",
+  "text": "volume down"
+ },
+ {
+  "id": "kWinFE_WinInptDX_VOLUMEUP",
+  "text": "volume up"
+ },
+ {
+  "id": "kWinFE_WinInptDX_W",
+  "text": "W"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WAKE",
+  "text": "wake"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBBACK",
+  "text": "web back"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFAVES",
+  "text": "web faves"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBFORWARD",
+  "text": "web fwd"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBHOME",
+  "text": "web home"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBREFRESH",
+  "text": "web refresh"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSEARCH",
+  "text": "web search"
+ },
+ {
+  "id": "kWinFE_WinInptDX_WEBSTOP",
+  "text": "web stop"
+ },
+ {
+  "id": "kWinFE_WinInptDX_X",
+  "text": "X"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Y",
+  "text": "Y"
+ },
+ {
+  "id": "kWinFE_WinInptDX_YEN",
+  "text": "yen"
+ },
+ {
+  "id": "kWinFE_WinInptDX_Z",
+  "text": "Z"
+ },
+ {
+  "id": "kick",
+  "text": "Tekme"
+ },
+ {
+  "id": "kills",
+  "text": "Öldürülen"
+ },
+ {
+  "id": "kingPath",
+  "text": "Kralın Yolu"
+ },
+ {
+  "id": "legal",
+  "text": "© MMIII New Line Productions, Inc. Tüm hakları saklıdır. The Lord of the Rings™, The Return of the King™ ile bunlarda geçen karakter, nesne, olay ve yer adları, The Saul Zaentz Company d/b/a Tolkien Enterprises şirketinin ticari markalarıdır ve New Line Productions, Inc. lisansıyla kullanılmaktadır. Oyun kodu ve bazı görsel-işitsel öğeler © 2003 Electronic Arts Inc. Tüm hakları saklıdır."
+ },
+ {
+  "id": "legal2",
+  "text": "Taslak çeviri"
+ },
+ {
+  "id": "legolas",
+  "text": "Legolas"
+ },
+ {
+  "id": "level",
+  "text": "Seviye"
+ },
+ {
+  "id": "levelUp",
+  "text": "Seviye Atladınız!"
+ },
+ {
+  "id": "load2ndplayer",
+  "text": "Başka bir oyundan karakter yüklensin mi?"
+ },
+ {
+  "id": "loadGame1",
+  "text": "Oyun 1"
+ },
+ {
+  "id": "loadGame10",
+  "text": "Oyun 10"
+ },
+ {
+  "id": "loadGame2",
+  "text": "Oyun 2"
+ },
+ {
+  "id": "loadGame3",
+  "text": "Oyun 3"
+ },
+ {
+  "id": "loadGame4",
+  "text": "Oyun 4"
+ },
+ {
+  "id": "loadGame5",
+  "text": "Oyun 5"
+ },
+ {
+  "id": "loadGame6",
+  "text": "Oyun 6"
+ },
+ {
+  "id": "loadGame7",
+  "text": "Oyun 7"
+ },
+ {
+  "id": "loadGame8",
+  "text": "Oyun 8"
+ },
+ {
+  "id": "loadGame9",
+  "text": "Oyun 9"
+ },
+ {
+  "id": "loadLabel",
+  "text": "Yüklenecek oyunu seçin"
+ },
+ {
+  "id": "loadgame",
+  "text": "Yüklenecek oyunu seçin"
+ },
+ {
+  "id": "loaderror",
+  "text": "Veriler yüklenirken bir hata oluştu."
+ },
+ {
+  "id": "loading",
+  "text": "Yükleniyor"
+ },
+ {
+  "id": "loadingatdesc",
+  "text": "Özel noktalardaki nesneleri kullanmak için eylem tuşuna basın."
+ },
+ {
+  "id": "loadingex",
+  "text": "Deneyim Göstergesi"
+ },
+ {
+  "id": "loadingexskdesc",
+  "text": "Karakterinizin seviyesini yükseltmek ve geliştirmeler satın almak için deneyim puanı kazanın. En yüksek deneyimi almak için karmaşık kombolarla ustalık göstergesini doldurun."
+ },
+ {
+  "id": "loadingkmdesc",
+  "text": "Yere serilen düşmanın işini bu tuşla bitirin."
+ },
+ {
+  "id": "loadingsk",
+  "text": "Ustalık Göstergesi"
+ },
+ {
+  "id": "loadingsp",
+  "text": "Özel Yetenek"
+ },
+ {
+  "id": "loadingspdesc",
+  "text": "Bu tuş bileşimi karakterinizin özel yeteneğini kullanır."
+ },
+ {
+  "id": "mainMenuCoop",
+  "text": "Eşli Oyun"
+ },
+ {
+  "id": "mainMenuExit",
+  "text": "Çıkış"
+ },
+ {
+  "id": "mainMenuOnline",
+  "text": "Çevrimiçi Oyun"
+ },
+ {
+  "id": "mainMenuPlayTrailer",
+  "text": "Fragman"
+ },
+ {
+  "id": "mainMenuPressStart",
+  "text": "Start düğmesine basın"
+ },
+ {
+  "id": "mainMenuPressStart_WIN",
+  "text": "Bir tuşa basın"
+ },
+ {
+  "id": "mainMenuSingle",
+  "text": "Tek Kişilik Oyun"
+ },
+ {
+  "id": "merry",
+  "text": "Merry"
+ },
+ {
+  "id": "min00",
+  "text": "Minas Tirith – Surlar"
+ },
+ {
+  "id": "min00LockDescCoop",
+  "text": "Isengard Yolu bölümünü tamamlayın"
+ },
+ {
+  "id": "min00LockDescSingle",
+  "text": "Isengard Yolu bölümünü tamamlayın"
+ },
+ {
+  "id": "specialise01LockDesc",
+  "text": "Isengard Yolu bölümünü tamamlayın"
+ },
+ {
+  "id": "min02",
+  "text": "Güney Kapısı"
+ },
+ {
+  "id": "min02LockDescCoop",
+  "text": "Ölüler Kralı bölümünü tamamlayın"
+ },
+ {
+  "id": "min02LockDescSingle",
+  "text": "Ölüler Kralı bölümünü tamamlayın"
+ },
+ {
+  "id": "min04",
+  "text": "Minas Tirith – Avlu"
+ },
+ {
+  "id": "min04LockDescCoop",
+  "text": "Minas Tirith – Surlar bölümünü tamamlayın"
+ },
+ {
+  "id": "min04LockDescSingle",
+  "text": "Minas Tirith – Surlar bölümünü tamamlayın"
+ },
+ {
+  "id": "specialmin00LockDesc",
+  "text": "Minas Tirith – Surlar bölümünü tamamlayın"
+ },
+ {
+  "id": "newgame",
+  "text": "Yeni Oyun"
+ },
+ {
+  "id": "newloadNew",
+  "text": "Yeni Oyun"
+ },
+ {
+  "id": "newloadDebug",
+  "text": "Debug Game"
+ },
+ {
+  "id": "newloadLoad",
+  "text": "Oyun Yükle"
+ },
+ {
+  "id": "newmediafull",
+  "text": "Diskiniz dolu. Oyunu kaydetmek için yeterli boş alan yok."
+ },
+ {
+  "id": "newplay",
+  "text": "Kaydetmeden Devam Et"
+ },
+ {
+  "id": "newstarting",
+  "text": "Oyun başlatılıyor…"
+ },
+ {
+  "id": "nogames",
+  "text": "Yüzüklerin Efendisi: Kralın Dönüşü kayıt dosyası bulunamadı."
+ },
+ {
+  "id": "objective0",
+  "text": "Nesneleri kullanmak için eylem tuşuna basın."
+ },
+ {
+  "id": "objective1",
+  "text": "Düşman kalkanlarını güçlü saldırılarla parçalayın."
+ },
+ {
+  "id": "objective10",
+  "text": "Ağları ve kozaları meşalelerle yakın."
+ },
+ {
+  "id": "objective11",
+  "text": "Hobbitler, pelerinleri altında gizlenirken bitirici vuruş tuşuyla düşmanı arkadan bıçaklayabilir."
+ },
+ {
+  "id": "objective12",
+  "text": "Gollum'u güçlü ya da fiziksel saldırılarla kenardan aşağı itin."
+ },
+ {
+  "id": "objective14",
+  "text": "Gorbag'a hasar vermek için onu sersemletin."
+ },
+ {
+  "id": "objective15",
+  "text": "Kral'ı savunmasız bırakmak için ölü savaşçıları öldürün."
+ },
+ {
+  "id": "objective16",
+  "text": "Palantir'den çıkmak ve daha çok deneyim kazanmak için 20 dalgayı yenin."
+ },
+ {
+  "id": "objective17",
+  "text": "Palantir'den çıkmak ve daha çok deneyim kazanmak için 20 dalgayı yenin."
+ },
+ {
+  "id": "objective2",
+  "text": "Kombolar düşmanları daha hızlı öldürmenizi sağlar."
+ },
+ {
+  "id": "objective3",
+  "text": "Kapıyı açmak için surların tepesine ulaşın."
+ },
+ {
+  "id": "objective4",
+  "text": "Balistalar ve savaş mızrakları, mumakil zırhını tek vuruşta parçalar."
+ },
+ {
+  "id": "objective5",
+  "text": "Kardeşlik üyelerini korumak için yanlarından ayrılmayın."
+ },
+ {
+  "id": "objective6",
+  "text": "Düşman saldırılarını engellemek ve okları geri çevirmek için savuşturmayı kullanın."
+ },
+ {
+  "id": "objective7",
+  "text": "Akını durdurmak için merdivenleri fiziksel saldırıyla devirin."
+ },
+ {
+  "id": "objective8",
+  "text": "Zor durumda kaldığınızda özel yeteneğinizi kullanın."
+ },
+ {
+  "id": "objective9",
+  "text": "Zor durumda kaldığınızda özel yeteneğinizi kullanın."
+ },
+ {
+  "id": "ok",
+  "text": "Tamam"
+ },
+ {
+  "id": "optionsGameVol",
+  "text": "Oyun Sesi"
+ },
+ {
+  "id": "optionsLabel",
+  "text": "Ayarlar"
+ },
+ {
+  "id": "optionsMono",
+  "text": "Mono"
+ },
+ {
+  "id": "optionsMusicVol",
+  "text": "Müzik Sesi"
+ },
+ {
+  "id": "optionsRespawn",
+  "text": "Debug Respawn"
+ },
+ {
+  "id": "optionsSound",
+  "text": "Ses"
+ },
+ {
+  "id": "optionsSurround",
+  "text": "Surround"
+ },
+ {
+  "id": "optionsVOVol",
+  "text": "Konuşma Sesi"
+ },
+ {
+  "id": "osg01",
+  "text": "Osgiliath'tan Kaçış"
+ },
+ {
+  "id": "osg01LockDescCoop",
+  "text": "Kara Kapı bölümünü tamamlayın"
+ },
+ {
+  "id": "overwrite",
+  "text": "Yüzüklerin Efendisi: Kralın Dönüşü kaydının üzerine yazılsın mı?"
+ },
+ {
+  "id": "pat01",
+  "text": "Ölülerin Yolu"
+ },
+ {
+  "id": "pat02",
+  "text": "Ölüler Kralı"
+ },
+ {
+  "id": "pat02LockDescCoop",
+  "text": "Ölülerin Yolu bölümünü tamamlayın"
+ },
+ {
+  "id": "pat02LockDescSingle",
+  "text": "Ölülerin Yolu bölümünü tamamlayın"
+ },
+ {
+  "id": "specialpat01LockDesc",
+  "text": "Ölülerin Yolu bölümünü tamamlayın"
+ },
+ {
+  "id": "pel01",
+  "text": "Pelennor Çayırları"
+ },
+ {
+  "id": "pel01LockDescCoop",
+  "text": "Güney Kapısı bölümünü tamamlayın"
+ },
+ {
+  "id": "pel01LockDescSingle",
+  "text": "Güney Kapısı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialmin02LockDesc",
+  "text": "Güney Kapısı bölümünü tamamlayın"
+ },
+ {
+  "id": "perfectMode",
+  "text": "Kusursuz!"
+ },
+ {
+  "id": "pippin",
+  "text": "Pippin"
+ },
+ {
+  "id": "playanyway",
+  "text": "Oyunu Başlat"
+ },
+ {
+  "id": "player",
+  "text": "Oyuncu"
+ },
+ {
+  "id": "plus",
+  "text": "+"
+ },
+ {
+  "id": "purchased",
+  "text": "Satın Alındı"
+ },
+ {
+  "id": "upgradePurchased",
+  "text": "Satın Alındı"
+ },
+ {
+  "id": "purgegames",
+  "text": "Kayıtlı Oyunu Sil"
+ },
+ {
+  "id": "reading",
+  "text": "Kayıtlı oyun yükleniyor…"
+ },
+ {
+  "id": "removecorrupt",
+  "text": "Bozuk dosya siliniyor."
+ },
+ {
+  "id": "replay",
+  "text": "Yeniden Oyna"
+ },
+ {
+  "id": "replayAreYouSure",
+  "text": "Emin misiniz? Bu bölümdeki önceki sonuçlarınız silinecek."
+ },
+ {
+  "id": "respawnInLabel",
+  "text": "Dönüşe kalan"
+ },
+ {
+  "id": "sam",
+  "text": "Sam"
+ },
+ {
+  "id": "save2ndplayer",
+  "text": "Oyun kaydedilsin mi?"
+ },
+ {
+  "id": "save2ndplayer_WIN",
+  "text": "2. Oyuncu'nun ilerlemesi kaydedilsin mi?"
+ },
+ {
+  "id": "saveLabel",
+  "text": "Kayıt yeri seçin"
+ },
+ {
+  "id": "saved",
+  "text": "Kaydedildi."
+ },
+ {
+  "id": "saveerror",
+  "text": "Veriler kaydedilirken bir hata oluştu."
+ },
+ {
+  "id": "savegame",
+  "text": "Kayıt yeri seçin"
+ },
+ {
+  "id": "savegameformat",
+  "text": "%s – tek: %d%%, eşli: %d%% – %02d/%02d, %02d:%02d"
+ },
+ {
+  "id": "savemediafull",
+  "text": "Diskiniz dolu. Oyunu kaydetmek için yeterli boş alan yok."
+ },
+ {
+  "id": "saving",
+  "text": "Veriler kaydediliyor…"
+ },
+ {
+  "id": "sceneSelAreYouSure",
+  "text": "Emin misiniz? Bu oyundaki kaydedilmemiş tüm ilerleme kaybolacak."
+ },
+ {
+  "id": "sceneSelAvailable",
+  "text": "Oynanabilir"
+ },
+ {
+  "id": "sceneSelHel01Complete",
+  "text": "Miğfer Dibi zaten tamamlandı. Yeniden oynamak için Hüküm Dağı bölümünü tamamlayın."
+ },
+ {
+  "id": "sceneSelLabel",
+  "text": "Bölüm seçin"
+ },
+ {
+  "id": "sceneSelLocked",
+  "text": "Kilitli"
+ },
+ {
+  "id": "sceneSelUnplayed",
+  "text": "Henüz oynanmadı"
+ },
+ {
+  "id": "scoringMissionExp",
+  "text": "Bölüm deneyimi:"
+ },
+ {
+  "id": "scoringMissionRating",
+  "text": "Bölüm derecesi:"
+ },
+ {
+  "id": "scoringPopupFair",
+  "text": "“Orta” derecesini almak en kolayıdır ama en az deneyimi verir."
+ },
+ {
+  "id": "scoringPopupGood",
+  "text": "“İyi” ve “Mükemmel” dereceleri daha değerlidir ama bunlar için hasar almadan art arda birkaç vuruş yapmanız gerekir."
+ },
+ {
+  "id": "scoringPopupLevelUp",
+  "text": "Karakterinizin seviyesini yükseltmek, daha güçlü beceriler ve geliştirmeler edinmek için deneyim puanı kazanın."
+ },
+ {
+  "id": "scoringPopupMomentum",
+  "text": "Ustalık göstergesi, her öldürüşün derecesini belirler. Art arda ne kadar çok isabetli vuruş yaparsanız dereceniz o kadar yükselir."
+ },
+ {
+  "id": "scoringPopupPerfect",
+  "text": "Daha çok hasar vermek ve en yüksek deneyimi almak için ustalık göstergesini “Kusursuz” derecesine kadar doldurun."
+ },
+ {
+  "id": "secretCharacter",
+  "text": "Gizli Karakter"
+ },
+ {
+  "id": "secretLevel",
+  "text": "Gizli Bölümler ve Ekstralar"
+ },
+ {
+  "id": "she01",
+  "text": "Shelob'un İni"
+ },
+ {
+  "id": "she01LockDescCoop",
+  "text": "Osgiliath'tan Kaçış bölümünü tamamlayın"
+ },
+ {
+  "id": "she01LockDescSingle",
+  "text": "Osgiliath'tan Kaçış bölümünü tamamlayın"
+ },
+ {
+  "id": "specialosg01LockDesc",
+  "text": "Osgiliath'tan Kaçış bölümünü tamamlayın"
+ },
+ {
+  "id": "skill",
+  "text": "Ustalık"
+ },
+ {
+  "id": "specialFeature",
+  "text": "Özel İçerikler"
+ },
+ {
+  "id": "specialhelm1",
+  "text": "Film Konsept Çizimleri"
+ },
+ {
+  "id": "specialhelm1UnlockDesc",
+  "text": "Filmin konsept çizimleri: Jeremy Bennett, John Howe, Paul Lasaine ve Alan Lee"
+ },
+ {
+  "id": "specialhelm2",
+  "text": "Hobbitler ve Oyunlar"
+ },
+ {
+  "id": "specialhelm2UnlockDesc",
+  "text": "Hobbitler, Yüzüklerin Efendisi video oyununu anlatıyor"
+ },
+ {
+  "id": "specialhelm3",
+  "text": "Oyunun Yapımı"
+ },
+ {
+  "id": "specialhelm3UnlockDesc",
+  "text": "Perde arkası: Yüzüklerin Efendisi video oyunu nasıl yapıldı"
+ },
+ {
+  "id": "specialise01",
+  "text": "Christopher Lee ile Söyleşi"
+ },
+ {
+  "id": "specialise01UnlockDesc",
+  "text": "Christopher Lee, Yüzüklerin Efendisi video oyunundaki Saruman rolünü anlatıyor"
+ },
+ {
+  "id": "specialmin00",
+  "text": "Ian McKellen ile Söyleşi"
+ },
+ {
+  "id": "specialmin00UnlockDesc",
+  "text": "Ian McKellen, Yüzüklerin Efendisi video oyunundaki Gandalf rolünü anlatıyor"
+ },
+ {
+  "id": "specialmin02",
+  "text": "Film Setinden Kareler"
+ },
+ {
+  "id": "specialmin02UnlockDesc",
+  "text": "Yüzüklerin Efendisi filmlerinin setinden kareler"
+ },
+ {
+  "id": "specialosg01",
+  "text": "Sean Astin ile Söyleşi"
+ },
+ {
+  "id": "specialosg01UnlockDesc",
+  "text": "Sean Astin, Yüzüklerin Efendisi video oyunundaki Sam rolünü anlatıyor"
+ },
+ {
+  "id": "specialpat01",
+  "text": "Oyun Konsept Çizimleri"
+ },
+ {
+  "id": "specialpat01UnlockDesc",
+  "text": "Yüzüklerin Efendisi video oyununun konsept çizimleri"
+ },
+ {
+  "id": "specialshe01",
+  "text": "Elijah Wood ile Söyleşi"
+ },
+ {
+  "id": "specialshe01UnlockDesc",
+  "text": "Elijah Wood, Yüzüklerin Efendisi video oyunundaki Frodo rolünü anlatıyor"
+ },
+ {
+  "id": "specialtree1",
+  "text": "Saruman'ın Palantiri"
+ },
+ {
+  "id": "specialtree1LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialtree2LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialtree3LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialtree4LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialtree5LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialtree6LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın"
+ },
+ {
+  "id": "specialtree1UnlockDesc",
+  "text": "Gizli Palantir Bölümleri"
+ },
+ {
+  "id": "specialtree2",
+  "text": "Billy Boyd ile Söyleşi"
+ },
+ {
+  "id": "specialtree2UnlockDesc",
+  "text": "Billy Boyd, Yüzüklerin Efendisi video oyunundaki Pippin rolünü anlatıyor"
+ },
+ {
+  "id": "specialtree3",
+  "text": "Dominic Monaghan ile Söyleşi"
+ },
+ {
+  "id": "specialtree3UnlockDesc",
+  "text": "Dominic Monaghan, Yüzüklerin Efendisi video oyunundaki Merry rolünü anlatıyor"
+ },
+ {
+  "id": "specialtree4",
+  "text": "Andy Serkis ile Söyleşi"
+ },
+ {
+  "id": "specialtree4UnlockDesc",
+  "text": "Andy Serkis, Yüzüklerin Efendisi video oyunundaki Gollum rolünü anlatıyor"
+ },
+ {
+  "id": "specialtree5",
+  "text": "David Wenham ile Söyleşi"
+ },
+ {
+  "id": "specialtree5UnlockDesc",
+  "text": "David Wenham, Yüzüklerin Efendisi video oyunundaki Faramir rolünü anlatıyor"
+ },
+ {
+  "id": "specialtree6",
+  "text": "Gizli Kodlar"
+ },
+ {
+  "id": "specialtree6UnlockDesc",
+  "text": "Yüzüklerin Efendisi video oyununun gizli özelliklerini açan kodlar"
+ },
+ {
+  "id": "specialtree7",
+  "text": "Sauron'un Palantiri"
+ },
+ {
+  "id": "specialtree7LockDesc",
+  "text": "Hüküm Dağı bölümünü tamamlayın ve üç karakterle 10. seviyeye ulaşın: Gandalf, Sam ve Aragorn, Legolas, Gimli üçlüsünden biri"
+ },
+ {
+  "id": "specialtree7UnlockDesc",
+  "text": "Gizli Palantir Bölümleri"
+ },
+ {
+  "id": "test",
+  "text": "Bu bir testtir."
+ },
+ {
+  "id": "total",
+  "text": "Toplam"
+ },
+ {
+  "id": "totalExperience",
+  "text": "Toplam Deneyim"
+ },
+ {
+  "id": "totalUpgradePoints",
+  "text": "Toplam deneyim:"
+ },
+ {
+  "id": "up",
+  "text": "puan"
+ },
+ {
+  "id": "upgradeAll",
+  "text": "Tümü"
+ },
+ {
+  "id": "upgradeAraAbility1",
+  "text": "Gondor Kılıç Ustası"
+ },
+ {
+  "id": "upgradeAraAbility1Desc",
+  "text": "Özel yetenek daha çok hasar verir ve kusursuz moda daha hızlı geçirir."
+ },
+ {
+  "id": "upgradeAraAbility2",
+  "text": "Kral Yapıcı"
+ },
+ {
+  "id": "upgradeAraAbility2Desc",
+  "text": "Daha çok hasar verir ve kusursuz moda daha da hızlı geçirir. (Gerekli: “Gondor Kılıç Ustası”)"
+ },
+ {
+  "id": "upgradeAraDamage1",
+  "text": "Kraliyet Kılıç Ustalığı"
+ },
+ {
+  "id": "upgradeAraDamage1Desc",
+  "text": "Hızlı saldırınızın hasarını artırır."
+ },
+ {
+  "id": "upgradeAraDev1",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeAraDev1Desc",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeGanDev1",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeGanDev1Desc",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeGimDev1",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeGimDev1Desc",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeHobDev1",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeHobDev1Desc",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeLegDev1",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeLegDev1Desc",
+  "text": "Yıkıcı Saldırı"
+ },
+ {
+  "id": "upgradeAraDev2",
+  "text": "Kolcu Öfkesi"
+ },
+ {
+  "id": "upgradeAraDev2Desc",
+  "text": "Yıldırım çarptıran bir yıkıcı saldırı."
+ },
+ {
+  "id": "upgradeGimDev2Desc",
+  "text": "Yıldırım çarptıran bir yıkıcı saldırı."
+ },
+ {
+  "id": "upgradeLegDev2Desc",
+  "text": "Yıldırım çarptıran bir yıkıcı saldırı."
+ },
+ {
+  "id": "upgradeAraDev3",
+  "text": "Yaban Hiddeti"
+ },
+ {
+  "id": "upgradeAraDev3Desc",
+  "text": "Düşmanları tutuşturan daha güçlü bir yıkıcı saldırı. (Gerekli: “Kolcu Öfkesi”)"
+ },
+ {
+  "id": "upgradeAraDev4",
+  "text": "Numenor'un Gazabı"
+ },
+ {
+  "id": "upgradeAraDev4Desc",
+  "text": "Halka halinde ateş topları saçan en güçlü yıkıcı saldırı. (Gerekli: “Yaban Hiddeti”)"
+ },
+ {
+  "id": "upgradeAraHealth1",
+  "text": "Taşın Gücü"
+ },
+ {
+  "id": "upgradeGanHealth1",
+  "text": "Taşın Gücü"
+ },
+ {
+  "id": "upgradeGimHealth1",
+  "text": "Taşın Gücü"
+ },
+ {
+  "id": "upgradeHobHealth1",
+  "text": "Taşın Gücü"
+ },
+ {
+  "id": "upgradeLegHealth1",
+  "text": "Taşın Gücü"
+ },
+ {
+  "id": "upgradeAraHealth1Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır."
+ },
+ {
+  "id": "upgradeGanHealth1Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır."
+ },
+ {
+  "id": "upgradeHobHealth1Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır."
+ },
+ {
+  "id": "upgradeLegHealth1Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır."
+ },
+ {
+  "id": "upgradeAraHealth2",
+  "text": "Demirin Gücü"
+ },
+ {
+  "id": "upgradeGanHealth2",
+  "text": "Demirin Gücü"
+ },
+ {
+  "id": "upgradeGimHealth2",
+  "text": "Demirin Gücü"
+ },
+ {
+  "id": "upgradeHobHealth2",
+  "text": "Demirin Gücü"
+ },
+ {
+  "id": "upgradeLegHealth2",
+  "text": "Demirin Gücü"
+ },
+ {
+  "id": "upgradeAraHealth2Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Taşın Gücü”)"
+ },
+ {
+  "id": "upgradeGanHealth2Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Taşın Gücü”)"
+ },
+ {
+  "id": "upgradeGimHealth2Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Taşın Gücü”)"
+ },
+ {
+  "id": "upgradeHobHealth2Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Taşın Gücü”)"
+ },
+ {
+  "id": "upgradeLegHealth2Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Taşın Gücü”)"
+ },
+ {
+  "id": "upgradeAraHealth3",
+  "text": "Kardeşliğin Gücü"
+ },
+ {
+  "id": "upgradeGanHealth3",
+  "text": "Kardeşliğin Gücü"
+ },
+ {
+  "id": "upgradeGimHealth3",
+  "text": "Kardeşliğin Gücü"
+ },
+ {
+  "id": "upgradeHobHealth3",
+  "text": "Kardeşliğin Gücü"
+ },
+ {
+  "id": "upgradeLegHealth3",
+  "text": "Kardeşliğin Gücü"
+ },
+ {
+  "id": "upgradeAraHealth3Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Demirin Gücü”)"
+ },
+ {
+  "id": "upgradeAraHealth4",
+  "text": "Akşamyıldızı'nın Gücü"
+ },
+ {
+  "id": "upgradeAraHealth4Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Kardeşliğin Gücü”)"
+ },
+ {
+  "id": "upgradeAraRange1",
+  "text": "Dişbudak Oklar"
+ },
+ {
+  "id": "upgradeAraRange1Desc",
+  "text": "Dişbudak Oklar"
+ },
+ {
+  "id": "upgradeLegRange1",
+  "text": "Dişbudak Oklar"
+ },
+ {
+  "id": "upgradeLegRange1Desc",
+  "text": "Dişbudak Oklar"
+ },
+ {
+  "id": "upgradeAraRange2",
+  "text": "Dunedain Okları"
+ },
+ {
+  "id": "upgradeAraRange2Desc",
+  "text": "Bu kutsanmış elf okları ek hasar verir."
+ },
+ {
+  "id": "upgradeAraRange3",
+  "text": "Ayrıkvadi Okları"
+ },
+ {
+  "id": "upgradeAraRange3Desc",
+  "text": "Bu oklar isabet ettiğinde yıldırım saçar. (Gerekli: “Dunedain Okları”)"
+ },
+ {
+  "id": "upgradeAraRange4",
+  "text": "Mithril Oklar"
+ },
+ {
+  "id": "upgradeLegRange5",
+  "text": "Mithril Oklar"
+ },
+ {
+  "id": "upgradeAraRange4Desc",
+  "text": "Bu büyülü oklar düşmanları tutuşturur. (Gerekli: “Ayrıkvadi Okları”)"
+ },
+ {
+  "id": "upgradeCharacter",
+  "text": "Karakter"
+ },
+ {
+  "id": "upgradeCombo1",
+  "text": "Ork Biçen"
+ },
+ {
+  "id": "upgradeCombo1Desc",
+  "text": "KOMBO: Kalkansız düşmanları öldürmede etkilidir."
+ },
+ {
+  "id": "upgradeCombo2",
+  "text": "Son Hüküm"
+ },
+ {
+  "id": "upgradeCombo2Desc",
+  "text": "KOMBO: Güçlü düşmanları yaralar, yere serer ve işlerini bitirir."
+ },
+ {
+  "id": "upgradeCombo3",
+  "text": "Balrog Gambiti"
+ },
+ {
+  "id": "upgradeCombo3Desc",
+  "text": "KOMBO: Düşmanı yaralar, yere serer ve vurur."
+ },
+ {
+  "id": "upgradeCombo4",
+  "text": "Karanlık Kurtuluş"
+ },
+ {
+  "id": "upgradeCombo4Desc",
+  "text": "KOMBO: Kalkanlı düşmanları çabucak alt eder."
+ },
+ {
+  "id": "upgradeCombo5",
+  "text": "Kalkan Kıran"
+ },
+ {
+  "id": "upgradeCombo5Desc",
+  "text": "KOMBO: Güçlü bir düşmanın kalkanını parçalar, onu yere serer ve vurur."
+ },
+ {
+  "id": "upgradeCombo6",
+  "text": "Yıldırım Vuruşu"
+ },
+ {
+  "id": "upgradeCombo6Desc",
+  "text": "KOMBO: Kalkansız bir ya da birkaç düşmanı alt eden hızlı ve güçlü bir vuruş dizisi."
+ },
+ {
+  "id": "upgradeCombo7",
+  "text": "Miğfer'in Çekici"
+ },
+ {
+  "id": "upgradeCombo7Desc",
+  "text": "KOMBO: Düşman kalkanlarını parçalayıp bir kez daha vuran ölümcül bir dizi."
+ },
+ {
+  "id": "upgradeCombo8",
+  "text": "Tez Adalet"
+ },
+ {
+  "id": "upgradeCombo8Desc",
+  "text": "KOMBO: Kalkansız düşmanlar için ölümcül olan hızlı bir dizi."
+ },
+ {
+  "id": "upgradeDamage1",
+  "text": "Kardeşliğin Kudreti"
+ },
+ {
+  "id": "upgradeDamage1Desc",
+  "text": "Kardeşlik üyelerinin belirli bir saldırıyla verdiği hasarı artırır."
+ },
+ {
+  "id": "upgradeDividerLeft",
+  "text": "£"
+ },
+ {
+  "id": "upgradeDividerRight",
+  "text": "¥"
+ },
+ {
+  "id": "upgradeDoneBuyingAreYouSure",
+  "text": "Geliştirme alımı bitirilsin mi?"
+ },
+ {
+  "id": "upgradeEarned",
+  "text": "Kazanılan"
+ },
+ {
+  "id": "upgradeEntryPopup1",
+  "text": "Deneyim puanlarıyla bu karakter ya da tüm Kardeşlik için geliştirme satın alabilirsiniz."
+ },
+ {
+  "id": "upgradeEntryPopup2",
+  "text": "Kardeşlik geliştirmelerini yalnızca gereken seviyeye ulaşmış karakterler kullanabilir."
+ },
+ {
+  "id": "upgradeEntryPopup3",
+  "text": "Tebrikler! Karakterinizin seviyesini yükseltecek kadar deneyim kazandınız."
+ },
+ {
+  "id": "upgradeFF",
+  "text": "Çifte Vuruş"
+ },
+ {
+  "id": "upgradeFFDesc",
+  "text": "Düşman kalkanlarını parçalayan yıkıcı bir kombo."
+ },
+ {
+  "id": "upgradeFellowship",
+  "text": "Kardeşlik"
+ },
+ {
+  "id": "upgradeGanAbility1",
+  "text": "Büyücünün Kudreti"
+ },
+ {
+  "id": "upgradeGanAbility1Desc",
+  "text": "Büyülü kalkan daha çok hasar verir ve daha uzun sürer."
+ },
+ {
+  "id": "upgradeGanAbility2",
+  "text": "Palantir'in Kudreti"
+ },
+ {
+  "id": "upgradeGanAbility2Desc",
+  "text": "Büyülü kalkan düşmanları daha uzağa savurur ve daha uzun sürer. (Gerekli: “Büyücünün Kudreti”)"
+ },
+ {
+  "id": "upgradeGanAbility3",
+  "text": "Limanların Büyüsü"
+ },
+ {
+  "id": "upgradeGanAbility3Desc",
+  "text": "Büyülü kalkan düşmanları yere serer ve daha uzun sürer. (Gerekli: “Palantir'in Kudreti”)"
+ },
+ {
+  "id": "upgradeGanDamage1",
+  "text": "Istari Kudreti"
+ },
+ {
+  "id": "upgradeGanDamage1Desc",
+  "text": "Menzilli ve yıkıcı saldırılarınızın hasarını artırır."
+ },
+ {
+  "id": "upgradeGanDev2",
+  "text": "Savaş Sisi"
+ },
+ {
+  "id": "upgradeGanDev2Desc",
+  "text": "Bu saldırı, düşmanları yere seren bir sis bulutu kaldırır."
+ },
+ {
+  "id": "upgradeGanDev3",
+  "text": "Anor'un Gazabı"
+ },
+ {
+  "id": "upgradeGanDev3Desc",
+  "text": "Yıldırımlardan bir halka oluşturan daha güçlü bir yıkıcı saldırı. (Gerekli: “Savaş Sisi”)"
+ },
+ {
+  "id": "upgradeGanDev4",
+  "text": "Udun'un Alevi"
+ },
+ {
+  "id": "upgradeGanDev4Desc",
+  "text": "Alevden bir halka oluşturup düşmanları tutuşturan en güçlü yıkıcı saldırı. (Gerekli: “Anor'un Gazabı”)"
+ },
+ {
+  "id": "upgradeGanHealth3Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Demirin Gücü”)"
+ },
+ {
+  "id": "upgradeGimHealth3Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Demirin Gücü”)"
+ },
+ {
+  "id": "upgradeHobHealth3Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Demirin Gücü”)"
+ },
+ {
+  "id": "upgradeLegHealth3Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Demirin Gücü”)"
+ },
+ {
+  "id": "upgradeGanRange2",
+  "text": "Gezginin Işığı"
+ },
+ {
+  "id": "upgradeGanRange2Desc",
+  "text": "Bu yıldırım daha çok hasar verir."
+ },
+ {
+  "id": "upgradeGanRange3",
+  "text": "Demirhane Işığı"
+ },
+ {
+  "id": "upgradeGanRange3Desc",
+  "text": "Bu büyülü atış düşmanları tutuşturur. (Gerekli: “Gezginin Işığı”)"
+ },
+ {
+  "id": "upgradeGanRange4",
+  "text": "Valar'ın Işığı"
+ },
+ {
+  "id": "upgradeGanRange4Desc",
+  "text": "Bu saf ışık birkaç düşmanı delip geçer ve onları tutuşturur. (Gerekli: “Demirhane Işığı”)"
+ },
+ {
+  "id": "upgradeGimAbility1",
+  "text": "Yalnız Dağ'ın Bilgeliği"
+ },
+ {
+  "id": "upgradeGimAbility1Desc",
+  "text": "Özel yetenek daha çok hasar verir ve kusursuz moda daha hızlı geçirir."
+ },
+ {
+  "id": "upgradeGimAbility2",
+  "text": "Kraliyet Balta Ustalığı"
+ },
+ {
+  "id": "upgradeGimAbility2Desc",
+  "text": "Daha çok hasar verir ve kusursuz moda daha da hızlı geçirir. (Gerekli: “Yalnız Dağ'ın Bilgeliği”)"
+ },
+ {
+  "id": "upgradeGimDamage1",
+  "text": "Cüce Balta Ustalığı"
+ },
+ {
+  "id": "upgradeGimDamage1Desc",
+  "text": "Güçlü saldırınızın hasarını artırır."
+ },
+ {
+  "id": "upgradeGimDev2",
+  "text": "Cüce Öfkesi"
+ },
+ {
+  "id": "upgradeGimDev3",
+  "text": "Dağların Hiddeti"
+ },
+ {
+  "id": "upgradeGimDev3Desc",
+  "text": "Düşmanları tutuşturan daha güçlü bir yıkıcı saldırı. (Gerekli: “Cüce Öfkesi”)"
+ },
+ {
+  "id": "upgradeGimDev4",
+  "text": "Moria'nın Gazabı"
+ },
+ {
+  "id": "upgradeGimDev4Desc",
+  "text": "Halka halinde ateş topları saçan en güçlü yıkıcı saldırı. (Gerekli: “Dağların Hiddeti”)"
+ },
+ {
+  "id": "upgradeGimHealth1Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır."
+ },
+ {
+  "id": "upgradeGimHealth4",
+  "text": "Gloin'in Gücü"
+ },
+ {
+  "id": "upgradeGimHealth4Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Kardeşliğin Gücü”)"
+ },
+ {
+  "id": "upgradeHobHealth4Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Kardeşliğin Gücü”)"
+ },
+ {
+  "id": "upgradeGimHealth5",
+  "text": "Khazad-dum'un Gücü"
+ },
+ {
+  "id": "upgradeGimHealth5Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Gloin'in Gücü”)"
+ },
+ {
+  "id": "upgradeGimRange1",
+  "text": "Fırlatma Baltaları"
+ },
+ {
+  "id": "upgradeGimRange1Desc",
+  "text": "Fırlatma Baltaları"
+ },
+ {
+  "id": "upgradeGimRange2",
+  "text": "Erebor Baltaları"
+ },
+ {
+  "id": "upgradeGimRange2Desc",
+  "text": "Bu büyülü fırlatma baltaları ek hasar verir."
+ },
+ {
+  "id": "upgradeGimRange3",
+  "text": "Moria Baltaları"
+ },
+ {
+  "id": "upgradeGimRange3Desc",
+  "text": "Bu büyülü baltalar isabet ettiğinde yıldırım saçar. (Gerekli: “Erebor Baltaları”)"
+ },
+ {
+  "id": "upgradeHobAbility1",
+  "text": "Haldir'in Pelerini"
+ },
+ {
+  "id": "upgradeHobAbility1Desc",
+  "text": "Hobbit, elf pelerininin altında daha uzun süre gizli kalır."
+ },
+ {
+  "id": "upgradeHobAbility2",
+  "text": "Celeborn'un Pelerini"
+ },
+ {
+  "id": "upgradeHobAbility2Desc",
+  "text": "Hobbit, elf pelerininin altında daha uzun süre gizli kalır. (Gerekli: “Haldir'in Pelerini”)"
+ },
+ {
+  "id": "upgradeHobAbility3",
+  "text": "Galadriel'in Pelerini"
+ },
+ {
+  "id": "upgradeHobAbility3Desc",
+  "text": "Hobbit, elf pelerininin altında daha uzun süre gizli kalır. (Gerekli: “Celeborn'un Pelerini”)"
+ },
+ {
+  "id": "upgradeHobDamage1",
+  "text": "Babalık Gamgee'nin Gücü"
+ },
+ {
+  "id": "upgradeHobDamage1Desc",
+  "text": "Düşmana arkadan saldırdığınızda tüm kılıç saldırılarının hasarını artırır."
+ },
+ {
+  "id": "upgradeHobDev2",
+  "text": "Zehirli Bıçak"
+ },
+ {
+  "id": "upgradeHobDev2Desc",
+  "text": "Uzun süreli hasar veren bir yıkıcı saldırı."
+ },
+ {
+  "id": "upgradeHobDev3",
+  "text": "Gölge Bulutu"
+ },
+ {
+  "id": "upgradeHobDev3Desc",
+  "text": "Uzun süreli hasar veren zehirli bir bulut oluşturur. (Gerekli: “Zehirli Bıçak”)"
+ },
+ {
+  "id": "upgradeHobDev4",
+  "text": "Öfke Bulutu"
+ },
+ {
+  "id": "upgradeHobDev4Desc",
+  "text": "Uzun süreli hasar veren en güçlü zehirli bulut. (Gerekli: “Gölge Bulutu”)"
+ },
+ {
+  "id": "upgradeHobHealth4",
+  "text": "Buçukluk Gücü"
+ },
+ {
+  "id": "upgradeHobHealth5",
+  "text": "Baggins Gücü"
+ },
+ {
+  "id": "upgradeHobHealth5Desc",
+  "text": "Sağlığınızı kalıcı olarak artırır. (Gerekli: “Buçukluk Gücü”)"
+ },
+ {
+  "id": "upgradeHobRange1",
+  "text": "Fırlatma Bıçakları"
+ },
+ {
+  "id": "upgradeHobRange1Desc",
+  "text": "Fırlatma Bıçakları"
+ },
+ {
+  "id": "upgradeHobRange2",
+  "text": "Hobbit Sezgisi"
+ },
+ {
+  "id": "upgradeHobRange2Desc",
+  "text": "Hobbitin düşmanlara nişan alabildiği mesafeyi artırır."
+ },
+ {
+  "id": "upgradeHobRange3",
+  "text": "Zehirli Hançerler"
+ },
+ {
+  "id": "upgradeHobRange3Desc",
+  "text": "Düşmana isabet eden her hançer uzun süreli hasar verir."
+ },
+ {
+  "id": "upgradeHobRange4",
+  "text": "Morgul Hançerleri"
+ },
+ {
+  "id": "upgradeHobRange4Desc",
+  "text": "Hobbitlerin en güçlü menzilli saldırısı. (Gerekli: “Zehirli Hançerler”)"
+ },
+ {
+  "id": "upgradeKill1",
+  "text": "Ölüm Vuruşu"
+ },
+ {
+  "id": "upgradeKill1Desc",
+  "text": "Ölüm Vuruşu"
+ },
+ {
+  "id": "upgradeLabel",
+  "text": "Geliştirmeler"
+ },
+ {
+  "id": "upgradeLegAbility1",
+  "text": "Lothlorien'in Işığı"
+ },
+ {
+  "id": "upgradeLegAbility1Desc",
+  "text": "Özel yetenek daha çok hasar verir ve kusursuz moda daha hızlı geçirir."
+ },
+ {
+  "id": "upgradeLegAbility2",
+  "text": "Galadriel'in Armağanı"
+ },
+ {
+  "id": "upgradeLegAbility2Desc",
+  "text": "Daha çok hasar verir ve kusursuz moda daha da hızlı geçirir. (Gerekli: “Lothlorien'in Işığı”)"
+ },
+ {
+  "id": "upgradeLegDamage1",
+  "text": "Elf Okçuluk Ustalığı"
+ },
+ {
+  "id": "upgradeLegDamage1Desc",
+  "text": "Tek atışta iki hedefe iki ok gönderir."
+ },
+ {
+  "id": "upgradeLegDev2",
+  "text": "Elf Öfkesi"
+ },
+ {
+  "id": "upgradeLegDev3",
+  "text": "Elrond'un Hiddeti"
+ },
+ {
+  "id": "upgradeLegDev3Desc",
+  "text": "Düşmanları tutuşturan daha güçlü bir yıkıcı saldırı. (Gerekli: “Elf Öfkesi”)"
+ },
+ {
+  "id": "upgradeLegRange2",
+  "text": "Kuyutorman Okları"
+ },
+ {
+  "id": "upgradeLegRange2Desc",
+  "text": "Bu kutsanmış elf okları ek hasar verir."
+ },
+ {
+  "id": "upgradeLegRange3",
+  "text": "Lothlorien Okları"
+ },
+ {
+  "id": "upgradeLegRange3Desc",
+  "text": "Bu oklar isabet ettiğinde yıldırım saçar. (Gerekli: “Kuyutorman Okları”)"
+ },
+ {
+  "id": "upgradeLegRange4",
+  "text": "Valar Okları"
+ },
+ {
+  "id": "upgradeLegRange4Desc",
+  "text": "Bu büyülü oklar düşmanları tutuşturur. (Gerekli: “Lothlorien Okları”)"
+ },
+ {
+  "id": "upgradeLegRange5Desc",
+  "text": "Bu oklar yollarına çıkan tüm düşmanları delip geçer ve tutuşturur. (Gerekli: “Valar Okları”)"
+ },
+ {
+  "id": "upgradeLink1",
+  "text": "Ork Felaketi"
+ },
+ {
+  "id": "upgradeLink1Desc",
+  "text": "KARŞI HAMLE: Savuşturun, ardından saldıran orku anında öldürün."
+ },
+ {
+  "id": "upgradeLink2",
+  "text": "Savaşçı Felaketi"
+ },
+ {
+  "id": "upgradeLink2Desc",
+  "text": "KARŞI HAMLE: Savuşturun, ardından insan boyundaki düşmanı anında öldürün."
+ },
+ {
+  "id": "upgradeLink3",
+  "text": "Sauron'un Felaketi"
+ },
+ {
+  "id": "upgradeLink3Desc",
+  "text": "KARŞI HAMLE: Savuşturun, ardından saldıran Uruk'u anında öldürün."
+ },
+ {
+  "id": "upgradeLocked",
+  "text": "Henüz açılmadı."
+ },
+ {
+  "id": "upgradeNA",
+  "text": "Yok"
+ },
+ {
+  "id": "upgradeNoMoney",
+  "text": "Bu geliştirmeyi satın almak için yeterli deneyim puanınız yok."
+ },
+ {
+  "id": "upgradePerfect1",
+  "text": "Ölüm Bölgesi"
+ },
+ {
+  "id": "upgradePerfect1Desc",
+  "text": "Dövüşte kusursuz modun süresini uzatır."
+ },
+ {
+  "id": "upgradePoints",
+  "text": "Deneyim Puanı"
+ },
+ {
+  "id": "upgradePointsColon",
+  "text": "Deneyim puanı:"
+ },
+ {
+  "id": "upgradeRising1",
+  "text": "Yükselen İntikam"
+ },
+ {
+  "id": "upgradeRising1Desc",
+  "text": "Yerden kalkarken saldırıp düşmanları gafil avlayın."
+ },
+ {
+  "id": "upgradeSSS",
+  "text": "Üçlü Vuruş"
+ },
+ {
+  "id": "upgradeSSSDesc",
+  "text": "Kalkansız küçük düşmanlara karşı hızlı bir kombo."
+ },
+ {
+  "id": "upgradeWantToBuy",
+  "text": "Bu geliştirme satın alınsın mı?"
+ },
+ {
+  "id": "useAbilities",
+  "text": "Kardeşlik geliştirmelerini kullanın"
+ },
+ {
+  "id": "wantToSave",
+  "text": "Oyun kaydedilsin mi?"
+ },
+ {
+  "id": "wizardPath",
+  "text": "Büyücünün Yolu"
+ },
+ {
+  "id": "device",
+  "text": " "
+ },
+ {
+  "id": "help_WIN",
+  "text": " "
+ },
+ {
+  "id": "legal3",
+  "text": " "
+ },
+ {
+  "id": "objective13",
+  "text": " "
+ }
+]
